@@ -57665,6 +57665,21 @@
       "status": "verified"
     },
     {
+      "id": "festival-omnium-girona-2026",
+      "title": "Festival Òmnium de Cinema 2026 — Cinemes Girona",
+      "type": "festival",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-02",
+      "endDate": "2026-12-03",
+      "description": "Dos programas de cortometrajes en catalán, el 2 y el 3 de diciembre a las 19:30 en Cinemes Girona.",
+      "url": "https://www.omnium.cat/ca/activitat/festival-omnium-de-cinema-2026-als-cinemes-girona/2026-12-02/",
+      "venues": [
+        "Cinemes Girona, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
+      "status": "announced"
+    },
+    {
       "id": "4b17c55020d1409ab649",
       "title": "Fomos ficando sós",
       "type": "colloquium",
@@ -57675,6 +57690,21 @@
       "url": "https://zumzeigcine.coop/cinema/films/fomos-ficando-sos/",
       "observedAt": "2026-11-29T07:58:14.557106+00:00",
       "status": "verified"
+    },
+    {
+      "id": "festival-omnium-girona-2026-familia",
+      "title": "Festival Òmnium · La família a escena",
+      "type": "special-screening",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-02T19:30:00+01:00",
+      "endDate": null,
+      "description": "Primer programa de cortometrajes. Entrada de 3 € por persona y acceso gratuito para socios de Òmnium con su código.",
+      "url": "https://www.omnium.cat/ca/activitat/festival-omnium-de-cinema-2026-als-cinemes-girona/2026-12-02/",
+      "venues": [
+        "Cinemes Girona, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
+      "status": "announced"
     },
     {
       "id": "reteena-2026",
@@ -57718,6 +57748,21 @@
       "status": "announced"
     },
     {
+      "id": "festival-omnium-girona-2026-desig",
+      "title": "Festival Òmnium · Cartografiar el desig",
+      "type": "special-screening",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-03T19:30:00+01:00",
+      "endDate": null,
+      "description": "Segundo programa de cortometrajes. Entrada de 3 € por persona y acceso gratuito para socios de Òmnium con su código.",
+      "url": "https://www.omnium.cat/ca/activitat/festival-omnium-de-cinema-2026-als-cinemes-girona/2026-12-02/",
+      "venues": [
+        "Cinemes Girona, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
+      "status": "announced"
+    },
+    {
       "id": "f1d02143d0e2eeb705a6",
       "title": "Metamorfosis",
       "type": "colloquium",
@@ -57740,6 +57785,36 @@
       "url": "https://zumzeigcine.coop/cinema/films/black-burns-fast/",
       "observedAt": "2026-11-29T07:58:18.793910+00:00",
       "status": "verified"
+    },
+    {
+      "id": "los-cangrejos-girona-2026-12-04",
+      "title": "Los Cangrejos · Coloquio",
+      "type": "colloquium",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-04T20:00:00+01:00",
+      "endDate": null,
+      "description": "Coloquio con Rubén Seca, Carles Martínez Agenjo y Eva Pauné.",
+      "url": "https://ecib.es/se-estrena-los-cangrejos-primer-largometraje-del-alumni-ruben-seca/",
+      "venues": [
+        "Cinemes Girona, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
+      "status": "announced"
+    },
+    {
+      "id": "tresc-hansel-gretel-bosque-2026",
+      "title": "Hansel y Gretel: Misión Bella Durmiente",
+      "type": "special-screening",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-05T12:00:00+01:00",
+      "endDate": null,
+      "description": "Preestreno familiar en castellano. TRESC anuncia invitaciones limitadas para sus socios a partir del 1 de diciembre a las 18:00.",
+      "url": "https://www.tresc.cat/f/85298/preestrena-familiar-hansel-y-gretel-mision-bella-durmiente/",
+      "venues": [
+        "Mooby Bosque, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
+      "status": "announced"
     },
     {
       "id": "20023ec64d94a0a27356",
@@ -57781,6 +57856,21 @@
       "status": "announced"
     },
     {
+      "id": "los-cangrejos-girona-2026-12-06",
+      "title": "Los Cangrejos · Coloquio",
+      "type": "colloquium",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-06T20:00:00+01:00",
+      "endDate": null,
+      "description": "Coloquio con Rubén Seca y Maria Contreras Coll.",
+      "url": "https://ecib.es/se-estrena-los-cangrejos-primer-largometraje-del-alumni-ruben-seca/",
+      "venues": [
+        "Cinemes Girona, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
+      "status": "announced"
+    },
+    {
       "id": "dd130e7273f0a6419db1",
       "title": "PROGRAMA DOBLE: DUNE PARTE UNO + PARTE DOS",
       "type": "special-screening",
@@ -57817,6 +57907,36 @@
       "status": "verified"
     },
     {
+      "id": "los-cangrejos-girona-2026-12-10",
+      "title": "Los Cangrejos · Coloquio",
+      "type": "colloquium",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-10T19:00:00+01:00",
+      "endDate": null,
+      "description": "Coloquio con el director, Rubén Seca.",
+      "url": "https://ecib.es/se-estrena-los-cangrejos-primer-largometraje-del-alumni-ruben-seca/",
+      "venues": [
+        "Cinemes Girona, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
+      "status": "announced"
+    },
+    {
+      "id": "tresc-lejos-de-los-arboles-girona-2026",
+      "title": "Lejos de los árboles · Preestreno",
+      "type": "special-screening",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-10T19:30:00+01:00",
+      "endDate": null,
+      "description": "Preestreno por invitación para socios de TRESC. Las invitaciones estarán disponibles desde el 8 de diciembre a las 18:00.",
+      "url": "https://www.tresc.cat/f/85329/preestrena-lejos-de-los-arboles/",
+      "venues": [
+        "Cinemes Girona, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
+      "status": "announced"
+    },
+    {
       "id": "22acd374fc68ce67b5c4",
       "title": "EIXAM — Dijous 10/12/26 20:00 + COL·LOQUI amb el director Òscar Bernàcer!",
       "type": "colloquium",
@@ -57827,6 +57947,21 @@
       "url": "https://espaitexas.cat/pelicula/eixam/",
       "observedAt": "2026-11-29T07:58:16.023791+00:00",
       "status": "verified"
+    },
+    {
+      "id": "casa-america-andariega-girona-2026",
+      "title": "Andariega · Coloquio con Raúl Soto",
+      "type": "colloquium",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-11T20:00:00+01:00",
+      "endDate": null,
+      "description": "Proyección de la Mostra de Cinema Colombià de Barcelona, seguida de un coloquio en línea con el director. Entrada gratuita con reserva previa.",
+      "url": "https://americat.barcelona/ca/estrena-dandariega--de-raul-soto-rodriguez",
+      "venues": [
+        "Cinemes Girona, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
+      "status": "announced"
     },
     {
       "id": "0a0105d4ab48db249840",
@@ -57865,6 +58000,21 @@
         "Cinemes Girona, Barcelona"
       ],
       "observedAt": "2026-11-22T18:14:23.721387+01:00",
+      "status": "announced"
+    },
+    {
+      "id": "los-cangrejos-girona-2026-12-13",
+      "title": "Los Cangrejos · Coloquio",
+      "type": "colloquium",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-13T20:00:00+01:00",
+      "endDate": null,
+      "description": "Coloquio con Rubén Seca y Miquel Escudero.",
+      "url": "https://ecib.es/se-estrena-los-cangrejos-primer-largometraje-del-alumni-ruben-seca/",
+      "venues": [
+        "Cinemes Girona, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
       "status": "announced"
     },
     {
@@ -57937,6 +58087,21 @@
       "url": "https://zumzeigcine.coop/cinema/films/putxs-en-pantalla-retratos-de-intimidad-violencias-en-disputa/",
       "observedAt": "2026-11-29T07:58:35.286604+00:00",
       "status": "verified"
+    },
+    {
+      "id": "los-cangrejos-girona-2026-12-17",
+      "title": "Los Cangrejos · Coloquio",
+      "type": "colloquium",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-17T20:00:00+01:00",
+      "endDate": null,
+      "description": "Coloquio con Rubén Seca y Alba Cros.",
+      "url": "https://ecib.es/se-estrena-los-cangrejos-primer-largometraje-del-alumni-ruben-seca/",
+      "venues": [
+        "Cinemes Girona, Barcelona"
+      ],
+      "observedAt": "2026-11-29T09:44:04.793562+01:00",
+      "status": "announced"
     },
     {
       "id": "167bb923af1be2e61e47",
