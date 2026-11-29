@@ -17386,6 +17386,137 @@
       ],
       "aliases": [],
       "mergedIds": []
+    },
+    {
+      "id": "movie-de0399bb0454c7c1e565",
+      "title": "Entre fronteras",
+      "originalTitle": "Between Borders",
+      "year": 2025,
+      "runtime": 90,
+      "ageRating": null,
+      "director": "Mark Freiburger",
+      "cast": [
+        "Elizabeth Tabish",
+        "Patrick Sabongui",
+        "Stelio Savante"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "synopsis": "Tras huir de la violencia étnica en Azerbaiyán y afrontar la hostilidad como refugiados en Rusia, Ivan y Violetta Petrosyan luchan por reconstruir su hogar junto a sus hijas. Amparados por el auxilio de una comunidad de fe, la familia emprenderá un prolongado viaje hacia los Estados Unidos para librar en los tribunales una determinante batalla ...",
+      "poster": "https://es.web.img3.acsta.net/c_160_213/img/8e/57/8e579da9b9632472f4cd788095a0873e.jpg",
+      "trailer": "https://www.filmaffinity.com/es/evideos.php?movie_id=979946",
+      "ratings": {
+        "imdb": {
+          "value": 6.1,
+          "scale": 10,
+          "max": 10,
+          "metric": "user_rating",
+          "status": "verified",
+          "source": "imdb_dataset",
+          "url": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+          "attribution": "IMDb non-commercial datasets",
+          "observedAt": "2026-11-27T08:17:39Z",
+          "searchUrl": "https://www.imdb.com/find/?q=Between+Borders&s=tt",
+          "imdbId": "tt31123933",
+          "titleUrl": "https://www.imdb.com/title/tt31123933/",
+          "votes": 393
+        },
+        "filmaffinity": {
+          "value": null,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film979946.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Entre+fronteras&stype=title",
+          "observedAt": "2026-11-27T08:18:57Z",
+          "status": "blocked",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating"
+        },
+        "rottenTomatoes": {
+          "value": null,
+          "scale": 100,
+          "url": "https://www.rottentomatoes.com/m/between_borders",
+          "searchUrl": "https://www.rottentomatoes.com/search?search=Between+Borders",
+          "observedAt": "2026-11-27T08:19:00.159206+00:00",
+          "status": "unrated",
+          "source": "rottenTomatoes",
+          "attribution": "Rotten Tomatoes",
+          "metric": "tomatometer",
+          "audience": {
+            "value": 98.0,
+            "scale": 100,
+            "url": "https://www.rottentomatoes.com/m/between_borders",
+            "searchUrl": "https://www.rottentomatoes.com/search?search=Between+Borders",
+            "observedAt": "2026-11-27T08:19:00.159206+00:00",
+            "status": "verified",
+            "source": "rottenTomatoes",
+            "attribution": "Rotten Tomatoes",
+            "metric": "popcornmeter"
+          }
+        }
+      },
+      "sourceUrl": "https://www.sensacine.com/peliculas/pelicula-1000014779/",
+      "sources": [
+        "https://www.sensacine.com/peliculas/pelicula-1000014779/"
+      ],
+      "filmaffinityId": "979946",
+      "imdbId": "tt31123933",
+      "aliases": [
+        "Between Borders",
+        "Entre fronteras"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "filmaffinity",
+          "url": "https://www.filmaffinity.com/es/film979946.html",
+          "observedAt": "2026-11-27T08:09:06.055545+00:00",
+          "status": "verified",
+          "identityStatus": "verified"
+        },
+        "cast": {
+          "source": "sensacine",
+          "url": "https://www.sensacine.com/cines/cine/E0608/",
+          "observedAt": "2026-11-27T08:06:05.701634+00:00",
+          "status": "verified"
+        },
+        "year": {
+          "source": "filmaffinity",
+          "url": "https://www.filmaffinity.com/es/film979946.html",
+          "observedAt": "2026-11-27T08:09:06.055545+00:00",
+          "identityStatus": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-31c294f66b20d432fae2",
+      "title": "Primavera",
+      "originalTitle": null,
+      "year": null,
+      "runtime": null,
+      "ageRating": null,
+      "director": null,
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01"
+    },
+    {
+      "id": "movie-e18eb5e6679b6464f04c",
+      "title": "Inside the Uffizi",
+      "originalTitle": null,
+      "year": null,
+      "runtime": null,
+      "ageRating": null,
+      "director": null,
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02"
     }
   ],
   "cinemas": [
@@ -20037,33 +20168,6 @@
       ]
     },
     {
-      "id": "c3594da12d12b75294cb",
-      "movieId": "movie-dc487abf227001d89aa4",
-      "cinemaId": "mooby-arenas",
-      "startsAt": "2026-11-29T15:30:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": "ca",
-        "subtitles": null,
-        "label": "Doblada · ca"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194815&language=%s&theatre=%s"
-      },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194815&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2026-11-29T07:58:06.544098+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
       "id": "52cb504b2e42852c36c3",
       "movieId": "movie-dc487abf227001d89aa4",
       "cinemaId": "mooby-arenas",
@@ -20112,6 +20216,33 @@
       "bookingUrl": null,
       "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
       "observedAt": "2026-11-29T07:58:09.019271+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "c3594da12d12b75294cb",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "mooby-arenas",
+      "startsAt": "2026-11-29T15:30:00+01:00",
+      "language": {
+        "version": "Doblada",
+        "audio": "ca",
+        "subtitles": null,
+        "label": "Doblada · ca"
+      },
+      "formats": [
+        "Digital"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194815&language=%s&theatre=%s"
+      },
+      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=194815&language=%s&theatre=%s",
+      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
+      "observedAt": "2026-11-29T07:58:06.544098+00:00",
       "status": "verified",
       "room": null
     },
@@ -26284,30 +26415,6 @@
       "room": null
     },
     {
-      "id": "f9f44ba114ef88b0bd93",
-      "movieId": "movie-cf1d3edf8403e6561c2a",
-      "cinemaId": "zumzeig",
-      "startsAt": "2026-11-29T19:15:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38469/105191"
-      },
-      "bookingUrl": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38469/105191",
-      "sourceUrl": "https://zumzeigcine.coop/cinema/films/la-libertad-doble/",
-      "observedAt": "2026-11-29T07:58:05.266522+00:00",
-      "status": "verified"
-    },
-    {
       "id": "8a64e4edca8e26af20f2",
       "movieId": "movie-cf1d3edf8403e6561c2a",
       "cinemaId": "zumzeig",
@@ -26333,6 +26440,30 @@
       "observedAt": "2026-11-29T07:58:37.974669+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "f9f44ba114ef88b0bd93",
+      "movieId": "movie-cf1d3edf8403e6561c2a",
+      "cinemaId": "zumzeig",
+      "startsAt": "2026-11-29T19:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "es",
+        "subtitles": null,
+        "label": "VO"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38469/105191"
+      },
+      "bookingUrl": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38469/105191",
+      "sourceUrl": "https://zumzeigcine.coop/cinema/films/la-libertad-doble/",
+      "observedAt": "2026-11-29T07:58:05.266522+00:00",
+      "status": "verified"
     },
     {
       "id": "9b194294a364903b4eac",
@@ -29319,30 +29450,6 @@
       "room": null
     },
     {
-      "id": "c2612380a025716b3729",
-      "movieId": "movie-6cda2d07afd6bbff93cb",
-      "cinemaId": "zumzeig",
-      "startsAt": "2026-11-29T21:30:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "de",
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38184/105199"
-      },
-      "bookingUrl": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38184/105199",
-      "sourceUrl": "https://zumzeigcine.coop/cinema/films/rose/",
-      "observedAt": "2026-11-29T07:58:06.823049+00:00",
-      "status": "verified"
-    },
-    {
       "id": "072a6d18a4d3f921caef",
       "movieId": "movie-6cda2d07afd6bbff93cb",
       "cinemaId": "zumzeig",
@@ -29368,6 +29475,30 @@
       "observedAt": "2026-11-29T07:58:37.974669+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "c2612380a025716b3729",
+      "movieId": "movie-6cda2d07afd6bbff93cb",
+      "cinemaId": "zumzeig",
+      "startsAt": "2026-11-29T21:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "de",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38184/105199"
+      },
+      "bookingUrl": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38184/105199",
+      "sourceUrl": "https://zumzeigcine.coop/cinema/films/rose/",
+      "observedAt": "2026-11-29T07:58:06.823049+00:00",
+      "status": "verified"
     },
     {
       "id": "cfccc71c1fb81bb46b24",
@@ -31931,6 +32062,156 @@
       ]
     },
     {
+      "id": "2cd039489a479e1c24e6",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831320?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831320",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "bf88a84f91605ee47353",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834744?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834744",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "e28fa6a56a1d537a77bd",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831925?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831925",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "89861fe2ab7ee65669f3",
+      "movieId": "movie-de0399bb0454c7c1e565",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831681?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831681",
+        "https://barcelona.cines-verdi.com/entre-fronteras"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "3af3691895d6cd329b48",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2836784?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2836784",
+        "https://barcelona.cines-verdi.com/el-director"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "566e3e6056926b466d32",
       "movieId": "movie-66ab69c6ccf914a36950",
       "cinemaId": "cinesa-som",
@@ -32971,6 +33252,36 @@
       "room": null
     },
     {
+      "id": "6798fb27b17a3761a560",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T17:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2836785?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2836785",
+        "https://barcelona.cines-verdi.com/el-director"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "088e68c6c43fd9281396",
       "movieId": "movie-5cfbe963f90bee8a46a6",
       "cinemaId": "yelmo-maquinista",
@@ -33129,6 +33440,36 @@
       "room": null
     },
     {
+      "id": "5bea4dd78b3945e5c820",
+      "movieId": "movie-fe73434d02a7214e8f07",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T18:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2837152?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2837152",
+        "https://barcelona.cines-verdi.com/sentido-y-sensibilidad"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "858a6180c96b636cb29b",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -33210,6 +33551,66 @@
       "room": null
     },
     {
+      "id": "3d33f3d93840cf02dc7e",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T18:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834745?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834745",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "5eb0657973ac925ff4f3",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T18:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831926?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831926",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "4dc251f511fb40fb9df6",
       "movieId": "movie-f02567484b815cef1bc6",
       "cinemaId": "yelmo-maquinista",
@@ -33235,6 +33636,36 @@
       "observedAt": "2026-11-29T07:58:31.778400+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "a206224a50c40c22a57e",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T18:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831321?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831321",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "c9f8cf404fdf8770c79b",
@@ -34398,6 +34829,36 @@
       "status": "verified"
     },
     {
+      "id": "c1ab6b37620cdaebd418",
+      "movieId": "movie-9ed40467826bad796eb0",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2837183?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2837183",
+        "https://barcelona.cines-verdi.com/ruega-por-nosotras"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "f9b15445c1479248d917",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "cinesa-diagonal",
@@ -34583,6 +35044,66 @@
       "room": null
     },
     {
+      "id": "057d079d637588af1249",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831322?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831322",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "07307eda857305623f56",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831927?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831927",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "b708315e5539b2d16b6d",
       "movieId": "movie-725de0db6bdc39f214b6",
       "cinemaId": "renoir-floridablanca",
@@ -34608,6 +35129,36 @@
       "observedAt": "2026-11-29T07:58:33.723859+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "2cf6ab484a9520068689",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T20:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834746?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834746",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "40915bdcbe9406f69781",
@@ -34766,6 +35317,36 @@
       "sources": [
         "https://espaitexas.cat/pelicula/sanguine/"
       ]
+    },
+    {
+      "id": "187f7d2855d335bfdf54",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T20:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2836786?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2836786",
+        "https://barcelona.cines-verdi.com/el-director"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "fd41714f1c62f96932f5",
@@ -35866,6 +36447,36 @@
       "room": null
     },
     {
+      "id": "aa7cc9e8f86310178567",
+      "movieId": "movie-40a19c5c4fa38a813412",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T22:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2832974?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2832974",
+        "https://barcelona.cines-verdi.com/hope"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "4d1d4a1e992ceadcfbde",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "cinesa-diagonal",
@@ -36076,6 +36687,66 @@
       "room": null
     },
     {
+      "id": "5a93d5de36c4f7fa5756",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T22:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831323?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831323",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "47f31fb600d8f4ddccbe",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T22:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831928?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831928",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "1cae4f37f7429fb005b8",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -36182,6 +36853,36 @@
       "room": null
     },
     {
+      "id": "52abf1b57447f75fb168",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T22:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834747?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834747",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "a1ab7f406f32a8903ad6",
       "movieId": "movie-7fe506d59904e2e6748b",
       "cinemaId": "cinesa-diagonal",
@@ -36234,6 +36935,36 @@
       "observedAt": "2026-11-29T07:58:30.378482+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "809e05df80ceb9089a27",
+      "movieId": "movie-d763cadbf93cfea1fccb",
+      "cinemaId": "verdi",
+      "startsAt": "2026-11-30T22:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2835111?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2835111",
+        "https://barcelona.cines-verdi.com/la-invitacion"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "2cad455da4aaf08a4267",
@@ -37168,6 +37899,156 @@
       "sources": [
         "https://espaitexas.cat/pelicula/la-invasio-dels-barbars/"
       ]
+    },
+    {
+      "id": "4a03cbf109f479941446",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831325?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831325",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "c14598cfbdd4558b6637",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834748?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834748",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "8d0eb241d0deaad1c226",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831929?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831929",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "c8afdf0e2457810c4982",
+      "movieId": "movie-de0399bb0454c7c1e565",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831682?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831682",
+        "https://barcelona.cines-verdi.com/entre-fronteras"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "80044c40c54ab9c53260",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2836788?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2836788",
+        "https://barcelona.cines-verdi.com/el-director"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "eb46520608bc47b28f42",
@@ -38108,6 +38989,36 @@
       "room": null
     },
     {
+      "id": "eefc68a7a7c9a7d05fd4",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T17:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2836789?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2836789",
+        "https://barcelona.cines-verdi.com/el-director"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "4fd605bc6daa78bdbfdf",
       "movieId": "movie-49b9a30707ddf95805fa",
       "cinemaId": "malda",
@@ -38294,6 +39205,36 @@
       "room": null
     },
     {
+      "id": "378bfa2d7cafb2fbfb63",
+      "movieId": "movie-fe73434d02a7214e8f07",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T18:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2837153?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2837153",
+        "https://barcelona.cines-verdi.com/sentido-y-sensibilidad"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "14b091af7aa46a9e3a6e",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -38346,6 +39287,66 @@
       "observedAt": "2026-11-29T07:58:33.723859+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "e605d0cd0ef35f51c505",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T18:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834749?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834749",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "f341e3a288a1b093c3cc",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T18:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831930?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831930",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "f16c2d4e2c02649eaf2d",
@@ -38431,6 +39432,36 @@
       "sources": [
         "https://espaitexas.cat/pelicula/cites-la-pel·licula/"
       ]
+    },
+    {
+      "id": "4ed583bc0eec345f5a3d",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T18:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831326?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831326",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "6c7fd5d6f20e1bf7db8e",
@@ -39537,6 +40568,36 @@
       "room": null
     },
     {
+      "id": "48c5a1c11fce774378b7",
+      "movieId": "movie-9ed40467826bad796eb0",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2837184?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2837184",
+        "https://barcelona.cines-verdi.com/ruega-por-nosotras"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "11dd04deea759c04a55d",
       "movieId": "movie-d18a9b1b2d22a65c2df2",
       "cinemaId": "renoir-floridablanca",
@@ -39782,6 +40843,66 @@
       "room": null
     },
     {
+      "id": "de96f2a042c89bf661fa",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831327?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831327",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "acfb1606855a20cf949f",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831931?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831931",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "937c005917392ccd438c",
       "movieId": "movie-725de0db6bdc39f214b6",
       "cinemaId": "renoir-floridablanca",
@@ -39807,6 +40928,36 @@
       "observedAt": "2026-11-29T07:58:33.723859+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "24d0b24d49ae0f827d46",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T20:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834750?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834750",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "690c4662a52a78a46d22",
@@ -39913,6 +41064,36 @@
       "sources": [
         "https://espaitexas.cat/pelicula/sucia-per-que-no-vas-fer-res/"
       ]
+    },
+    {
+      "id": "1c4a28eedd4124f145df",
+      "movieId": "movie-31c294f66b20d432fae2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T20:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2838021?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2838021",
+        "https://barcelona.cines-verdi.com/primavera"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "0809cd4812229ae2b529",
@@ -41172,6 +42353,36 @@
       "room": null
     },
     {
+      "id": "226d98a359ef22457a40",
+      "movieId": "movie-40a19c5c4fa38a813412",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T22:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2832975?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2832975",
+        "https://barcelona.cines-verdi.com/hope"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "f35d7bc42b7f2f5de976",
       "movieId": "movie-9ffdf52d4edef5052447",
       "cinemaId": "cinesa-diagonal-mar",
@@ -41301,6 +42512,66 @@
       "room": null
     },
     {
+      "id": "01d96850c64ad14338a2",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T22:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831328?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831328",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "e68642c746000721263a",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T22:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831932?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831932",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "606d7529a491764139f6",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -41355,6 +42626,36 @@
       "room": null
     },
     {
+      "id": "ecec493059df59c9e225",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T22:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834751?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834751",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "407c54419d5181b8c923",
       "movieId": "movie-f1c0de249277440d3c5c",
       "cinemaId": "cinesa-som",
@@ -41380,6 +42681,36 @@
       "observedAt": "2026-11-29T07:58:30.378482+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "a52f8f574aba976f587f",
+      "movieId": "movie-d763cadbf93cfea1fccb",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-01T22:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-01",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2835112?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2835112",
+        "https://barcelona.cines-verdi.com/la-invitacion"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "889590c3adc67fcc0860",
@@ -42330,6 +43661,156 @@
       "sources": [
         "https://espaitexas.cat/pelicula/cronos/"
       ]
+    },
+    {
+      "id": "83ca22e9b0095b23a6a4",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831330?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831330",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "0bdb5c035d79d3788392",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834752?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834752",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "df169c7c07f016481a89",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831933?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831933",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "412d38c2d78d72c6d254",
+      "movieId": "movie-de0399bb0454c7c1e565",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831683?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831683",
+        "https://barcelona.cines-verdi.com/entre-fronteras"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "a8c44cfc9402fe29105d",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2836791?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2836791",
+        "https://barcelona.cines-verdi.com/el-director"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "e212eb7200d514e8cb2f",
@@ -43361,6 +44842,36 @@
       ]
     },
     {
+      "id": "7d54028ac443cc7598f7",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T17:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2836792?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2836792",
+        "https://barcelona.cines-verdi.com/el-director"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "e56b6692b235fa0b552d",
       "movieId": "movie-5cfbe963f90bee8a46a6",
       "cinemaId": "yelmo-maquinista",
@@ -43602,6 +45113,66 @@
       "room": null
     },
     {
+      "id": "0ac6b97e0bf2f72a34b7",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T18:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834753?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834753",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "347ca4b3f507b5d58217",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T18:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831934?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831934",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "9a04516823663a1d6b3d",
       "movieId": "movie-f02567484b815cef1bc6",
       "cinemaId": "yelmo-maquinista",
@@ -43627,6 +45198,66 @@
       "observedAt": "2026-11-29T07:58:31.778400+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "2a22600da78dede55b8d",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T18:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831331?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831331",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "d2987f6dc99a8788c85e",
+      "movieId": "movie-e18eb5e6679b6464f04c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T18:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2832992?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2832992",
+        "https://barcelona.cines-verdi.com/inside-the-uffizi"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "f9548a2268b61c515b22",
@@ -44871,6 +46502,36 @@
       "room": null
     },
     {
+      "id": "680a33e10b11d5172d61",
+      "movieId": "movie-9ed40467826bad796eb0",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2837185?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2837185",
+        "https://barcelona.cines-verdi.com/ruega-por-nosotras"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "caa122a1ffd2cfe19fcf",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "cinesa-diagonal",
@@ -45029,6 +46690,66 @@
       "room": null
     },
     {
+      "id": "08c83a06c09702e6881e",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831332?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831332",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "cf4e618d69e8285b1994",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831935?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831935",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "8655d5edc5d975adf52f",
       "movieId": "movie-725de0db6bdc39f214b6",
       "cinemaId": "renoir-floridablanca",
@@ -45081,6 +46802,36 @@
       "observedAt": "2026-11-29T07:58:23.851424+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "8fcb6ab4917099919a3c",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T20:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834754?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834754",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "9198f44aed84bd8d901e",
@@ -46388,6 +48139,36 @@
       "room": null
     },
     {
+      "id": "890c8ed67926ce6483f3",
+      "movieId": "movie-40a19c5c4fa38a813412",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T22:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2832976?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2832976",
+        "https://barcelona.cines-verdi.com/hope"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "f1b9d80501b310778f9e",
       "movieId": "movie-9ffdf52d4edef5052447",
       "cinemaId": "cinesa-diagonal-mar",
@@ -46569,6 +48350,66 @@
       "room": null
     },
     {
+      "id": "3b19f98960205c61f191",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T22:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831333?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831333",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "28ef0ecacc4a489067f4",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T22:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831936?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831936",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "b2a3756a80e9070126a7",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -46648,6 +48489,36 @@
       "room": null
     },
     {
+      "id": "53dbddaf6f8d0431e112",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T22:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834755?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834755",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "b227999d1b9c00f3174e",
       "movieId": "movie-7fe506d59904e2e6748b",
       "cinemaId": "cinesa-diagonal",
@@ -46700,6 +48571,36 @@
       "observedAt": "2026-11-29T07:58:30.378482+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "cbef8500c80d68afb3d7",
+      "movieId": "movie-d763cadbf93cfea1fccb",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T22:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2835113?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2835113",
+        "https://barcelona.cines-verdi.com/la-invitacion"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "c57e25ac9dc14970ca4c",
@@ -47603,6 +49504,156 @@
       "sources": [
         "https://espaitexas.cat/pelicula/cronos/"
       ]
+    },
+    {
+      "id": "5f3f260c52fd3431f3e4",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831335?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831335",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "777d6f7ccd24ef8d07f4",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834757?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834757",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "1106547d535f65b7b7cf",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831937?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831937",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "eea78cadfe61c8f788c0",
+      "movieId": "movie-de0399bb0454c7c1e565",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831684?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831684",
+        "https://barcelona.cines-verdi.com/entre-fronteras"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "ed88248359cfb19e7f92",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2836795?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2836795",
+        "https://barcelona.cines-verdi.com/el-director"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "e77b86c770e34bac5b19",
@@ -48612,6 +50663,36 @@
       ]
     },
     {
+      "id": "a20697ca4186c48abc9b",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T17:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2836796?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2836796",
+        "https://barcelona.cines-verdi.com/el-director"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "8d08589ab7d52678a079",
       "movieId": "movie-5cfbe963f90bee8a46a6",
       "cinemaId": "yelmo-maquinista",
@@ -48852,6 +50933,66 @@
       "room": null
     },
     {
+      "id": "ab17e14d956a360d7b1f",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T18:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834758?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834758",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "4ba51358245e91a50b9f",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T18:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831938?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831938",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "8f69d958aeb785b0f19f",
       "movieId": "movie-f02567484b815cef1bc6",
       "cinemaId": "yelmo-maquinista",
@@ -48910,6 +51051,36 @@
       "sources": [
         "https://espaitexas.cat/pelicula/la-invasio-dels-barbars/"
       ]
+    },
+    {
+      "id": "949f2606a61f3262d2e9",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T18:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831336?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831336",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "794df14daf29f517e2b1",
@@ -50073,6 +52244,36 @@
       "room": null
     },
     {
+      "id": "66d4d7ec4fc04f3fdc44",
+      "movieId": "movie-9ed40467826bad796eb0",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2837186?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2837186",
+        "https://barcelona.cines-verdi.com/ruega-por-nosotras"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "523eeb8193177a8ca0fd",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "cinesa-diagonal",
@@ -50204,6 +52405,66 @@
       "room": null
     },
     {
+      "id": "4a0a890717426c896562",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831337?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831337",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "4018c738bd49a130f449",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831939?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831939",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "caea0e5510e8e7557ed6",
       "movieId": "movie-5cfbe963f90bee8a46a6",
       "cinemaId": "cinesa-diagonal",
@@ -50229,6 +52490,36 @@
       "observedAt": "2026-11-29T07:58:23.851424+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "c15304622990599e0a7c",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T20:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834759?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834759",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "a4de60cd74058187dacb",
@@ -50418,6 +52709,36 @@
       "sources": [
         "https://espaitexas.cat/pelicula/sanguine/"
       ]
+    },
+    {
+      "id": "831fc4feee71d2f683f4",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T20:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2836797?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2836797",
+        "https://barcelona.cines-verdi.com/el-director"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "335a1b3a507967f8a58d",
@@ -51492,6 +53813,36 @@
       "room": null
     },
     {
+      "id": "a0b961e5da9600394f8f",
+      "movieId": "movie-40a19c5c4fa38a813412",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T22:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2832977?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2832977",
+        "https://barcelona.cines-verdi.com/hope"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "9251043338540d55140d",
       "movieId": "movie-7c000575af2688dc70bc",
       "cinemaId": "cinesa-som",
@@ -51623,6 +53974,66 @@
       "room": null
     },
     {
+      "id": "1b4d68789b33131d4f51",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T22:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831338?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831338",
+        "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
+      "id": "da0df6b29e6ac89c4b2f",
+      "movieId": "movie-dc487abf227001d89aa4",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T22:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2831940?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831940",
+        "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "0c0ece561ad9326c5d1c",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -51702,6 +54113,36 @@
       "room": null
     },
     {
+      "id": "dfd55d18cf996184ce20",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T22:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2834760?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2834760",
+        "https://barcelona.cines-verdi.com/wild-horse-nine"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+    },
+    {
       "id": "045e868ce4e335c16d6c",
       "movieId": "movie-7fe506d59904e2e6748b",
       "cinemaId": "cinesa-diagonal",
@@ -51754,6 +54195,36 @@
       "observedAt": "2026-11-29T07:58:30.378482+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "f7579b120dc12576ab12",
+      "movieId": "movie-d763cadbf93cfea1fccb",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-03T22:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-03",
+      "observedAt": "2026-11-28T17:46:41+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/s/2835114?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2835114",
+        "https://barcelona.cines-verdi.com/la-invitacion"
+      ],
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
     },
     {
       "id": "983cc4853b53fd2084d9",
@@ -58383,12 +60854,12 @@
     {
       "cinemaId": "verdi",
       "status": "partial",
-      "sessions": 39,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
-      "checkedAt": "2026-11-29T08:57:57.920405+01:00",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
+      "sessions": 117,
+      "message": "Cobertura parcial. FilmAgenda FDB acredita horarios del 30 de noviembre al 3 de diciembre en la cartelera compartida de Verdi y Verdi Park.",
+      "checkedAt": "2026-11-29T10:01:05.489620+01:00",
+      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-11-30",
       "programmeStatus": "partial",
-      "verifiedSessions": 37,
+      "verifiedSessions": 115,
       "staleSessions": 2
     },
     {
