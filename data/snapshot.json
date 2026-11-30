@@ -50198,8 +50198,8 @@
       "cinemaId": "verdi",
       "startsAt": "2026-12-11",
       "endDate": "2026-12-15",
-      "description": "Cinecittà reúne ocho largometrajes, una competición de cortometrajes y encuentros con cineastas en Cines Verdi y Verdi Park. El programa por día y sala queda pendiente de confirmación.",
-      "url": "https://filmitalia.org/en/festival/70847/",
+      "description": "La selección de largometrajes de Cinecittà incluye Alberi erranti, Armony, Che Dio perdona a tutti, Il Cileno, La città dei vivi, FÖA – C’era una volta il futuro, Idda y Scherzetto. La Mostra también programa cortometrajes de SIC@SIC y encuentros con cineastas. Quedan por confirmar los horarios y la sala de cada proyección.",
+      "url": "https://filmitalia.org/it/festival/70847/",
       "venues": [
         "Cinemes Verdi, Carrer de Verdi, 32, Barcelona",
         "Cinemes Verdi Park, Carrer de Torrijos, 49, Barcelona"
@@ -50211,7 +50211,7 @@
           "endDate": "2026-12-15"
         }
       ],
-      "observedAt": "2026-11-30T09:20:00.171015+01:00",
+      "observedAt": "2026-11-30T09:37:07.957364+01:00",
       "status": "announced"
     },
     {
