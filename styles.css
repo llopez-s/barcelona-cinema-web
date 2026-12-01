@@ -157,7 +157,7 @@ a.rating:hover .rating-source { text-decoration: underline; }
 a.session-time { text-decoration: none; }
 a.session-time:hover { background: var(--yellow); }
 .ticket-arrow { font-size: 14px; }
-.session-language { font-size: 10px; margin-top: 4px; overflow-wrap: anywhere; }
+.session-room, .session-language { font-size: 10px; margin-top: 4px; overflow-wrap: anywhere; }
 .session-price { color: var(--muted); font-size: 10px; margin-top: 4px; overflow-wrap: anywhere; }
 .session-source { display: flex; flex-wrap: wrap; gap: 8px; font-size: 10px; margin-top: 6px; }
 .session-state { display: block; color: var(--muted); font-size: 10px; margin-top: 4px; }

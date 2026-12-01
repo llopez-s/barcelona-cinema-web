@@ -42,7 +42,7 @@
   const state = {
     snapshot: null, view: 'listings', loading: true, initializing: true, starting: false, running: false,
     snapshotError: '', monitorError: '', statusError: '', refreshError: '', statusKnown: false,
-    pollTimer: null, statusEpoch: 0, snapshotEpoch: 0, failures: 0, snapshotFingerprint: '', snapshotEtag: '', lastSnapshotRead: 0,
+    viewTimer: null, pollTimer: null, statusEpoch: 0, snapshotEpoch: 0, failures: 0, snapshotFingerprint: '', snapshotEtag: '', lastSnapshotRead: 0,
     dialogOpener: null, dialogMovieId: '', deferredRender: false,
     watchedError: '', undoWatched: null, feedbackFocus: false,
   };
@@ -363,6 +363,7 @@
       && (filter.past || !starts || starts.getTime() >= Date.now());
   }
   function matchingMovies(filter) {
+    const now = Date.now();
     const sessionsByMovie = new Map();
     for (const session of state.snapshot.sessions) {
       const id = identifier(session.movieId);
@@ -382,7 +383,10 @@
       const allSessions = sessionsByMovie.get(identifier(movie.id)) || [];
       const sessions = allSessions.filter((session) => matchesSession(session, filter));
       if (!sessions.length && (allSessions.length || filter.cinema || filter.day || filter.timeFrom || filter.timeUntil || filter.language || filter.format)) continue;
-      const next = sessions.reduce((minimum, session) => Math.min(minimum, date(session.startsAt)?.getTime() ?? Infinity), Infinity);
+      const next = sessions.reduce((minimum, session) => {
+        const starts = date(session.startsAt)?.getTime();
+        return starts >= now ? Math.min(minimum, starts) : minimum;
+      }, Infinity);
       result.push({ movie, sessions, next, rating: rating.ratio });
     }
     result.sort((a, b) => {
@@ -428,6 +432,8 @@
       top.append(timeNode);
     }
     ticket.append(top);
+    const room = text(session.room);
+    if (room && !room.startsWith('phenomena-session:')) ticket.append(element('p', 'session-room', room));
     const version = element('p', 'session-language', [languageLabel(session.language), ...strings(session.formats)].join(' · '));
     version.title = text(session.language?.label) ? `Texto de la fuente: ${text(session.language.label)}` : '';
     ticket.append(version);
@@ -866,6 +872,37 @@
     if (state.view === 'events') renderEvents();
     if (state.view === 'coverage') renderCoverage();
   }
+  function scheduleViewClock() {
+    window.clearTimeout(state.viewTimer);
+    const now = Date.now();
+    const today = dayKey(new Date(now));
+    let next = Infinity;
+    function consider(value, after) {
+      if (!text(value).includes('T')) return;
+      const at = date(value)?.getTime() + after;
+      if (at > now && at < next) next = at;
+    }
+    function considerEvent(event) {
+      consider(event.startsAt, event.endDate ? 0 : 1);
+      consider(event.endDate, 1);
+    }
+    for (const session of state.snapshot.sessions) consider(session.startsAt, 1);
+    for (const event of state.snapshot.events) {
+      considerEvent(event);
+      for (const period of array(event.venuePeriods)) if (record(period)) considerEvent(period);
+    }
+    // Madrid changes calendar day on a whole UTC hour, including on DST weekends.
+    const hour = 3600000;
+    const delay = Math.min(next - now, hour - now % hour);
+    state.viewTimer = window.setTimeout(() => {
+      const current = Date.now();
+      if (current >= next || dayKey(new Date(current)) !== today) {
+        renderHeader();
+        renderView();
+      }
+      scheduleViewClock();
+    }, delay);
+  }
   function changeView(view, focus = false) {
     state.view = view;
     document.querySelectorAll('[data-view]').forEach((tab) => {
@@ -931,6 +968,7 @@
       if (changed) {
         state.snapshot = snapshot;
         updateFilterOptions();
+        scheduleViewClock();
       }
       state.snapshotEtag = etag;
       state.snapshotFingerprint = fingerprint;
