@@ -25283,15 +25283,16 @@
         "url": "https://barcelona.cines-verdi.com/precios"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://cinemotionapp.com/es/cines/barcelona/sala/verdi?fecha=2026-12-02",
-      "observedAt": "2026-11-28T17:46:41+00:00",
-      "status": "stale",
+      "sourceUrl": "https://www.filmagenda.es/cine/verdi-barcelona",
+      "observedAt": "2026-12-02T10:02:19.639403+00:00",
+      "status": "verified",
       "room": null,
       "sources": [
+        "https://www.filmagenda.es/cine/verdi-barcelona",
         "https://www.filmagenda.es/s/2832992?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2832992",
         "https://barcelona.cines-verdi.com/inside-the-uffizi"
       ],
-      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park. · Hora corroborada en la cartelera de FilmAgenda del 2/12."
     },
     {
       "id": "f9548a2268b61c515b22",
@@ -48589,6 +48590,36 @@
       "observedAt": "2026-11-05T08:03:00.068825+00:00",
       "status": "stale",
       "room": "SALA 01"
+    },
+    {
+      "id": "c3c6bcaed3faeaf9fe7f",
+      "movieId": "movie-e18eb5e6679b6464f04c",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-02T11:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/precios"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.filmagenda.es/cine/verdi-park",
+      "observedAt": "2026-12-02T10:02:22.230871+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.filmagenda.es/cine/verdi-park",
+        "https://barcelona.cines-verdi.com/inside-the-uffizi"
+      ],
+      "notes": "Horario de FilmAgenda FDB. Cartelera agrupada de Verdi y Verdi Park."
     }
   ],
   "events": [
@@ -49654,13 +49685,13 @@
     {
       "cinemaId": "verdi",
       "status": "partial",
-      "sessions": 59,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
-      "checkedAt": "2026-12-02T09:02:52.260914+01:00",
+      "sessions": 60,
+      "message": "Cobertura parcial. Horarios de Inside the Uffizi contrastados con FilmAgenda.",
+      "checkedAt": "2026-12-02T11:06:39.178924+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
       "programmeStatus": "partial",
-      "verifiedSessions": 35,
-      "staleSessions": 24
+      "verifiedSessions": 37,
+      "staleSessions": 23
     },
     {
       "cinemaId": "yelmo-comedia",
