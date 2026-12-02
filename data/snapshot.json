@@ -1137,6 +1137,22 @@
           "imdbId": "tt42162211",
           "titleUrl": "https://www.imdb.com/title/tt42162211/"
         },
+        "filmaffinity": {
+          "value": 6.5,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film574051.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=BAILAR+LA+MUERTE&stype=title",
+          "observedAt": "2026-11-30T17:07:12.563232+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:17:56Z"
+          }
+        },
         "rottenTomatoes": {
           "value": null,
           "scale": 100,
@@ -1351,6 +1367,22 @@
           "titleUrl": "https://www.imdb.com/title/tt16115226/",
           "votes": 17
         },
+        "filmaffinity": {
+          "value": 5.8,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film521359.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Un+hombre+en+un+puente&stype=title",
+          "observedAt": "2026-11-30T17:07:35.544971+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:17:02Z"
+          }
+        },
         "rottenTomatoes": {
           "value": null,
           "scale": 100,
@@ -1466,6 +1498,22 @@
           "imdbId": "tt34966140",
           "titleUrl": "https://www.imdb.com/title/tt34966140/",
           "votes": 5321
+        },
+        "filmaffinity": {
+          "value": 5.6,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film580952.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Ahora+los+suegros+son+ellos&stype=title",
+          "observedAt": "2026-11-30T17:06:49.425555+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:16:56Z"
+          }
         },
         "rottenTomatoes": {
           "value": 36.0,
@@ -2003,6 +2051,22 @@
           "titleUrl": "https://www.imdb.com/title/tt27369017/",
           "votes": 38263
         },
+        "filmaffinity": {
+          "value": 6.1,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film761467.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Hope&stype=title",
+          "observedAt": "2026-11-30T17:11:23.882018+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:18:20Z"
+          }
+        },
         "rottenTomatoes": {
           "value": 79.0,
           "scale": 100,
@@ -2108,6 +2172,22 @@
           "imdbId": "tt37803364",
           "titleUrl": "https://www.imdb.com/title/tt37803364/",
           "votes": 6619
+        },
+        "filmaffinity": {
+          "value": 7.0,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film240529.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Un+amor+posible&stype=title",
+          "observedAt": "2026-11-30T17:07:47.477936+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:18:28Z"
+          }
         },
         "rottenTomatoes": {
           "value": 97.0,
@@ -2323,6 +2403,22 @@
           "titleUrl": "https://www.imdb.com/title/tt36955518/",
           "votes": 1943
         },
+        "filmaffinity": {
+          "value": 7.3,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film291449.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=JIM+QUEEN&stype=title",
+          "observedAt": "2026-09-05T10:50:26.722911+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:20:40Z"
+          }
+        },
         "rottenTomatoes": {
           "value": 96.0,
           "scale": 100,
@@ -2424,6 +2520,22 @@
           "imdbId": "tt30811432",
           "titleUrl": "https://www.imdb.com/title/tt30811432/",
           "votes": 11
+        },
+        "filmaffinity": {
+          "value": 2.9,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film345522.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Hora+y+veinte&stype=title",
+          "observedAt": "2026-11-30T17:07:04.315060+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:17:47Z"
+          }
         },
         "rottenTomatoes": {
           "value": null,
@@ -3553,6 +3665,22 @@
           "titleUrl": "https://www.imdb.com/title/tt0078748/",
           "votes": 1084970
         },
+        "filmaffinity": {
+          "value": 8.1,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film708792.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=ALIEN%2C+EL+OCTAVO+PASAJERO&stype=title",
+          "observedAt": "2026-11-30T17:08:02.832697+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:18:51Z"
+          }
+        },
         "rottenTomatoes": {
           "value": 93.0,
           "scale": 100,
@@ -3656,6 +3784,22 @@
           "titleUrl": "https://www.imdb.com/title/tt0072684/",
           "votes": 210807
         },
+        "filmaffinity": {
+          "value": 7.9,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film921503.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=BARRY+LYNDON&stype=title",
+          "observedAt": "2026-11-30T17:08:27.387816+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:19:36Z"
+          }
+        },
         "rottenTomatoes": {
           "value": 77.0,
           "scale": 100,
@@ -3753,6 +3897,22 @@
           "imdbId": "tt38058097",
           "titleUrl": "https://www.imdb.com/title/tt38058097/",
           "votes": 4998
+        },
+        "filmaffinity": {
+          "value": 7.6,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film525057.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=CLUB+KID&stype=title",
+          "observedAt": "2026-11-30T17:08:00.417522+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:18:45Z"
+          }
         },
         "rottenTomatoes": {
           "value": 98.0,
@@ -3996,6 +4156,22 @@
           "titleUrl": "https://www.imdb.com/title/tt15239678/",
           "votes": 810777
         },
+        "filmaffinity": {
+          "value": 7.6,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film180929.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=DUNE%3A+PARTE+DOS&stype=title",
+          "observedAt": "2026-11-30T17:08:12.449325+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:18:49Z"
+          }
+        },
         "rottenTomatoes": {
           "value": 92.0,
           "scale": 100,
@@ -4229,6 +4405,22 @@
           "titleUrl": "https://www.imdb.com/title/tt0074811/",
           "votes": 52431
         },
+        "filmaffinity": {
+          "value": 7.5,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film968575.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=EL+QUIM%C3%89RICO+INQUILINO&stype=title",
+          "observedAt": "2026-11-30T17:08:10.164092+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:19:08Z"
+          }
+        },
         "rottenTomatoes": {
           "value": 86.0,
           "scale": 100,
@@ -4327,6 +4519,22 @@
           "source": "imdb",
           "attribution": "IMDb",
           "metric": "user_rating"
+        },
+        "filmaffinity": {
+          "value": 7.3,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film746294.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=EL+SENTIDO+DE+LA+VIDA&stype=title",
+          "observedAt": "2026-11-30T17:08:20.442588+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:19:24Z"
+          }
         },
         "rottenTomatoes": {
           "value": 86.0,
@@ -5031,6 +5239,22 @@
           "imdbId": "tt15791034",
           "titleUrl": "https://www.imdb.com/title/tt15791034/",
           "votes": 282776
+        },
+        "filmaffinity": {
+          "value": 6.2,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film880123.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=PHANTASMA+2026%3A+BARBARIAN&stype=title",
+          "observedAt": "2026-12-01T08:10:06.351430+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:20:52Z"
+          }
         },
         "rottenTomatoes": {
           "value": 92.0,
@@ -6656,6 +6880,22 @@
           "titleUrl": "https://www.imdb.com/title/tt0166896/",
           "votes": 110875
         },
+        "filmaffinity": {
+          "value": 7.8,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film378700.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=THE+STRAIGHT+STORY%3A+UNA+HISTORIA+VERDADERA&stype=title",
+          "observedAt": "2026-11-30T17:07:49.923960+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:18:34Z"
+          }
+        },
         "rottenTomatoes": {
           "value": 95.0,
           "scale": 100,
@@ -7289,6 +7529,22 @@
           "titleUrl": "https://www.imdb.com/title/tt10794054/",
           "votes": 11025
         },
+        "filmaffinity": {
+          "value": 6.2,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film796217.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Oro+sin+ley&stype=title",
+          "observedAt": "2026-11-30T17:06:53.989325+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:17:40Z"
+          }
+        },
         "rottenTomatoes": {
           "value": 93.0,
           "scale": 100,
@@ -7775,6 +8031,22 @@
           "imdbId": "tt36408401",
           "titleUrl": "https://www.imdb.com/title/tt36408401/",
           "votes": 5117
+        },
+        "filmaffinity": {
+          "value": 7.3,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film630924.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Las+nuevas+desventuras+de+Cliff+Booth&stype=title",
+          "observedAt": "2026-11-30T17:06:59.549459+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:17:16Z"
+          }
         },
         "rottenTomatoes": {
           "value": 77.0,
@@ -12770,6 +13042,22 @@
           "imdbId": "tt38077943",
           "titleUrl": "https://www.imdb.com/title/tt38077943/",
           "votes": 3426
+        },
+        "filmaffinity": {
+          "value": 6.4,
+          "scale": 10,
+          "url": "https://www.filmaffinity.com/es/film992434.html",
+          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Hechizo%3A+Bienvenidos+a+Hexe&stype=title",
+          "observedAt": "2026-11-30T17:06:09.842229+00:00",
+          "status": "verified",
+          "source": "filmaffinity",
+          "attribution": "FilmAffinity",
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:17:02Z"
+          }
         },
         "rottenTomatoes": {
           "value": null,
