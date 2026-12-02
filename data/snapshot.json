@@ -25269,10 +25269,10 @@
       "cinemaId": "verdi",
       "startsAt": "2026-12-02T18:15:00+01:00",
       "language": {
-        "version": null,
+        "version": "VO",
         "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
+        "subtitles": "es",
+        "label": "VO · sub. es"
       },
       "formats": [],
       "price": {
@@ -25292,7 +25292,7 @@
         "https://www.filmagenda.es/s/2832992?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2832992",
         "https://barcelona.cines-verdi.com/inside-the-uffizi"
       ],
-      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park. · Hora corroborada en la cartelera de FilmAgenda del 2/12."
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park. · Hora corroborada en la cartelera de FilmAgenda del 2/12. · Versión y subtítulos contrastados en la ficha oficial de Cinemes Verdi el 2/12/2026."
     },
     {
       "id": "f9548a2268b61c515b22",
@@ -27811,10 +27811,10 @@
       "cinemaId": "verdi",
       "startsAt": "2026-12-02T20:20:00+01:00",
       "language": {
-        "version": null,
+        "version": "VO",
         "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
+        "subtitles": "es",
+        "label": "VO · sub. es"
       },
       "formats": [],
       "price": {
@@ -27833,7 +27833,7 @@
         "https://www.filmagenda.es/s/2831935?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831935",
         "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
       ],
-      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park. · Versión y subtítulos contrastados en la ficha oficial de Cinemes Verdi el 2/12/2026."
     },
     {
       "id": "975790a39618a48c31a6",
@@ -30039,10 +30039,10 @@
       "cinemaId": "verdi",
       "startsAt": "2026-12-02T22:10:00+01:00",
       "language": {
-        "version": "Doblada",
+        "version": "VO",
         "audio": null,
-        "subtitles": null,
-        "label": "Doblada"
+        "subtitles": "en",
+        "label": "VO · sub. en"
       },
       "formats": [
         "Digital"
@@ -30058,7 +30058,11 @@
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
       "observedAt": "2026-12-02T08:02:54.826196+00:00",
       "status": "verified",
-      "room": null
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/la-bola-negra"
+      ],
+      "notes": "Versión y subtítulos contrastados en la ficha oficial de Cinemes Verdi el 2/12/2026."
     },
     {
       "id": "b13b15b555de67008e3e",
@@ -30468,10 +30472,10 @@
       "cinemaId": "verdi",
       "startsAt": "2026-12-02T22:30:00+01:00",
       "language": {
-        "version": null,
+        "version": "VO",
         "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
+        "subtitles": "es",
+        "label": "VO · sub. es"
       },
       "formats": [],
       "price": {
@@ -30490,7 +30494,7 @@
         "https://www.filmagenda.es/s/2831936?destination=film&utm_source=partner_api&utm_medium=referral&utm_campaign=fdb_v1&utm_content=screening_2831936",
         "https://barcelona.cines-verdi.com/hechizo-bienvenidos-a-hexe"
       ],
-      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park."
+      "notes": "FilmAgenda FDB — https://data.filmagenda.es — licensed under CC BY 4.0. Snapshot: 2026-11-28T174641Z. https://creativecommons.org/licenses/by/4.0/ · Horarios seleccionados de la copia pública de Cinemotion y agrupados en Verdi y Verdi Park. · Versión y subtítulos contrastados en la ficha oficial de Cinemes Verdi el 2/12/2026."
     },
     {
       "id": "b2a3756a80e9070126a7",
@@ -48597,10 +48601,10 @@
       "cinemaId": "verdi",
       "startsAt": "2026-12-02T11:30:00+01:00",
       "language": {
-        "version": null,
+        "version": "VO",
         "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
+        "subtitles": "es",
+        "label": "VO · sub. es"
       },
       "formats": [],
       "price": {
@@ -48619,7 +48623,7 @@
         "https://www.filmagenda.es/cine/verdi-park",
         "https://barcelona.cines-verdi.com/inside-the-uffizi"
       ],
-      "notes": "Horario de FilmAgenda FDB. Cartelera agrupada de Verdi y Verdi Park."
+      "notes": "Horario de FilmAgenda FDB. Cartelera agrupada de Verdi y Verdi Park. · Versión y subtítulos contrastados en la ficha oficial de Cinemes Verdi el 2/12/2026."
     }
   ],
   "events": [
