@@ -2323,17 +2323,6 @@
           "titleUrl": "https://www.imdb.com/title/tt36955518/",
           "votes": 1943
         },
-        "filmaffinity": {
-          "value": null,
-          "scale": 10,
-          "url": "https://www.filmaffinity.com/es/film291449.html",
-          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=JIM+QUEEN&stype=title",
-          "observedAt": "2026-12-02T08:20:40Z",
-          "status": "blocked",
-          "source": "filmaffinity",
-          "attribution": "FilmAffinity",
-          "metric": "user_rating"
-        },
         "rottenTomatoes": {
           "value": 96.0,
           "scale": 100,
@@ -7053,15 +7042,20 @@
           "votes": 404243
         },
         "filmaffinity": {
-          "value": null,
+          "value": 7.1,
           "scale": 10,
           "url": "https://www.filmaffinity.com/es/film437038.html",
           "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Spider-Man%3A+Brand+New+Day&stype=title",
-          "observedAt": "2026-12-02T08:18:38Z",
-          "status": "blocked",
+          "observedAt": "2026-10-06T07:39:54.460528+00:00",
+          "status": "verified",
           "source": "filmaffinity",
           "attribution": "FilmAffinity",
-          "metric": "user_rating"
+          "metric": "user_rating",
+          "stale": true,
+          "lastAttempt": {
+            "status": "blocked",
+            "observedAt": "2026-12-02T08:18:38Z"
+          }
         },
         "rottenTomatoes": {
           "value": 90.0,
