@@ -46,6 +46,7 @@
     dialogOpener: null, dialogMovieId: '', deferredRender: false,
     watchedError: '', undoWatched: null, feedbackFocus: false,
   };
+  let cachedIndex;
   const collator = new Intl.Collator('es', { sensitivity: 'base', numeric: true });
   const numberFormat = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 2 });
   const dateFormat = new Intl.DateTimeFormat('es-ES', { timeZone: TIME_ZONE, day: 'numeric', month: 'short', year: 'numeric' });
@@ -122,12 +123,44 @@
     const type = GOOD.has(status) ? 'status-good' : FAILED.has(status) ? 'status-error' : 'status-warning';
     return element('span', `status-badge ${type}`, statusName(status));
   }
-  function cinemaFor(id) { return state.snapshot?.cinemas.find((cinema) => identifier(cinema.id) === identifier(id)); }
-  function cinemaName(id) { return text(cinemaFor(id)?.name) || 'Cine sin identificar'; }
-  function cinemaIsClosed(id) {
-    return normalize(cinemaFor(id)?.status) === 'closed'
-      || Boolean(state.snapshot?.coverage.some((item) => identifier(item.cinemaId) === identifier(id) && normalize(item.status) === 'closed'));
+  function snapshotIndex() {
+    const snapshot = state.snapshot;
+    if (cachedIndex && cachedIndex.snapshot === snapshot) return cachedIndex;
+    const cinemas = new Map(), closed = new Set(), sessionsByMovie = new Map();
+    for (const cinema of snapshot?.cinemas || []) {
+      const id = identifier(cinema.id);
+      if (cinemas.has(id)) continue;
+      cinemas.set(id, cinema);
+      if (normalize(cinema.status) === 'closed') closed.add(id);
+    }
+    for (const item of snapshot?.coverage || []) {
+      if (normalize(item.status) === 'closed') closed.add(identifier(item.cinemaId));
+    }
+    for (const session of snapshot?.sessions || []) {
+      const id = identifier(session.movieId);
+      if (!sessionsByMovie.has(id)) sessionsByMovie.set(id, []);
+      sessionsByMovie.get(id).push(session);
+    }
+    cachedIndex = { snapshot, cinemas, closed, sessionsByMovie, times: new Map(), search: new WeakMap(), currencies: new Map() };
+    return cachedIndex;
   }
+  function sessionTiming(session, times = snapshotIndex().times) {
+    const value = session.startsAt;
+    if (!times.has(value)) {
+      const starts = date(value);
+      times.set(value, { starts, timestamp: starts?.getTime() ?? Infinity });
+    }
+    return times.get(value);
+  }
+  function sessionDay(session, timing) {
+    return (timing.day ??= dayKey(session.startsAt));
+  }
+  function sessionTime(timing) {
+    return (timing.time ??= timing.starts ? timeFormat.format(timing.starts) : '');
+  }
+  function cinemaFor(id) { return snapshotIndex().cinemas.get(identifier(id)); }
+  function cinemaName(id) { return text(cinemaFor(id)?.name) || 'Cine sin identificar'; }
+  function cinemaIsClosed(id) { return snapshotIndex().closed.has(identifier(id)); }
   function matchesLanguage(language, selected) {
     return !selected || languageCategory(language) === selected;
   }
@@ -243,7 +276,11 @@
   function money(amount, currency) {
     if (typeof amount !== 'number' || !Number.isFinite(amount) || amount < 0) return '';
     if (!text(currency)) return `${numberFormat.format(amount)} (moneda pendiente)`;
-    try { return new Intl.NumberFormat('es-ES', { style: 'currency', currency }).format(amount); }
+    const { currencies } = snapshotIndex();
+    try {
+      if (!currencies.has(currency)) currencies.set(currency, new Intl.NumberFormat('es-ES', { style: 'currency', currency }));
+      return currencies.get(currency).format(amount);
+    }
     catch { return `${numberFormat.format(amount)} ${text(currency)}`; }
   }
   function priceLabel(price) {
@@ -319,74 +356,88 @@
     if (!state.snapshot) return;
     const cinema = $('cinema').value, past = $('include-past').checked;
     const today = dayKey(new Date(now));
-    const dates = [];
-    const add = (value) => { if (value && (past || value >= today)) dates.push(value); };
+    const dates = new Set();
+    const { closed, times } = snapshotIndex();
+    const add = (value) => { if (value && (past || value >= today)) dates.add(value); };
     for (const session of state.snapshot.sessions) {
-      if (cinemaIsClosed(session.cinemaId) || (cinema && identifier(session.cinemaId) !== cinema)) continue;
-      if (!past && (date(session.startsAt)?.getTime() ?? Infinity) < now) continue;
-      add(dayKey(session.startsAt));
+      const cinemaId = identifier(session.cinemaId);
+      if (closed.has(cinemaId) || (cinema && cinemaId !== cinema)) continue;
+      const timing = sessionTiming(session, times);
+      if (!past && timing.timestamp < now) continue;
+      add(sessionDay(session, timing));
     }
+    const eventFilter = { cinema, past };
     for (const event of state.snapshot.events) {
-      if (!eventMatches(event, { cinema, past }, now)) continue;
-      const timing = eventTiming(event, cinema, now);
+      if (!eventMatches(event, eventFilter, now, today)) continue;
+      const timing = eventTiming(event, cinema, now, today);
       add(timing.startDay);
       add(timing.endDay);
       // Recortar ciclos en curso al día local antes de expandir su rango.
       const start = dayDate(!past && timing.startDay < today ? today : timing.startDay);
       const end = dayDate(timing.endDay);
       if (!start || !end) continue;
+      // Estos límites son fechas de Barcelona representadas al mediodía UTC.
       const cursor = new Date(start);
       for (let count = 0; cursor <= end && count < 366; count += 1) {
-        add(dayKey(cursor));
+        add(cursor.toISOString().slice(0, 10));
         cursor.setUTCDate(cursor.getUTCDate() + 1);
       }
     }
     // No reinsertar una selección antigua que ya no pertenece a las opciones visibles.
-    fillOptions('date', [...new Set(dates)].sort().map((value) => [value, formatDate(value)]), 'Todas las fechas', false);
+    fillOptions('date', [...dates].sort().map((value) => [value, formatDate(value)]), 'Todas las fechas', false);
   }
-  function matchesTimeRange(starts, from, until) {
+  function matchesTimeRange(timing, from, until) {
     if (!from && !until) return true;
-    if (!starts) return false;
-    const time = timeFormat.format(starts);
+    const time = sessionTime(timing);
+    if (!time) return false;
     // Comparar la hora local de Barcelona, incluso si el navegador está en otra zona.
     if (from && until && from > until) return time >= from || time <= until;
     return (!from || time >= from) && (!until || time <= until);
   }
-  function matchesSession(session, filter) {
-    const starts = date(session.startsAt);
-    return !cinemaIsClosed(session.cinemaId)
-      && (!filter.cinema || identifier(session.cinemaId) === filter.cinema)
-      && (!filter.day || dayKey(session.startsAt) === filter.day)
-      && matchesTimeRange(starts, filter.timeFrom, filter.timeUntil)
+  function matchesSession(session, filter, now, closed, timing) {
+    const cinemaId = identifier(session.cinemaId);
+    return !closed.has(cinemaId)
+      && (!filter.cinema || cinemaId === filter.cinema)
+      && (filter.past || timing.timestamp >= now)
+      && (!filter.day || sessionDay(session, timing) === filter.day)
+      && matchesTimeRange(timing, filter.timeFrom, filter.timeUntil)
       && matchesLanguage(session.language, filter.language)
-      && (!filter.format || strings(session.formats).includes(filter.format))
-      && (filter.past || !starts || starts.getTime() >= Date.now());
+      && (!filter.format || strings(session.formats).includes(filter.format));
+  }
+  function movieSearchText(movie, search) {
+    if (!search.has(movie)) {
+      const works = array(movie.components).filter(record);
+      const terms = [text(movie.title), text(movie.originalTitle), text(movie.director), ...strings(movie.cast),
+        ...works.flatMap((work) => [text(work.title), ...strings(work.cast)])];
+      search.set(movie, normalize(terms.join(' ')));
+    }
+    return search.get(movie);
   }
   function matchingMovies(filter) {
     const now = Date.now();
-    const sessionsByMovie = new Map();
-    for (const session of state.snapshot.sessions) {
-      const id = identifier(session.movieId);
-      if (!sessionsByMovie.has(id)) sessionsByMovie.set(id, []);
-      sessionsByMovie.get(id).push(session);
-    }
+    const { closed, sessionsByMovie, times, search } = snapshotIndex();
+    const words = filter.query ? filter.query.split(/\s+/) : [];
     const result = [];
     for (const movie of state.snapshot.movies) {
       const watched = watchedMovies.has(movie);
       if (filter.watched === 'unwatched' && watched || filter.watched === 'watched' && !watched) continue;
-      const works = Array.isArray(movie.components) ? movie.components.filter(record) : [];
-      const searchText = normalize([text(movie.title), text(movie.originalTitle), text(movie.director), ...strings(movie.cast), ...works.flatMap(work => [text(work.title), ...strings(work.cast)])].join(' '));
-      if (filter.query && !filter.query.split(/\s+/).every((word) => searchText.includes(word))) continue;
+      if (words.length) {
+        const searchText = movieSearchText(movie, search);
+        if (!words.every((word) => searchText.includes(word))) continue;
+      }
       if (filter.genre && !genreKeys(movie.genres).includes(filter.genre)) continue;
       const rating = ratingData(movie, filter.ratingSource);
       if (filter.minRating && (rating.ratio === null || rating.ratio < Number(filter.minRating))) continue;
       const allSessions = sessionsByMovie.get(identifier(movie.id)) || [];
-      const sessions = allSessions.filter((session) => matchesSession(session, filter));
+      const sessions = [];
+      let next = Infinity;
+      for (const session of allSessions) {
+        const timing = sessionTiming(session, times);
+        if (!matchesSession(session, filter, now, closed, timing)) continue;
+        sessions.push(session);
+        if (timing.timestamp >= now && timing.timestamp < next) next = timing.timestamp;
+      }
       if (!sessions.length && (allSessions.length || filter.cinema || filter.day || filter.timeFrom || filter.timeUntil || filter.language || filter.format)) continue;
-      const next = sessions.reduce((minimum, session) => {
-        const starts = date(session.startsAt)?.getTime();
-        return starts >= now ? Math.min(minimum, starts) : minimum;
-      }, Infinity);
       result.push({ movie, sessions, next, rating: rating.ratio });
     }
     result.sort((a, b) => {
@@ -413,11 +464,12 @@
   }
   function sessionTicket(session, movie) {
     const ticket = element('div', 'session-ticket');
-    const starts = date(session.startsAt);
-    const past = starts !== null && starts.getTime() < Date.now();
+    const timing = sessionTiming(session);
+    const starts = timing.starts;
+    const past = timing.timestamp < Date.now();
     if (past) ticket.classList.add('is-past');
     const top = element('div', 'ticket-top');
-    const time = starts ? timeFormat.format(starts) : 'Hora pendiente';
+    const time = sessionTime(timing) || 'Hora pendiente';
     const booking = !past && !UNBOOKABLE.has(text(session.status)) ? externalLink(time, session.bookingUrl, 'session-time') : null;
     if (booking) {
       booking.setAttribute('aria-label', `Entradas para ${text(movie.title) || 'esta película'}, ${cinemaName(session.cinemaId)}, ${formatDateTime(session.startsAt)}, ${languageLabel(session.language)} (otra pestaña)`);
@@ -679,13 +731,12 @@
     entries.forEach((entry, index) => fragment.append(movieCard(entry, index)));
     els.movies.replaceChildren(fragment);
   }
-  function eventTiming(event, cinema = '', now = Date.now()) {
+  function eventTiming(event, cinema = '', now = Date.now(), today = dayKey(new Date(now))) {
     const period = cinema && Array.isArray(event.venuePeriods) ? event.venuePeriods.find((p) => identifier(p.cinemaId) === cinema) : null;
     const startsAt = period ? period.startsAt : event.startsAt;
     const endDate = period ? period.endDate : event.endDate;
     const start = dayDate(startsAt), end = dayDate(endDate);
     const startDay = dayKey(startsAt), endDay = dayKey(endDate) || startDay;
-    const today = dayKey(new Date(now));
     const isDay = (value) => /^\d{4}-\d{2}-\d{2}$/.test(text(value));
     const passed = (value, parsed) => isDay(value) ? dayKey(value) < today : parsed.getTime() < now;
     const past = end ? passed(endDate, end) : start ? passed(startsAt, start) : false;
@@ -694,10 +745,10 @@
     const sortAt = (phase === 'ongoing' || phase === 'past' ? end || start : start)?.getTime() ?? Infinity;
     return { startsAt, endDate, start, startDay, endDay, period, phase, sortAt };
   }
-  function eventMatches(event, filter, now = Date.now()) {
+  function eventMatches(event, filter, now = Date.now(), today) {
     if (filter.eventType && eventType(event) !== filter.eventType) return false;
     if (cinemaIsClosed(event.cinemaId)) return false;
-    const { period, startDay, endDay, phase } = eventTiming(event, filter.cinema, now);
+    const { period, startDay, endDay, phase } = eventTiming(event, filter.cinema, now, today);
     if (filter.cinema && identifier(event.cinemaId) !== filter.cinema && !period) return false;
     if (filter.day && (!startDay || filter.day < startDay || filter.day > endDay)) return false;
     return filter.past || phase !== 'past';
