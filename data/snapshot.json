@@ -14972,68 +14972,6 @@
       }
     },
     {
-      "id": "movie-a797ddf90f9cb3f3fbea",
-      "title": "23º Festival de cine i Drets Humans de Barcelona (ENTRADA GRATUITA)",
-      "originalTitle": "16:00 h · New York Human Rights Film Festival",
-      "year": null,
-      "director": null,
-      "genres": [],
-      "synopsis": "FCDHBCN23_parrilla_A3",
-      "poster": "https://www.cinemamalda.com/wp-content/uploads/2026/12/cartel-23-a3-es-comp-724x1024-1-500x707.png",
-      "trailer": null,
-      "ratings": {
-        "imdb": {
-          "value": null,
-          "scale": 10,
-          "url": "https://www.imdb.com/find/?q=16%3A00+h+%C2%B7+New+York+Human+Rights+Film+Festival&s=tt&ttype=ft",
-          "searchUrl": "https://www.imdb.com/find/?q=16%3A00+h+%C2%B7+New+York+Human+Rights+Film+Festival&s=tt&ttype=ft",
-          "observedAt": "2026-12-04T08:24:49Z",
-          "status": "identity_unconfirmed",
-          "source": "imdb",
-          "attribution": "IMDb",
-          "metric": "user_rating"
-        },
-        "filmaffinity": {
-          "value": null,
-          "scale": 10,
-          "url": "https://www.filmaffinity.com/es/search.php?stext=23%C2%BA+Festival+de+cine+i+Drets+Humans+de+Barcelona+%28ENTRADA+GRATUITA%29&stype=title",
-          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=23%C2%BA+Festival+de+cine+i+Drets+Humans+de+Barcelona+%28ENTRADA+GRATUITA%29&stype=title",
-          "observedAt": "2026-12-04T08:24:49Z",
-          "status": "identity_unconfirmed",
-          "source": "filmaffinity",
-          "attribution": "FilmAffinity",
-          "metric": "user_rating"
-        },
-        "rottenTomatoes": {
-          "value": null,
-          "scale": 100,
-          "url": "https://www.rottentomatoes.com/search?search=16%3A00+h+%C2%B7+New+York+Human+Rights+Film+Festival",
-          "searchUrl": "https://www.rottentomatoes.com/search?search=16%3A00+h+%C2%B7+New+York+Human+Rights+Film+Festival",
-          "observedAt": "2026-12-04T08:24:49Z",
-          "status": "identity_unconfirmed",
-          "source": "rottenTomatoes",
-          "attribution": "Rotten Tomatoes",
-          "metric": "tomatometer",
-          "audience": {
-            "value": null,
-            "scale": 100,
-            "url": "https://www.rottentomatoes.com/search?search=16%3A00+h+%C2%B7+New+York+Human+Rights+Film+Festival",
-            "searchUrl": "https://www.rottentomatoes.com/search?search=16%3A00+h+%C2%B7+New+York+Human+Rights+Film+Festival",
-            "observedAt": "2026-12-04T08:24:49Z",
-            "status": "identity_unconfirmed",
-            "source": "rottenTomatoes",
-            "attribution": "Rotten Tomatoes",
-            "metric": "popcornmeter"
-          }
-        }
-      },
-      "sourceUrl": "https://www.cinemamalda.com/festival-de-cine-i-drets-humans-de-barcelona/",
-      "sources": [
-        "https://www.cinemamalda.com/festival-de-cine-i-drets-humans-de-barcelona/"
-      ],
-      "imdbId": null
-    },
-    {
       "id": "movie-dc487abf227001d89aa4",
       "title": "Hechizo: Bienvenidos a Hexe",
       "originalTitle": "Disney's Hexed",
@@ -18364,70 +18302,6 @@
           "status": "verified"
         }
       }
-    },
-    {
-      "id": "movie-1e1c34eaf252058eb57d",
-      "title": "Vestidas de hombre",
-      "originalTitle": null,
-      "year": null,
-      "director": null,
-      "genres": [],
-      "synopsis": "Sara Brown, artista de cabaret, clown i transformista, es disfressa, es cola a la pantalla i es despentina sobre l’escenari per encarnar algunes de les moltes Nasty Women que han poblat la història del cinema. Des del caos domèstic fins a l’ocupació transvestida del lloc de l’home, posa la veu i el cos al servei d’una performance en viu que dialoga amb les imatges i celebra el plaer de confondre el món dels homes",
-      "poster": null,
-      "trailer": null,
-      "ratings": {
-        "imdb": {
-          "value": null,
-          "scale": 10,
-          "url": "https://www.imdb.com/find/?q=Vestidas+de+hombre&s=tt&ttype=ft",
-          "searchUrl": "https://www.imdb.com/find/?q=Vestidas+de+hombre&s=tt&ttype=ft",
-          "observedAt": "2026-12-03T11:08:29Z",
-          "status": "identity_unconfirmed",
-          "source": "imdb",
-          "attribution": "IMDb",
-          "metric": "user_rating"
-        },
-        "filmaffinity": {
-          "value": null,
-          "scale": 10,
-          "url": "https://www.filmaffinity.com/es/search.php?stext=Vestidas+de+hombre&stype=title",
-          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Vestidas+de+hombre&stype=title",
-          "observedAt": "2026-12-03T11:08:29Z",
-          "status": "identity_unconfirmed",
-          "source": "filmaffinity",
-          "attribution": "FilmAffinity",
-          "metric": "user_rating"
-        },
-        "rottenTomatoes": {
-          "value": null,
-          "scale": 100,
-          "url": "https://www.rottentomatoes.com/search?search=Vestidas+de+hombre",
-          "searchUrl": "https://www.rottentomatoes.com/search?search=Vestidas+de+hombre",
-          "observedAt": "2026-12-03T11:08:29Z",
-          "status": "identity_unconfirmed",
-          "source": "rottenTomatoes",
-          "attribution": "Rotten Tomatoes",
-          "metric": "tomatometer",
-          "audience": {
-            "value": null,
-            "scale": 100,
-            "url": "https://www.rottentomatoes.com/search?search=Vestidas+de+hombre",
-            "searchUrl": "https://www.rottentomatoes.com/search?search=Vestidas+de+hombre",
-            "observedAt": "2026-12-03T11:08:29Z",
-            "status": "identity_unconfirmed",
-            "source": "rottenTomatoes",
-            "attribution": "Rotten Tomatoes",
-            "metric": "popcornmeter"
-          }
-        }
-      },
-      "sourceUrl": "https://www.filmoteca.cat/web/ca/film/vestidas-de-hombre",
-      "sources": [
-        "https://www.filmoteca.cat/web/ca/film/vestidas-de-hombre"
-      ],
-      "imdbId": null,
-      "aliases": [],
-      "mergedIds": []
     },
     {
       "id": "movie-d838236bade5ffb5dc7b",
@@ -22618,30 +22492,6 @@
       "observedAt": "2026-12-04T08:05:31.993709+00:00",
       "status": "verified",
       "room": null
-    },
-    {
-      "id": "30698d0770485ea6bbcc",
-      "movieId": "movie-a797ddf90f9cb3f3fbea",
-      "cinemaId": "malda",
-      "startsAt": "2026-12-04T16:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://www.cinemamalda.com/"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemamalda.com/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
-      "status": "verified"
     },
     {
       "id": "a9deca133d242361d281",
@@ -32390,30 +32240,6 @@
       "room": null
     },
     {
-      "id": "5584c16c2495997dade2",
-      "movieId": "movie-a797ddf90f9cb3f3fbea",
-      "cinemaId": "malda",
-      "startsAt": "2026-12-05T16:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://www.cinemamalda.com/"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemamalda.com/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
-      "status": "verified"
-    },
-    {
       "id": "5cc2be233e9750a737cb",
       "movieId": "movie-465ef3b5edc8d487c86e",
       "cinemaId": "mooby-arenas",
@@ -39339,30 +39165,6 @@
       "room": null
     },
     {
-      "id": "f7044ec364dfa66a3191",
-      "movieId": "movie-a797ddf90f9cb3f3fbea",
-      "cinemaId": "malda",
-      "startsAt": "2026-12-06T16:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://www.cinemamalda.com/"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemamalda.com/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
-      "status": "verified"
-    },
-    {
       "id": "51e63385ee2bad7aff16",
       "movieId": "movie-465ef3b5edc8d487c86e",
       "cinemaId": "mooby-arenas",
@@ -45072,30 +44874,6 @@
       "observedAt": "2026-12-04T08:06:07.027172+00:00",
       "status": "verified",
       "room": null
-    },
-    {
-      "id": "f910eb9919e4fff22ea9",
-      "movieId": "movie-a797ddf90f9cb3f3fbea",
-      "cinemaId": "malda",
-      "startsAt": "2026-12-07T16:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://www.cinemamalda.com/"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemamalda.com/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
-      "status": "verified"
     },
     {
       "id": "c5a8f4b9aedf1e23107a",
@@ -51817,30 +51595,6 @@
       "room": null
     },
     {
-      "id": "884df73be1179e169c38",
-      "movieId": "movie-a797ddf90f9cb3f3fbea",
-      "cinemaId": "malda",
-      "startsAt": "2026-12-08T16:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://www.cinemamalda.com/"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemamalda.com/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
-      "status": "verified"
-    },
-    {
       "id": "3ddd43ae0d73440efbc3",
       "movieId": "movie-465ef3b5edc8d487c86e",
       "cinemaId": "mooby-arenas",
@@ -57516,30 +57270,6 @@
       "observedAt": "2026-12-04T08:06:07.027172+00:00",
       "status": "verified",
       "room": null
-    },
-    {
-      "id": "e2892aff50eeb3e9df4a",
-      "movieId": "movie-a797ddf90f9cb3f3fbea",
-      "cinemaId": "malda",
-      "startsAt": "2026-12-09T16:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://www.cinemamalda.com/"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemamalda.com/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
-      "status": "verified"
     },
     {
       "id": "14752457688fddd302dd",
@@ -68069,32 +67799,6 @@
       "status": "verified"
     },
     {
-      "id": "81d863d50b4ac238e675",
-      "movieId": "movie-1e1c34eaf252058eb57d",
-      "cinemaId": "filmoteca",
-      "startsAt": "2026-12-11T19:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=1019&codiCicle=19"
-      },
-      "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=1019&codiCicle=19",
-      "sourceUrl": "https://www.filmoteca.cat/web/ca/film/vestidas-de-hombre",
-      "observedAt": "2026-12-04T08:06:24.896146+00:00",
-      "status": "verified",
-      "room": "Sala Laya",
-      "notes": "Espectacle a càrrec de Sara Brown amb l'acompanyament musical de Neurospycis"
-    },
-    {
       "id": "bfe85db60042c0fdc46d",
       "movieId": "movie-5266c40971917c04fc80",
       "cinemaId": "phenomena",
@@ -75699,12 +75403,12 @@
       "cinemaId": "filmoteca",
       "startsAt": "2026-10-14",
       "endDate": "2026-12-30",
-      "description": "Ciclo en diálogo con la exposición Feminismes Fílmics: 1976-2026, en la Filmoteca de Catalunya, Barcelona. Incluye cine mudo, presentaciones y acompañamiento musical en los pases anunciados. El periodo procede de la ficha oficial del ciclo.",
+      "description": "Ciclo en diálogo con la exposición Feminismes Fílmics: 1976-2026, en la Filmoteca de Catalunya, Barcelona. Incluye cine mudo, presentaciones y acompañamiento musical en los pases anunciados. El periodo procede de la ficha oficial del ciclo. La agenda del ciclo confirma Vestidas de hombre, espectáculo de transformismo, el 11/12 a las 19:00, Dones insurrectes el 22/12 a las 19:00 y Jeanne Dielman con Diarymaid’s Revenge el 29/12 a las 18:00.",
       "url": "https://www.filmoteca.cat/web/ca/cicle/afins-nasty-women",
       "venues": [
         "Filmoteca de Catalunya, Barcelona"
       ],
-      "observedAt": "2026-10-01T07:15:28.232960+00:00",
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -75759,15 +75463,33 @@
       "status": "announced"
     },
     {
-      "id": "8fb189353ae4f228ae67",
-      "title": "23º Festival de cine i Drets Humans de Barcelona (ENTRADA GRATUITA)",
+      "id": "85d731ba375f5c02201a",
+      "title": "23.º Festival de Cine y Derechos Humanos de Barcelona",
       "type": "festival",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-04",
+      "endDate": "2026-12-09",
+      "description": "Taquilla inversa. Cuatro bloques diarios a las 16:00, 18:00, 20:00 y 22:00. La inauguración es el 4/12 a las 18:00 con Un simple accidente. La entrega de premios se celebra el 9/12 a las 20:00 antes de El aleteo de las libélulas.",
+      "url": "https://fcdhbcn.com/",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-04-1600",
+      "title": "Flying Embers and a Fortress (Alipato at Muog)",
+      "type": "special-screening",
       "cinemaId": "malda",
       "startsAt": "2026-12-04T16:00:00+01:00",
       "endDate": null,
-      "description": "Vi 4 16:00h - 18:00h - 20:00h - 22:00h",
-      "url": "https://www.cinemamalda.com/festival-de-cine-i-drets-humans-de-barcelona/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -75792,6 +75514,21 @@
       "description": "Amb presentació a càrrec de l'equip del Festival.",
       "url": "https://zumzeigcine.coop/cinema/films/metamorfosis/",
       "observedAt": "2026-12-04T08:05:35.540141+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-04-1800",
+      "title": "Inauguración · Un simple accidente",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-04T18:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Lectura de una carta de Jafar Panahi antes de la proyección. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -75834,6 +75571,21 @@
       "status": "announced"
     },
     {
+      "id": "fcdhbcn-2026-malda-04-2000",
+      "title": "¿Quién soy? Un asunto de Estado",
+      "type": "special-screening",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-04T20:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
       "id": "776e11b45ecb27f04821",
       "title": "Blaise",
       "type": "colloquium",
@@ -75843,6 +75595,21 @@
       "description": "Divendres 4 Desembre 2026 · 21:00 Presentació a càrrec de l'equip de joves de Reteena. Sala Chomón",
       "url": "https://www.filmoteca.cat/web/ca/film/blaise",
       "observedAt": "2026-12-04T08:05:35.072513+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-04-2200",
+      "title": "Who Killed Alex Odeh?",
+      "type": "special-screening",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-04T22:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -75861,15 +75628,18 @@
       "status": "announced"
     },
     {
-      "id": "9cab5ab0acccd1c558f6",
-      "title": "23º Festival de cine i Drets Humans de Barcelona (ENTRADA GRATUITA)",
-      "type": "festival",
+      "id": "fcdhbcn-2026-malda-05-1600",
+      "title": "Emiliana Gat-Alana",
+      "type": "colloquium",
       "cinemaId": "malda",
       "startsAt": "2026-12-05T16:00:00+01:00",
       "endDate": null,
-      "description": "Sa 5 16:00h - 18:00h - 20:00h - 22:00h",
-      "url": "https://www.cinemamalda.com/festival-de-cine-i-drets-humans-de-barcelona/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -75909,6 +75679,21 @@
       "status": "verified"
     },
     {
+      "id": "fcdhbcn-2026-malda-05-1800",
+      "title": "La carga invisible · Paid in Blood",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-05T18:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
       "id": "86fb9bda16cf5964b8ea",
       "title": "La belle année",
       "type": "colloquium",
@@ -75936,15 +75721,48 @@
       "status": "announced"
     },
     {
-      "id": "39134f9e7cff49f578bc",
-      "title": "23º Festival de cine i Drets Humans de Barcelona (ENTRADA GRATUITA)",
-      "type": "festival",
+      "id": "fcdhbcn-2026-malda-05-2000",
+      "title": "Deadly Legacy",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-05T20:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-05-2200",
+      "title": "You No Mashallah! · Kikuyu Land",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-05T22:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-06-1600",
+      "title": "Garbage Rex · Belleville Beats",
+      "type": "special-screening",
       "cinemaId": "malda",
       "startsAt": "2026-12-06T16:00:00+01:00",
       "endDate": null,
-      "description": "Do 6 16:00h - 18:00h - 20:00h - 22:00h",
-      "url": "https://www.cinemamalda.com/festival-de-cine-i-drets-humans-de-barcelona/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -75957,6 +75775,21 @@
       "description": "Diumenge 6 Desembre 2026 · 18:00 Presentació a càrrec de l'equip de joves de Reteena. Sala Chomón",
       "url": "https://www.filmoteca.cat/web/ca/film/salen-las-lobas",
       "observedAt": "2026-12-04T08:05:42.422287+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-06-1800",
+      "title": "Warras · Let Our Mountains Live",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-06T18:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -75975,6 +75808,21 @@
       "status": "announced"
     },
     {
+      "id": "fcdhbcn-2026-malda-06-2000",
+      "title": "Lola «La Bailaora» · Enlorquecido",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-06T20:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
       "id": "f6ae1e5d22fd68690fd4",
       "title": "Coward",
       "type": "colloquium",
@@ -75984,6 +75832,21 @@
       "description": "Diumenge 6 Desembre 2026 · 20:30 Presentació a càrrec de l'equip de joves de Reteena. Sala Chomón",
       "url": "https://www.filmoteca.cat/web/ca/film/coward",
       "observedAt": "2026-12-04T08:05:45.502403+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-06-2200",
+      "title": "Kinkillera 08034 · Choose Earth – Our Legacy",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-06T22:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -75999,15 +75862,33 @@
       "status": "verified"
     },
     {
-      "id": "8687b989f9f9cacd2541",
-      "title": "23º Festival de cine i Drets Humans de Barcelona (ENTRADA GRATUITA)",
-      "type": "festival",
+      "id": "fcdhbcn-2026-malda-07-1600",
+      "title": "When the News Breaks You",
+      "type": "special-screening",
       "cinemaId": "malda",
       "startsAt": "2026-12-07T16:00:00+01:00",
       "endDate": null,
-      "description": "Lu 7 16:00h - 18:00h - 20:00h - 22:00h",
-      "url": "https://www.cinemamalda.com/festival-de-cine-i-drets-humans-de-barcelona/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-07-1800",
+      "title": "Temps mort",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-07T18:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -76023,27 +75904,108 @@
       "status": "verified"
     },
     {
-      "id": "2df6b8028ed5bca93fad",
-      "title": "23º Festival de cine i Drets Humans de Barcelona (ENTRADA GRATUITA)",
-      "type": "festival",
+      "id": "fcdhbcn-2026-malda-07-2000",
+      "title": "Espacio menguante",
+      "type": "special-screening",
       "cinemaId": "malda",
-      "startsAt": "2026-12-08T16:00:00+01:00",
+      "startsAt": "2026-12-07T20:00:00+01:00",
       "endDate": null,
-      "description": "Ma 8 16:00h - 18:00h - 20:00h - 22:00h",
-      "url": "https://www.cinemamalda.com/festival-de-cine-i-drets-humans-de-barcelona/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
-      "id": "476e0721fb2b0e1f81d9",
-      "title": "23º Festival de cine i Drets Humans de Barcelona (ENTRADA GRATUITA)",
-      "type": "festival",
+      "id": "fcdhbcn-2026-malda-07-2200",
+      "title": "En la periferia",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-07T22:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-08-1600",
+      "title": "A la caza · Heval Birako",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-08T16:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-08-1800",
+      "title": "In the Land of Machines",
+      "type": "special-screening",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-08T18:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-08-2000",
+      "title": "Wainitai · El negre té nom",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-08T20:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-08-2200",
+      "title": "Touched · Chinamperos · Voice of the Forest",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-08T22:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-09-1600",
+      "title": "My Name Is Hope · Women of Sin",
+      "type": "special-screening",
       "cinemaId": "malda",
       "startsAt": "2026-12-09T16:00:00+01:00",
       "endDate": null,
-      "description": "Mx 9 16:00h - 18:00h - 20:00h - 22:00h",
-      "url": "https://www.cinemamalda.com/festival-de-cine-i-drets-humans-de-barcelona/",
-      "observedAt": "2026-12-04T08:05:29.473014+00:00",
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -76071,6 +76033,21 @@
       "status": "verified"
     },
     {
+      "id": "fcdhbcn-2026-malda-09-1800",
+      "title": "Rosine, morir esperant Europa · The Sami Song of Survival",
+      "type": "special-screening",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-09T18:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
       "id": "b3ee93ffd10b27bd81fe",
       "title": "A tu lado",
       "type": "colloquium",
@@ -76095,6 +76072,21 @@
       "status": "verified"
     },
     {
+      "id": "fcdhbcn-2026-malda-09-2000",
+      "title": "Entrega de premios · El aleteo de las libélulas",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-09T20:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
       "id": "53af1819e34c28991df1",
       "title": "La libertad | El laberinto",
       "type": "colloquium",
@@ -76104,6 +76096,21 @@
       "description": "Dimecres 9 Desembre 2026 · 21:00 Presentació a càrrec de Laura Huertas Millán, María Luna i Julio Lamaña. Sala Laya",
       "url": "https://www.filmoteca.cat/web/ca/film/la-libertad-el-laberinto",
       "observedAt": "2026-12-04T08:06:14.252805+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "fcdhbcn-2026-malda-09-2200",
+      "title": "Where Is Home? · Hospital de Campanya",
+      "type": "colloquium",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-09T22:00:00+01:00",
+      "endDate": null,
+      "description": "Festival de Cine y Derechos Humanos de Barcelona. Taquilla inversa. Coloquio anunciado para el bloque.",
+      "url": "https://fcdhbcn.com/wp-content/uploads/2026/11/FCDHBCN23_parrilla_A3.pdf",
+      "venues": [
+        "Cinema Maldà, Carrer del Pi, 5, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -76211,6 +76218,21 @@
       "status": "verified"
     },
     {
+      "id": "22986ab87dab50b00878",
+      "title": "Vestidas de hombre",
+      "type": "performance",
+      "cinemaId": "filmoteca",
+      "startsAt": "2026-12-11T19:00:00+01:00",
+      "endDate": null,
+      "description": "Divendres 11 Desembre 2026 · 19:00 Espectacle a càrrec de Sara Brown amb l'acompanyament musical de Neurospycis Sala Laya",
+      "url": "https://www.filmoteca.cat/web/ca/film/vestidas-de-hombre",
+      "venues": [
+        "Filmoteca de Catalunya, Barcelona"
+      ],
+      "observedAt": "2026-12-04T08:06:24.896146+00:00",
+      "status": "verified"
+    },
+    {
       "id": "casa-america-andariega-girona-2026",
       "title": "Andariega · Coloquio con Raúl Soto",
       "type": "colloquium",
@@ -76265,6 +76287,21 @@
       "status": "verified"
     },
     {
+      "id": "reteena-2026-nau-coreografia",
+      "title": "Dirección de movimiento y coreografía de La bola negra",
+      "type": "talk",
+      "cinemaId": null,
+      "startsAt": "2026-12-12T17:30:00+01:00",
+      "endDate": null,
+      "description": "RETEENA 2026 en la Nau Bostik. Con Belén Martí Lluch.",
+      "url": "https://naubostik.com/esdeveniment/reteena-2026/",
+      "venues": [
+        "Nau Bostik, Carrer de Ferran Turné, 1–11, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
       "id": "70e659d6fe9d62214bed",
       "title": "Lejos de los árboles",
       "type": "colloquium",
@@ -76274,6 +76311,21 @@
       "description": "Amb presentació a càrrec de les cineastes Verònica Font i Irene Moray.",
       "url": "https://zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
       "observedAt": "2026-12-04T08:05:53.130868+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "reteena-2026-nau-gentrificacio",
+      "title": "I <3 Barcelona. Ciutats, gentrificació i audiovisual",
+      "type": "talk",
+      "cinemaId": null,
+      "startsAt": "2026-12-12T19:00:00+01:00",
+      "endDate": null,
+      "description": "RETEENA 2026 en la Nau Bostik. Mesa redonda con Erik Harley, Rocío Quilahuaman y Juan Sanguino.",
+      "url": "https://naubostik.com/esdeveniment/reteena-2026/",
+      "venues": [
+        "Nau Bostik, Carrer de Ferran Turné, 1–11, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
       "status": "verified"
     },
     {
@@ -76290,6 +76342,21 @@
       ],
       "observedAt": "2026-11-22T18:14:23.721387+01:00",
       "status": "announced"
+    },
+    {
+      "id": "reteena-2026-nau-consultori",
+      "title": "Consultori cinèfil per una crisi existencial",
+      "type": "talk",
+      "cinemaId": null,
+      "startsAt": "2026-12-12T20:30:00+01:00",
+      "endDate": null,
+      "description": "RETEENA 2026 en la Nau Bostik. Con Estrella Xtravaganza y Charas Vega.",
+      "url": "https://naubostik.com/esdeveniment/reteena-2026/",
+      "venues": [
+        "Nau Bostik, Carrer de Ferran Turné, 1–11, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
     },
     {
       "id": "72a53592716f54e715ce",
@@ -76316,6 +76383,21 @@
       "status": "verified"
     },
     {
+      "id": "reteena-2026-nau-podcast",
+      "title": "Pódcast en directo con Samantha Hudson y María Barrier",
+      "type": "podcast",
+      "cinemaId": null,
+      "startsAt": "2026-12-13T18:30:00+01:00",
+      "endDate": null,
+      "description": "RETEENA 2026 en la Nau Bostik. Grabación en directo en la Nau Bostik.",
+      "url": "https://naubostik.com/esdeveniment/reteena-2026/",
+      "venues": [
+        "Nau Bostik, Carrer de Ferran Turné, 1–11, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
       "id": "los-cangrejos-girona-2026-12-13",
       "title": "Los Cangrejos · Coloquio",
       "type": "colloquium",
@@ -76329,6 +76411,21 @@
       ],
       "observedAt": "2026-11-29T09:44:04.793562+01:00",
       "status": "announced"
+    },
+    {
+      "id": "reteena-2026-nau-bingo",
+      "title": "Bingo cinèfil",
+      "type": "activity",
+      "cinemaId": null,
+      "startsAt": "2026-12-13T20:00:00+01:00",
+      "endDate": null,
+      "description": "RETEENA 2026 en la Nau Bostik. Actividad de clausura con Ferrxn y Laca Udilla.",
+      "url": "https://naubostik.com/esdeveniment/reteena-2026/",
+      "venues": [
+        "Nau Bostik, Carrer de Ferran Turné, 1–11, Barcelona"
+      ],
+      "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
     },
     {
       "id": "68723f972a6f2ef583ca",
@@ -76617,12 +76714,12 @@
     {
       "cinemaId": "filmoteca",
       "status": "partial",
-      "sessions": 91,
+      "sessions": 90,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-04T09:12:09.763677+01:00",
       "sourceUrl": "https://www.filmoteca.cat/web/ca/view-agenda-mensual",
       "programmeStatus": "partial",
-      "verifiedSessions": 89,
+      "verifiedSessions": 88,
       "staleSessions": 2
     },
     {
@@ -76650,12 +76747,12 @@
     {
       "cinemaId": "malda",
       "status": "partial",
-      "sessions": 12,
+      "sessions": 6,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-04T09:12:09.763677+01:00",
       "sourceUrl": "https://www.cinemamalda.com/",
       "programmeStatus": "partial",
-      "verifiedSessions": 12,
+      "verifiedSessions": 6,
       "staleSessions": 0
     },
     {

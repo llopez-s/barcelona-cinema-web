@@ -12,7 +12,7 @@
     { key: 'rottenTomatoes', name: 'Rotten Tomatoes · crítica', short: 'RT crítica' },
     { key: 'rottenTomatoesAudience', name: 'Rotten Tomatoes · público', short: 'RT público' },
   ];
-  const EVENT_TYPES = { talk: 'Charla', colloquium: 'Coloquio', 'special-screening': 'Sesión especial', cycle: 'Ciclo', festival: 'Festival', premiere: 'Estreno', preview: 'Preestreno', family: 'Cine familiar', retrospective: 'Retrospectiva', visita: 'Visita' };
+  const EVENT_TYPES = { talk: 'Charla', colloquium: 'Coloquio', 'special-screening': 'Sesión especial', cycle: 'Ciclo', festival: 'Festival', premiere: 'Estreno', preview: 'Preestreno', family: 'Cine familiar', retrospective: 'Retrospectiva', visita: 'Visita', performance: 'Espectáculo', podcast: 'Pódcast', activity: 'Actividad' };
   function eventType(event) { return text(event.type) || '__unspecified__'; }
   function eventTypeLabel(type) { return EVENT_TYPES[type] || (type === '__unspecified__' ? 'Sin tipo especificado' : type); }
   const STATUS_NAMES = {
