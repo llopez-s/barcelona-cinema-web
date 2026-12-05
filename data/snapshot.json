@@ -71872,6 +71872,36 @@
       "status": "announced"
     },
     {
+      "id": "renoir-2026-12-15-sucedera-esta-noche-proyecto-viridiana",
+      "title": "Sucederá esta noche",
+      "type": "colloquium",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T19:30:00+01:00",
+      "endDate": null,
+      "description": "Sala 06 · VOSE. Proyecto Viridiana. Coloquio en línea con el actor Louis Garrel.",
+      "url": "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/eventos/",
+      "venues": [
+        "Renoir Floridablanca, Carrer de Floridablanca, 135, Barcelona"
+      ],
+      "observedAt": "2026-12-05T11:29:03.755341+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "renoir-2026-12-15-dune-parte-tres",
+      "title": "Dune: Parte Tres",
+      "type": "preview",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T20:20:00+01:00",
+      "endDate": null,
+      "description": "Sala 02 · VOSE.",
+      "url": "https://www.cinesrenoir.com/pelicula/dune-parte-tres/eventos/",
+      "venues": [
+        "Renoir Floridablanca, Carrer de Floridablanca, 135, Barcelona"
+      ],
+      "observedAt": "2026-12-05T11:29:03.755341+01:00",
+      "status": "verified"
+    },
+    {
       "id": "3905b38f70d53c1a425f",
       "title": "PREESTRENO: DUNE PARTE TRES",
       "type": "special-screening",
