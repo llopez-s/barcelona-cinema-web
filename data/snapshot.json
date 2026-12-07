@@ -58456,8 +58456,8 @@
       "cinemaId": "verdi",
       "startsAt": "2026-12-11",
       "endDate": "2026-12-15",
-      "description": "La Mostra de Cinecittà programa ocho largometrajes y la proyección de La voz de la luna en el homenaje a Dante Ferretti y Francesca Lo Schiavo. Los horarios de las proyecciones figuran en las fichas del programa. La sede concreta de cada pase y la hora del bloque de cortometrajes siguen pendientes de confirmar.",
-      "url": "https://filmitalia.org/it/festival/70847/",
+      "description": "Consulta la página 7 del catálogo oficial para ver la parrilla por salas. La inauguración del 11 y el homenaje del 14 son en la sala 1 de Verdi. Las proyecciones de los días 12, 13 y 15 son en la sala B de Verdi Park. El bloque de cortometrajes del domingo 13 empieza a las 16:00.",
+      "url": "https://qr-codes.io/gXQs5C",
       "venues": [
         "Cinemes Verdi, Carrer de Verdi, 32, Barcelona",
         "Cinemes Verdi Park, Carrer de Torrijos, 49, Barcelona"
@@ -58469,7 +58469,7 @@
           "endDate": "2026-12-15"
         }
       ],
-      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
@@ -58506,9 +58506,9 @@
       "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
       "url": "https://barcelona.cines-verdi.com/dios-perdona-a-todo-el-mundo",
       "venues": [
-        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+        "Cinemes Verdi, sala 1, Carrer de Verdi, 32, Barcelona"
       ],
-      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
@@ -58548,9 +58548,9 @@
       "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
       "url": "https://barcelona.cines-verdi.com/foa-c-era-una-volta-il-futuro",
       "venues": [
-        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+        "Cinemes Verdi Park, sala B, Carrer de Torrijos, 49, Barcelona"
       ],
-      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
@@ -58647,9 +58647,9 @@
       "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
       "url": "https://barcelona.cines-verdi.com/la-ciudad-de-los-vivos",
       "venues": [
-        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+        "Cinemes Verdi Park, sala B, Carrer de Torrijos, 49, Barcelona"
       ],
-      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
@@ -58692,9 +58692,9 @@
       "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
       "url": "https://barcelona.cines-verdi.com/armony",
       "venues": [
-        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+        "Cinemes Verdi Park, sala B, Carrer de Torrijos, 49, Barcelona"
       ],
-      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
@@ -58707,6 +58707,21 @@
       "description": "Diumenge 13/12/26 12:00 Sessió Filmin + PRESENTACIÓ abans de la projecció amb Sharonne (drag) i Paula Serna!",
       "url": "https://espaitexas.cat/pelicula/jim-queen/",
       "observedAt": "2026-12-07T08:04:41.806712+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "mcib-2026-cortometrajes-sic-sic",
+      "title": "Cortometrajes SIC@SIC · Mostra de Cinema Italià",
+      "type": "special-screening",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-13T16:00:00+01:00",
+      "endDate": null,
+      "description": "Bloque de cortometrajes de 143 minutos en la sala B de Verdi Park. Al finalizar se entrega el Premio al Mejor Cortometraje.",
+      "url": "https://www.facebook.com/mostracineitabcn/posts/pfbid0t8cPEQn3yQMM83DtupCa3tRhUJ6tFtL4tCTtj51tMMoK8A69XPrGvibheZEA8oL7l",
+      "venues": [
+        "Cinemes Verdi Park, sala B, Carrer de Torrijos, 49, Barcelona"
+      ],
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
@@ -58746,9 +58761,9 @@
       "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
       "url": "https://barcelona.cines-verdi.com/idda",
       "venues": [
-        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+        "Cinemes Verdi Park, sala B, Carrer de Torrijos, 49, Barcelona"
       ],
-      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
@@ -58791,24 +58806,24 @@
       "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
       "url": "https://barcelona.cines-verdi.com/scherzetto",
       "venues": [
-        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+        "Cinemes Verdi Park, sala B, Carrer de Torrijos, 49, Barcelona"
       ],
-      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
       "id": "mcib-2026-la-voz-de-la-luna",
-      "title": "La voz de la luna",
+      "title": "La voz de la luna · Homenaje a Dante Ferretti y Francesca Lo Schiavo",
       "type": "special-screening",
       "cinemaId": "verdi",
       "startsAt": "2026-12-14T19:00:00+01:00",
       "endDate": null,
-      "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial. Homenaje a Dante Ferretti y Francesca Lo Schiavo.",
+      "description": "A las 19:00 comienza el homenaje a Dante Ferretti y Francesca Lo Schiavo. La proyección de La voz de la luna, de Federico Fellini, está anunciada a continuación. El catálogo indica la hora de inicio del conjunto.",
       "url": "https://barcelona.cines-verdi.com/la-voz-de-la-luna",
       "venues": [
-        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+        "Cinemes Verdi, sala 1, Carrer de Verdi, 32, Barcelona"
       ],
-      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
@@ -58906,9 +58921,9 @@
       "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
       "url": "https://barcelona.cines-verdi.com/il-cileno",
       "venues": [
-        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+        "Cinemes Verdi Park, sala B, Carrer de Torrijos, 49, Barcelona"
       ],
-      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
@@ -58978,9 +58993,9 @@
       "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
       "url": "https://barcelona.cines-verdi.com/alberi-erranti",
       "venues": [
-        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+        "Cinemes Verdi Park, sala B, Carrer de Torrijos, 49, Barcelona"
       ],
-      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "observedAt": "2026-12-07T12:50:36.455798+01:00",
       "status": "verified"
     },
     {
