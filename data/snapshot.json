@@ -19109,6 +19109,40 @@
           "status": "verified"
         }
       }
+    },
+    {
+      "id": "movie-645c77a31da039bd3508",
+      "title": "Sucederá esta noche",
+      "originalTitle": "Succederà questa notte",
+      "year": 2026,
+      "runtime": 103,
+      "ageRating": null,
+      "director": "Nanni Moretti",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/eventos/",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/eventos/",
+        "https://www.fctp.it/movie_item.php?id=5457",
+        "https://www.labiennale.org/it/cinema/2026/venezia-83-concorso/succeder%C3%A0-questa-notte"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "official",
+          "url": "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/eventos/",
+          "observedAt": "2026-12-07T12:02:42.977751+00:00",
+          "status": "verified"
+        },
+        "year": {
+          "source": "official",
+          "url": "https://www.fctp.it/movie_item.php?id=5457",
+          "observedAt": "2026-12-07T13:05:29.965271+01:00",
+          "status": "verified"
+        }
+      }
     }
   ],
   "cinemas": [
@@ -20883,7 +20917,8 @@
         "label": "Doblada · es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -20893,10 +20928,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119370&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119370&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 07",
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "8f5cc616de5947da99fb",
@@ -21515,7 +21554,8 @@
         "label": "Doblada · es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -21525,10 +21565,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119393&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119393&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 06",
+      "sources": [
+        "https://www.moobycinemas.com/club-kid",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "5a98e40867daaec0aeef",
@@ -21573,7 +21617,8 @@
         "label": "Doblada · es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -21583,10 +21628,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119375&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119375&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/ahora-los-suegros-son-ellos",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 04",
+      "sources": [
+        "https://www.moobycinemas.com/ahora-los-suegros-son-ellos",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "28efd1a50b0cf8782679",
@@ -21597,10 +21646,11 @@
         "version": null,
         "audio": "es",
         "subtitles": null,
-        "label": "Versión no publicada · es"
+        "label": "Castellano"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -21610,10 +21660,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119382&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119382&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/ruega-por-nosotras",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 02",
+      "sources": [
+        "https://www.moobycinemas.com/ruega-por-nosotras",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "42ba1f6f195ae225837e",
@@ -21624,10 +21678,11 @@
         "version": null,
         "audio": "es",
         "subtitles": null,
-        "label": "Versión no publicada · es"
+        "label": "Castellano"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -21637,10 +21692,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119387&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119387&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/la-bola-negra",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 08",
+      "sources": [
+        "https://www.moobycinemas.com/la-bola-negra",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "70fdf3693975df612648",
@@ -21654,7 +21713,8 @@
         "label": "Doblada · es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -21664,10 +21724,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119390&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119390&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/primavera",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 05",
+      "sources": [
+        "https://www.moobycinemas.com/primavera",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "fd44838d8448a76a781c",
@@ -21678,10 +21742,11 @@
         "version": null,
         "audio": "es",
         "subtitles": null,
-        "label": "Versión no publicada · es"
+        "label": "Castellano"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -21691,10 +21756,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119373&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119373&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/el-director",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 03",
+      "sources": [
+        "https://www.moobycinemas.com/el-director",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "60b396a6c4ad1bcad57a",
@@ -23637,10 +23706,11 @@
         "version": null,
         "audio": "es",
         "subtitles": null,
-        "label": "Versión no publicada · es"
+        "label": "Castellano"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -23650,10 +23720,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119371&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119371&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/el-director",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 01",
+      "sources": [
+        "https://www.moobycinemas.com/el-director",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "b48629cbbe245c5906a0",
@@ -24294,7 +24368,8 @@
         "label": "Doblada · es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -24304,10 +24379,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119386&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119386&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/ahora-los-suegros-son-ellos",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 07",
+      "sources": [
+        "https://www.moobycinemas.com/ahora-los-suegros-son-ellos",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "38ea5cc8f5e9ebe623cb",
@@ -24321,7 +24400,8 @@
         "label": "Doblada · es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -24331,10 +24411,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119391&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119391&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/primavera",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 05",
+      "sources": [
+        "https://www.moobycinemas.com/primavera",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "bf34dc9befbb530b5fd7",
@@ -24579,12 +24663,13 @@
       "startsAt": "2026-12-07T18:10:00+01:00",
       "language": {
         "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
+        "audio": null,
+        "subtitles": "es",
+        "label": "VO · sub. es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -24594,10 +24679,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119385&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119385&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/los-juegos-del-hambre-amanecer-en-la-cosecha",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 03",
+      "sources": [
+        "https://www.moobycinemas.com/los-juegos-del-hambre-amanecer-en-la-cosecha",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "47d7b98e5c0cf7f95ca0",
@@ -25148,7 +25237,8 @@
         "label": "Doblada · es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -25158,10 +25248,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119394&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119394&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 06",
+      "sources": [
+        "https://www.moobycinemas.com/club-kid",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "d9e9b852ad55a9ed9ea3",
@@ -25500,7 +25594,8 @@
         "label": "Doblada · es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -25510,10 +25605,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119377&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119377&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 02",
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "c340cc784159c2b18459",
@@ -25943,10 +26042,11 @@
         "version": null,
         "audio": "es",
         "subtitles": null,
-        "label": "Versión no publicada · es"
+        "label": "Castellano"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -25956,10 +26056,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119372&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119372&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/el-mal-padre",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 08",
+      "sources": [
+        "https://www.moobycinemas.com/el-mal-padre",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "ae00d2167a4e28610f07",
@@ -26701,12 +26805,13 @@
       "startsAt": "2026-12-07T19:45:00+01:00",
       "language": {
         "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
+        "audio": null,
+        "subtitles": "es",
+        "label": "VO · sub. es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -26716,10 +26821,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119380&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119380&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 04",
+      "sources": [
+        "https://www.moobycinemas.com/club-kid",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "07352b4594cacf32c575",
@@ -26973,10 +27082,11 @@
         "version": null,
         "audio": "es",
         "subtitles": null,
-        "label": "Versión no publicada · es"
+        "label": "Castellano"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -26986,10 +27096,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119376&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119376&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/el-director",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 01",
+      "sources": [
+        "https://www.moobycinemas.com/el-director",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "6a23f730c4201e4fc6e7",
@@ -27379,10 +27493,11 @@
         "version": "Doblada",
         "audio": "ca",
         "subtitles": null,
-        "label": "Doblada · ca"
+        "label": "Català"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -27392,10 +27507,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119396&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119396&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/burundanga",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 07",
+      "sources": [
+        "https://www.moobycinemas.com/burundanga",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "16c70224b2ccebf1adf3",
@@ -28109,10 +28228,11 @@
         "version": null,
         "audio": "es",
         "subtitles": null,
-        "label": "Versión no publicada · es"
+        "label": "Castellano"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -28122,10 +28242,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119388&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119388&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/la-bola-negra",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 06",
+      "sources": [
+        "https://www.moobycinemas.com/la-bola-negra",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "4849dec9e5190ea890e1",
@@ -28425,12 +28549,13 @@
       "startsAt": "2026-12-07T20:50:00+01:00",
       "language": {
         "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
+        "audio": null,
+        "subtitles": "es",
+        "label": "VO · sub. es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -28440,10 +28565,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119383&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119383&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 02",
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "4e666735548cc8854b81",
@@ -28998,12 +29127,13 @@
       "startsAt": "2026-12-07T21:10:00+01:00",
       "language": {
         "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
+        "audio": null,
+        "subtitles": "es",
+        "label": "VO · sub. es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -29013,10 +29143,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119384&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119384&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/los-juegos-del-hambre-amanecer-en-la-cosecha",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 03",
+      "sources": [
+        "https://www.moobycinemas.com/los-juegos-del-hambre-amanecer-en-la-cosecha",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "1d45fb222426c5d2daad",
@@ -29025,12 +29159,13 @@
       "startsAt": "2026-12-07T21:10:00+01:00",
       "language": {
         "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
+        "audio": null,
+        "subtitles": "es",
+        "label": "VO · sub. es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -29040,10 +29175,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119374&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119374&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/ahora-los-suegros-son-ellos",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 08",
+      "sources": [
+        "https://www.moobycinemas.com/ahora-los-suegros-son-ellos",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "fd3a843075d30eee455a",
@@ -29951,10 +30090,11 @@
         "version": "Doblada",
         "audio": "ca",
         "subtitles": null,
-        "label": "Doblada · ca"
+        "label": "Català"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -29964,10 +30104,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119397&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119397&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/burundanga",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 07",
+      "sources": [
+        "https://www.moobycinemas.com/burundanga",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "95e1d2b16d2a5efa316f",
@@ -29976,12 +30120,13 @@
       "startsAt": "2026-12-07T21:55:00+01:00",
       "language": {
         "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
+        "audio": null,
+        "subtitles": "es",
+        "label": "VO · sub. es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -29991,10 +30136,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119395&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119395&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/primavera",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 05",
+      "sources": [
+        "https://www.moobycinemas.com/primavera",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "2de9a941340f4d528d3c",
@@ -30276,10 +30425,11 @@
         "version": null,
         "audio": "es",
         "subtitles": null,
-        "label": "Versión no publicada · es"
+        "label": "Castellano"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -30289,10 +30439,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119381&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119381&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/el-director",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 01",
+      "sources": [
+        "https://www.moobycinemas.com/el-director",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "8a08ccca8c4935d4dca3",
@@ -50944,7 +51098,7 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "VOSE"
+        "label": "VO · sub. es"
       },
       "formats": [],
       "price": {
@@ -50961,8 +51115,8 @@
       },
       "bookingUrl": "https://girona.admit-one.eu/?p=tickets&perfCode=40518&language=CAT",
       "sourceUrl": "https://www.cinemesgirona.cat/el-lago-de-los-cisnes-ballet-opera-de-paris-26-27",
-      "observedAt": "2026-09-15T09:45:19.894000+02:00",
-      "status": "stale",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
       "sources": [
         "https://www.cinemesgirona.cat/el-lago-de-los-cisnes-ballet-opera-de-paris-26-27"
       ]
@@ -51241,10 +51395,12 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "(VOSE) (ATMOS)"
+        "label": "VO · sub. es"
       },
       "formats": [
-        "Dolby Atmos"
+        "Dolby Atmos",
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -51254,10 +51410,14 @@
         "url": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=140333&language=esp&theatre=27"
       },
       "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=140333&language=esp&theatre=27",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=224",
-      "observedAt": "2026-11-05T08:03:00.068825+00:00",
-      "status": "stale",
-      "room": "SALA 01"
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 01",
+      "sources": [
+        "https://www.moobycinemas.com/dune-parte-tres",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=224"
+      ]
     },
     {
       "id": "0318f8dc3cd9c5422400",
@@ -51268,9 +51428,12 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "(VOSE)"
+        "label": "VO · sub. es"
       },
-      "formats": [],
+      "formats": [
+        "Digital",
+        "2D"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -51279,10 +51442,14 @@
         "url": "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=120529&language=esp&theatre=25"
       },
       "bookingUrl": "https://moobycinemas-glorias.admit-one.eu/?p=tickets&perfCode=120529&language=esp&theatre=25",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=226",
-      "observedAt": "2026-09-21T09:17:45.870590+02:00",
-      "status": "stale",
-      "room": "SALA 08"
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 08",
+      "sources": [
+        "https://www.moobycinemas.com/dune-parte-tres",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=226"
+      ]
     },
     {
       "id": "8da0de1d385c1ac9d574",
@@ -51359,6 +51526,35 @@
       "observedAt": "2026-09-21T09:17:45.870590+02:00",
       "status": "stale",
       "room": "Sala 7"
+    },
+    {
+      "id": "b04a53ef8dd0b66f5633",
+      "movieId": "movie-645c77a31da039bd3508",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T19:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "it",
+        "subtitles": "es",
+        "label": "VO · sub. es"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/eventos/",
+      "observedAt": "2026-12-07T12:02:42.977751+00:00",
+      "status": "verified",
+      "room": "Sala 06",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/eventos/"
+      ],
+      "notes": "Proyecto Viridiana. Coloquio en línea con el actor Louis Garrel."
     },
     {
       "id": "eaaa3ed10a7b12a88cb9",
@@ -51498,9 +51694,12 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "(VOSE)"
+        "label": "VO · sub. es"
       },
-      "formats": [],
+      "formats": [
+        "Digital",
+        "2D"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -51509,10 +51708,14 @@
         "url": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=69137&language=esp&theatre=28"
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=69137&language=esp&theatre=28",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
-      "observedAt": "2026-09-29T07:43:08.954816+00:00",
-      "status": "stale",
-      "room": "SALA 05"
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 05",
+      "sources": [
+        "https://www.moobycinemas.com/dune-parte-tres",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=223"
+      ]
     },
     {
       "id": "a0e9321abc07f6197258",
@@ -51523,10 +51726,12 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "(VOSE) (ATMOS)"
+        "label": "VO · sub. es"
       },
       "formats": [
-        "Dolby Atmos"
+        "Dolby Atmos",
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
@@ -51536,10 +51741,14 @@
         "url": "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=187253&language=esp&theatre=29"
       },
       "bookingUrl": "https://moobycinemas-balmes.admit-one.eu/?p=tickets&perfCode=187253&language=esp&theatre=29",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=542",
-      "observedAt": "2026-09-21T09:17:45.870590+02:00",
-      "status": "stale",
-      "room": "SALA 09"
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 09",
+      "sources": [
+        "https://www.moobycinemas.com/dune-parte-tres",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=542"
+      ]
     },
     {
       "id": "f80d994932f9ab934c8f",
@@ -51550,9 +51759,12 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "(VOSE)"
+        "label": "VO · sub. es"
       },
-      "formats": [],
+      "formats": [
+        "Digital",
+        "2D"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -51561,10 +51773,43 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=116950&language=esp&theatre=26"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=116950&language=esp&theatre=26",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=227",
-      "observedAt": "2026-09-21T09:17:45.870590+02:00",
-      "status": "stale",
-      "room": "SALA 01"
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 01",
+      "sources": [
+        "https://www.moobycinemas.com/dune-parte-tres",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=227"
+      ]
+    },
+    {
+      "id": "0fe83a671de4757e4e63",
+      "movieId": "fa-766877",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T20:20:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VO · sub. es"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/dune-parte-tres/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/dune-parte-tres/eventos/",
+      "observedAt": "2026-12-07T12:02:44.087416+00:00",
+      "status": "verified",
+      "room": "Sala 02",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/dune-parte-tres/eventos/"
+      ],
+      "notes": "Preestreno."
     },
     {
       "id": "53cfd1063569f5285070",
@@ -51607,9 +51852,11 @@
         "version": "VO",
         "audio": "en",
         "subtitles": "es",
-        "label": "V.O. SUB. CASTELLÀ"
+        "label": "VO · sub. es"
       },
-      "formats": [],
+      "formats": [
+        "4K"
+      ],
       "price": {
         "amount": 6.0,
         "kind": "published",
@@ -51624,8 +51871,8 @@
       },
       "bookingUrl": "https://verdibcn.admit-one.eu/seats/220008/",
       "sourceUrl": "https://barcelona.cines-verdi.com/dune-parte-tres",
-      "observedAt": "2026-09-14T21:23:44.125000+02:00",
-      "status": "stale",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
       "room": "Sala 1",
       "sources": [
         "https://barcelona.cines-verdi.com/dune-parte-tres"
@@ -51667,9 +51914,11 @@
         "version": "VO",
         "audio": "en",
         "subtitles": "es",
-        "label": "V.O. SUB. CASTELLÀ"
+        "label": "VO · sub. es"
       },
-      "formats": [],
+      "formats": [
+        "4K"
+      ],
       "price": {
         "amount": 6.0,
         "kind": "published",
@@ -51684,8 +51933,8 @@
       },
       "bookingUrl": "https://verdibcn.admit-one.eu/seats/220047/",
       "sourceUrl": "https://barcelona.cines-verdi.com/dune-parte-tres",
-      "observedAt": "2026-09-14T21:23:44.125000+02:00",
-      "status": "stale",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
       "room": "Sala C V.Park",
       "sources": [
         "https://barcelona.cines-verdi.com/dune-parte-tres"
@@ -52116,7 +52365,7 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "VOSE"
+        "label": "VO · sub. es"
       },
       "formats": [],
       "price": {
@@ -52133,8 +52382,8 @@
       },
       "bookingUrl": "https://girona.admit-one.eu/?p=tickets&perfCode=40520&language=CAT",
       "sourceUrl": "https://www.cinemesgirona.cat/christmas-in-versailles-sonya-yoncheva",
-      "observedAt": "2026-09-15T09:45:19.894000+02:00",
-      "status": "stale",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
       "sources": [
         "https://www.cinemesgirona.cat/christmas-in-versailles-sonya-yoncheva"
       ]
@@ -54193,7 +54442,7 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "VOSE"
+        "label": "VO · sub. es"
       },
       "formats": [],
       "price": {
@@ -54210,8 +54459,8 @@
       },
       "bookingUrl": "https://girona.admit-one.eu/?p=tickets&perfCode=40521&language=CAT",
       "sourceUrl": "https://www.cinemesgirona.cat/christmas-in-versailles-sonya-yoncheva",
-      "observedAt": "2026-09-15T09:45:19.894000+02:00",
-      "status": "stale",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
       "sources": [
         "https://www.cinemesgirona.cat/christmas-in-versailles-sonya-yoncheva"
       ]
@@ -54868,7 +55117,7 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "VOSE"
+        "label": "VO · sub. es"
       },
       "formats": [],
       "price": {
@@ -54885,8 +55134,8 @@
       },
       "bookingUrl": "https://girona.admit-one.eu/?p=tickets&perfCode=40519&language=CAT",
       "sourceUrl": "https://www.cinemesgirona.cat/el-lago-de-los-cisnes-ballet-opera-de-paris-26-27",
-      "observedAt": "2026-09-15T09:45:19.894000+02:00",
-      "status": "stale",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
       "sources": [
         "https://www.cinemesgirona.cat/el-lago-de-los-cisnes-ballet-opera-de-paris-26-27"
       ]
@@ -57567,8 +57816,8 @@
       },
       "bookingUrl": "https://girona.admit-one.eu/?p=tickets&perfCode=40522&language=CAT",
       "sourceUrl": "https://www.cinemesgirona.cat/concierto-de-fin-de-ano-de-la-filarmonica-de-berlin-2026",
-      "observedAt": "2026-09-15T09:45:19.894000+02:00",
-      "status": "stale",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
       "sources": [
         "https://www.cinemesgirona.cat/concierto-de-fin-de-ano-de-la-filarmonica-de-berlin-2026"
       ]
@@ -57707,9 +57956,12 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "VOSE"
+        "label": "VO · sub. es"
       },
-      "formats": [],
+      "formats": [
+        "Digital",
+        "2D"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -57718,10 +57970,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=117157&language=esp&theatre=26"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=117157&language=esp&theatre=26",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=227",
-      "observedAt": "2026-11-05T08:03:06.323385+00:00",
-      "status": "stale",
-      "room": "SALA 01"
+      "sourceUrl": "https://www.moobycinemas.com/que-bello-es-vivir",
+      "observedAt": "2026-12-07T13:05:29.965271+01:00",
+      "status": "verified",
+      "room": "SALA 01",
+      "sources": [
+        "https://www.moobycinemas.com/que-bello-es-vivir",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=227"
+      ]
     },
     {
       "id": "4f6bf37b1eb8f1791c60",
@@ -59212,12 +59468,12 @@
       "cinemaId": "girona",
       "status": "partial",
       "sessions": 17,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión editorial de 7 pases concretos.",
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión editorial de 7 pases concretos. Reconfirmados 5 pases de la cartelera oficial.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0747/",
       "programmeStatus": "partial",
-      "verifiedSessions": 12,
-      "staleSessions": 5
+      "verifiedSessions": 17,
+      "staleSessions": 0
     },
     {
       "cinemaId": "lauren-universitat",
@@ -59267,56 +59523,56 @@
       "cinemaId": "mooby-aribau",
       "status": "partial",
       "sessions": 21,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Reconfirmados 1 pases de la cartelera oficial.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0091/",
       "programmeStatus": "partial",
-      "verifiedSessions": 13,
-      "staleSessions": 8
+      "verifiedSessions": 14,
+      "staleSessions": 7
     },
     {
       "cinemaId": "mooby-balmes",
       "status": "partial",
       "sessions": 36,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Reconfirmados 1 pases de la cartelera oficial.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0808/",
       "programmeStatus": "partial",
-      "verifiedSessions": 34,
-      "staleSessions": 2
+      "verifiedSessions": 35,
+      "staleSessions": 1
     },
     {
       "cinemaId": "mooby-bosque",
       "status": "partial",
       "sessions": 32,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Reconfirmados 1 pases de la cartelera oficial.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0136/",
       "programmeStatus": "partial",
-      "verifiedSessions": 27,
-      "staleSessions": 5
+      "verifiedSessions": 28,
+      "staleSessions": 4
     },
     {
       "cinemaId": "mooby-glories",
       "status": "partial",
       "sessions": 26,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Reconfirmados 1 pases de la cartelera oficial.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0442/",
       "programmeStatus": "partial",
-      "verifiedSessions": 25,
-      "staleSessions": 1
+      "verifiedSessions": 26,
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-gran-sarria",
       "status": "partial",
       "sessions": 30,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión editorial de 4 pases concretos.",
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión editorial de 4 pases concretos. Reconfirmados 26 pases de la cartelera oficial.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
       "programmeStatus": "partial",
-      "verifiedSessions": 4,
-      "staleSessions": 26
+      "verifiedSessions": 30,
+      "staleSessions": 0
     },
     {
       "cinemaId": "palau-balana",
@@ -59343,12 +59599,12 @@
     {
       "cinemaId": "renoir-floridablanca",
       "status": "partial",
-      "sessions": 100,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 102,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Dos pases especiales del 15 de diciembre confirmados en sus fichas oficiales.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0581/",
       "programmeStatus": "partial",
-      "verifiedSessions": 100,
+      "verifiedSessions": 102,
       "staleSessions": 0
     },
     {
@@ -59366,12 +59622,12 @@
       "cinemaId": "verdi",
       "status": "partial",
       "sessions": 55,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión editorial de 14 pases concretos.",
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión editorial de 14 pases concretos. Reconfirmados 2 pases de la cartelera oficial.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
       "programmeStatus": "partial",
-      "verifiedSessions": 53,
-      "staleSessions": 2
+      "verifiedSessions": 55,
+      "staleSessions": 0
     },
     {
       "cinemaId": "yelmo-comedia",
