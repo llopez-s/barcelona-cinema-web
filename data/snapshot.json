@@ -19085,6 +19085,30 @@
       ],
       "aliases": [],
       "mergedIds": []
+    },
+    {
+      "id": "movie-bbb02825a8360535d580",
+      "title": "L'époque",
+      "originalTitle": "L'époque",
+      "year": 2018,
+      "runtime": 94,
+      "director": "Matthieu Bareyre",
+      "genres": [
+        "Documental"
+      ],
+      "ratings": {},
+      "sourceUrl": "https://www.cinemesgirona.cat/l-epoque",
+      "sources": [
+        "https://www.cinemesgirona.cat/l-epoque"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "official",
+          "url": "https://www.cinemesgirona.cat/l-epoque",
+          "observedAt": "2026-12-07T12:34:43.950223+01:00",
+          "status": "verified"
+        }
+      }
     }
   ],
   "cinemas": [
@@ -21528,10 +21552,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119378&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119378&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/fatherland",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": "Sala 01",
+      "sources": [
+        "https://www.moobycinemas.com/fatherland",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "0870929a146898250f80",
@@ -24245,10 +24273,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119379&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119379&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/fatherland",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": "Sala 04",
+      "sources": [
+        "https://www.moobycinemas.com/fatherland",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "fab769101e9dca4e5671",
@@ -27329,10 +27361,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119497&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119497&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/fatherland",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": "Sala 05",
+      "sources": [
+        "https://www.moobycinemas.com/fatherland",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "286dd3be44125a314916",
@@ -30399,10 +30435,14 @@
         "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119392&language=%s&theatre=%s"
       },
       "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119392&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2026-12-07T02:00:51.076685+00:00",
-      "status": "stale",
-      "room": null
+      "sourceUrl": "https://www.moobycinemas.com/fatherland",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": "Sala 04",
+      "sources": [
+        "https://www.moobycinemas.com/fatherland",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "42ed9c52d3363304209e",
@@ -31242,6 +31282,34 @@
       "observedAt": "2026-12-07T08:05:03.190964+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "8151101b97254034108a",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-08T11:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
     },
     {
       "id": "71f191959d0d54e41dc6",
@@ -33416,6 +33484,34 @@
       ]
     },
     {
+      "id": "a1c33fddc28931d82571",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-08T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
+    },
+    {
       "id": "bb70b25aaaff4834a7ca",
       "movieId": "movie-9ed40467826bad796eb0",
       "cinemaId": "yelmo-maquinista",
@@ -34748,6 +34844,34 @@
       "observedAt": "2026-12-07T08:05:07.068780+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "c6cda8a15721930d9401",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-08T18:05:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
     },
     {
       "id": "f21329aeddeeea2ff777",
@@ -36307,6 +36431,34 @@
       "observedAt": "2026-12-07T08:05:07.068780+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "01b4576fb3404dad12f1",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-08T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
     },
     {
       "id": "4655151c8d3b814ef96e",
@@ -37881,6 +38033,34 @@
       ]
     },
     {
+      "id": "23185984b05dc64f2f14",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-08T22:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
+    },
+    {
       "id": "4a8c42c7a1f934dc7ac3",
       "movieId": "movie-639496b4285665677683",
       "cinemaId": "cinesa-diagonal",
@@ -38116,6 +38296,34 @@
       "observedAt": "2026-12-07T08:05:03.190964+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "5764d980dac7b11e847d",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-09T11:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
     },
     {
       "id": "a286c17a49ee4a78bfd6",
@@ -39117,6 +39325,34 @@
       "room": null,
       "sources": [
         "https://espaitexas.cat/pelicula/eixam/"
+      ]
+    },
+    {
+      "id": "add6530108d504869465",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-09T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
       ]
     },
     {
@@ -40448,6 +40684,34 @@
       "observedAt": "2026-12-07T08:05:07.068780+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "067f670ab0c5139a096f",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-09T18:05:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
     },
     {
       "id": "4b6c7b94058b02b3746a",
@@ -41970,6 +42234,34 @@
       "room": null
     },
     {
+      "id": "3afb3d10254667c358f6",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-09T20:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
+    },
+    {
       "id": "bf3d3d24a5ea482adfe8",
       "movieId": "movie-5cfbe963f90bee8a46a6",
       "cinemaId": "cinesa-diagonal-mar",
@@ -43469,6 +43761,34 @@
       "room": null
     },
     {
+      "id": "13657e3da5b0f5c667ad",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-09T22:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
+    },
+    {
       "id": "efcbbc526c1e9a7039ab",
       "movieId": "movie-639496b4285665677683",
       "cinemaId": "cinesa-diagonal",
@@ -43704,6 +44024,34 @@
       "observedAt": "2026-12-07T08:05:03.190964+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "a0d977e74139ca203f37",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-10T11:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
     },
     {
       "id": "3a884fe879b50af533dd",
@@ -44716,6 +45064,34 @@
       "room": null,
       "sources": [
         "https://espaitexas.cat/pelicula/la-invasio-dels-barbars/"
+      ]
+    },
+    {
+      "id": "c36297a2b58499a7cbc8",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-10T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
       ]
     },
     {
@@ -46165,6 +46541,34 @@
       "room": null
     },
     {
+      "id": "7f34aa96c2a79edc6d12",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-10T18:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
+    },
+    {
       "id": "65c4370590f9160c9a4a",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "cinesa-som",
@@ -47069,6 +47473,36 @@
       "room": null
     },
     {
+      "id": "991f968195713fa211c1",
+      "movieId": "movie-cd7e29e5e9377fa864ff",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-10T19:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": "es",
+        "subtitles": null,
+        "label": "Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinemesgirona.cat/lejos-de-los-arboles",
+      "observedAt": "2026-12-07T12:34:43.950223+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.cinemesgirona.cat/lejos-de-los-arboles",
+        "https://www.tresc.cat/f/85329/preestrena-lejos-de-los-arboles/"
+      ],
+      "notes": "Preestreno por invitación para socios de TRESC."
+    },
+    {
       "id": "b6b11020c229f2ce3922",
       "movieId": "movie-465ef3b5edc8d487c86e",
       "cinemaId": "renoir-floridablanca",
@@ -47704,6 +48138,34 @@
       "observedAt": "2026-12-07T08:05:03.190964+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "a0a4a96f383dab28c3f1",
+      "movieId": "movie-df16f08d0ab1679a0193",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-10T20:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/primavera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/primavera",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/primavera"
+      ]
     },
     {
       "id": "44df2f6057086e8b985f",
@@ -49412,6 +49874,34 @@
       "status": "verified"
     },
     {
+      "id": "9ba5e7dce58e4ad6dd07",
+      "movieId": "movie-bbb02825a8360535d580",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-11T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "ca",
+        "label": "VO · sub. ca"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinemesgirona.cat/l-epoque"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinemesgirona.cat/l-epoque",
+      "observedAt": "2026-12-07T12:34:43.950223+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.cinemesgirona.cat/l-epoque"
+      ]
+    },
+    {
       "id": "556e34464a0ffedfb0ab",
       "movieId": "movie-17516c260c3fe650924c",
       "cinemaId": "filmoteca",
@@ -49499,6 +49989,34 @@
       "sourceUrl": "https://phenomena-experience.com/index?pag=cartelera",
       "observedAt": "2026-12-07T08:04:32.213652+00:00",
       "status": "verified"
+    },
+    {
+      "id": "e439fc1b52b58d5bdc31",
+      "movieId": "movie-cd7e29e5e9377fa864ff",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-11T19:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": "es",
+        "subtitles": null,
+        "label": "Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinemesgirona.cat/lejos-de-los-arboles",
+      "observedAt": "2026-12-07T12:34:43.950223+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      ]
     },
     {
       "id": "e280a2bec6347f532ec6",
@@ -52297,6 +52815,34 @@
       ]
     },
     {
+      "id": "01c7b4f30087524b0151",
+      "movieId": "movie-cd7e29e5e9377fa864ff",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-18T19:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": "es",
+        "subtitles": null,
+        "label": "Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinemesgirona.cat/lejos-de-los-arboles",
+      "observedAt": "2026-12-07T12:34:43.950223+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      ]
+    },
+    {
       "id": "91360a98e339ff987376",
       "movieId": "movie-ea63b15a0628e97af600",
       "cinemaId": "filmoteca",
@@ -52799,6 +53345,34 @@
       "sourceUrl": "https://zumzeigcine.coop/cinema/films/al-oeste-en-zapata/",
       "observedAt": "2026-12-07T08:04:53.665986+00:00",
       "status": "verified"
+    },
+    {
+      "id": "998dbbfb680628d1f0c6",
+      "movieId": "movie-cd7e29e5e9377fa864ff",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-19T19:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": "es",
+        "subtitles": null,
+        "label": "Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinemesgirona.cat/lejos-de-los-arboles",
+      "observedAt": "2026-12-07T12:34:43.950223+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      ]
     },
     {
       "id": "5b763f80266195b2ebd4",
@@ -54032,6 +54606,34 @@
       "observedAt": "2026-12-07T08:05:52.103415+00:00",
       "status": "verified",
       "room": "Sala Laya"
+    },
+    {
+      "id": "e9fb37bc0533cd1e92e4",
+      "movieId": "movie-cd7e29e5e9377fa864ff",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-22T19:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": "es",
+        "subtitles": null,
+        "label": "Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinemesgirona.cat/lejos-de-los-arboles",
+      "observedAt": "2026-12-07T12:34:43.950223+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      ]
     },
     {
       "id": "d26b958a2c81ba11b5ad",
@@ -55994,6 +56596,34 @@
       "room": null
     },
     {
+      "id": "d38e9e999ff0df71b2ab",
+      "movieId": "movie-cd7e29e5e9377fa864ff",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-28T19:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": "es",
+        "subtitles": null,
+        "label": "Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinemesgirona.cat/lejos-de-los-arboles",
+      "observedAt": "2026-12-07T12:34:43.950223+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      ]
+    },
+    {
       "id": "1a25793452caf62be17a",
       "movieId": "fa-766877",
       "cinemaId": "mooby-arenas",
@@ -57094,6 +57724,99 @@
       "room": "SALA 01"
     },
     {
+      "id": "4f6bf37b1eb8f1791c60",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2027-01-03T12:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "iSense",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/diagonal-mar/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": "Sala 10 iSense",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "bfc042ea25a602a4e05a",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2027-01-03T18:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "iSense",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/diagonal-mar/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": "Sala 10 iSense",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "db1a9e7b86c885f17fe1",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2027-01-03T21:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VO · sub. es"
+      },
+      "formats": [
+        "iSense",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/diagonal-mar/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified",
+      "room": "Sala 10 iSense",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
       "id": "828ef50ad843fd5b8a02",
       "movieId": "movie-1c0ad1dffcecc4fdc273",
       "cinemaId": "filmoteca",
@@ -57733,7 +58456,7 @@
       "cinemaId": "verdi",
       "startsAt": "2026-12-11",
       "endDate": "2026-12-15",
-      "description": "La selección de largometrajes de Cinecittà incluye Alberi erranti, Armony, Che Dio perdona a tutti, Il Cileno, La città dei vivi, FÖA – C’era una volta il futuro, Idda y Scherzetto. La Mostra también programa cortometrajes de SIC@SIC y encuentros con cineastas. Quedan por confirmar los horarios y la sala de cada proyección.",
+      "description": "La Mostra de Cinecittà programa ocho largometrajes y la proyección de La voz de la luna en el homenaje a Dante Ferretti y Francesca Lo Schiavo. Los horarios de las proyecciones figuran en las fichas del programa. La sede concreta de cada pase y la hora del bloque de cortometrajes siguen pendientes de confirmar.",
       "url": "https://filmitalia.org/it/festival/70847/",
       "venues": [
         "Cinemes Verdi, Carrer de Verdi, 32, Barcelona",
@@ -57746,8 +58469,8 @@
           "endDate": "2026-12-15"
         }
       ],
-      "observedAt": "2026-11-30T09:37:07.957364+01:00",
-      "status": "announced"
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified"
     },
     {
       "id": "7f1c155dc459b7b10691",
@@ -57771,6 +58494,21 @@
       "description": "Divendres 11 Desembre 2026 · 19:00 Espectacle a càrrec de Sara Brown amb l'acompanyament musical de Neurospycis Sala Laya",
       "url": "https://www.filmoteca.cat/web/ca/film/vestidas-de-hombre",
       "observedAt": "2026-12-07T08:04:54.640064+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "mcib-2026-dios-perdona-a-todo-el-mundo",
+      "title": "Dios perdona a todo el mundo",
+      "type": "special-screening",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-11T19:30:00+01:00",
+      "endDate": null,
+      "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
+      "url": "https://barcelona.cines-verdi.com/dios-perdona-a-todo-el-mundo",
+      "venues": [
+        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+      ],
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
       "status": "verified"
     },
     {
@@ -57798,6 +58536,21 @@
       "description": "Amb col·loqui a càrrec de la directora i el cineasta Mikel Gurrea.",
       "url": "https://zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
       "observedAt": "2026-12-07T08:04:41.393036+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "mcib-2026-foa-c-era-una-volta-il-futuro",
+      "title": "Föa: C’era una volta il futuro",
+      "type": "special-screening",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-12T16:30:00+01:00",
+      "endDate": null,
+      "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
+      "url": "https://barcelona.cines-verdi.com/foa-c-era-una-volta-il-futuro",
+      "venues": [
+        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+      ],
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
       "status": "verified"
     },
     {
@@ -57885,6 +58638,21 @@
       "status": "verified"
     },
     {
+      "id": "mcib-2026-la-ciudad-de-los-vivos",
+      "title": "La ciudad de los vivos",
+      "type": "special-screening",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-12T19:00:00+01:00",
+      "endDate": null,
+      "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
+      "url": "https://barcelona.cines-verdi.com/la-ciudad-de-los-vivos",
+      "venues": [
+        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+      ],
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified"
+    },
+    {
       "id": "casa-asia-about-india-2026-beatles-and-india",
       "title": "Casa Asia · The Beatles and India",
       "type": "special-screening",
@@ -57912,6 +58680,21 @@
         "Nau Bostik, Carrer de Ferran Turné, 1–11, Barcelona"
       ],
       "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "mcib-2026-armony",
+      "title": "Armony",
+      "type": "special-screening",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-12T22:00:00+01:00",
+      "endDate": null,
+      "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
+      "url": "https://barcelona.cines-verdi.com/armony",
+      "venues": [
+        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+      ],
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
       "status": "verified"
     },
     {
@@ -57954,6 +58737,21 @@
       "status": "verified"
     },
     {
+      "id": "mcib-2026-idda",
+      "title": "Idda",
+      "type": "special-screening",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-13T19:15:00+01:00",
+      "endDate": null,
+      "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
+      "url": "https://barcelona.cines-verdi.com/idda",
+      "venues": [
+        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+      ],
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified"
+    },
+    {
       "id": "los-cangrejos-girona-2026-12-13",
       "title": "Los Cangrejos · Coloquio",
       "type": "colloquium",
@@ -57981,6 +58779,36 @@
         "Nau Bostik, Carrer de Ferran Turné, 1–11, Barcelona"
       ],
       "observedAt": "2026-12-04T10:00:51.978842+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "mcib-2026-scherzetto",
+      "title": "Scherzetto",
+      "type": "special-screening",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-13T21:30:00+01:00",
+      "endDate": null,
+      "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
+      "url": "https://barcelona.cines-verdi.com/scherzetto",
+      "venues": [
+        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+      ],
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "mcib-2026-la-voz-de-la-luna",
+      "title": "La voz de la luna",
+      "type": "special-screening",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-14T19:00:00+01:00",
+      "endDate": null,
+      "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial. Homenaje a Dante Ferretti y Francesca Lo Schiavo.",
+      "url": "https://barcelona.cines-verdi.com/la-voz-de-la-luna",
+      "venues": [
+        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+      ],
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
       "status": "verified"
     },
     {
@@ -58069,6 +58897,21 @@
       "status": "announced"
     },
     {
+      "id": "mcib-2026-il-cileno",
+      "title": "Il Cileno",
+      "type": "special-screening",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-15T19:00:00+01:00",
+      "endDate": null,
+      "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
+      "url": "https://barcelona.cines-verdi.com/il-cileno",
+      "venues": [
+        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+      ],
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
+      "status": "verified"
+    },
+    {
       "id": "renoir-2026-12-15-sucedera-esta-noche-proyecto-viridiana",
       "title": "Sucederá esta noche",
       "type": "colloquium",
@@ -58081,6 +58924,21 @@
         "Renoir Floridablanca, Carrer de Floridablanca, 135, Barcelona"
       ],
       "observedAt": "2026-12-05T11:29:03.755341+01:00",
+      "status": "verified"
+    },
+    {
+      "id": "casa-montjuic-bso-viva-2026-12-15",
+      "title": "BSO VIVA · Clara Aguilar y Aina Clotet",
+      "type": "performance",
+      "cinemaId": "casa-montjuic",
+      "startsAt": "2026-12-15T20:00:00+01:00",
+      "endDate": null,
+      "description": "Clara Aguilar interpreta en directo la banda sonora de Viva junto a dos músicos y conversa con Aina Clotet sobre el proceso de creación y la relación entre imagen y sonido.",
+      "url": "https://casamontjuic.com/event/clara-aguilar-aina-clotet-bso-viva/",
+      "venues": [
+        "Casa Montjuïc, Carrer de Vila i Vilà, 65, Barcelona"
+      ],
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
       "status": "verified"
     },
     {
@@ -58108,6 +58966,21 @@
       "description": "Entradas agotadas.",
       "url": "https://phenomena-experience.com/index?pag=ficha&evento=3016",
       "observedAt": "2026-12-07T08:04:32.213652+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "mcib-2026-alberi-erranti",
+      "title": "Alberi erranti",
+      "type": "special-screening",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-15T21:30:00+01:00",
+      "endDate": null,
+      "description": "Proyección de la 15.ª Mostra de Cinema Italià de Barcelona. Horario confirmado en la ficha oficial.",
+      "url": "https://barcelona.cines-verdi.com/alberi-erranti",
+      "venues": [
+        "Cinemes Verdi + Verdi Park, Barcelona. Sede concreta pendiente de confirmar."
+      ],
+      "observedAt": "2026-12-07T11:58:38.545852+01:00",
       "status": "verified"
     },
     {
@@ -58279,12 +59152,12 @@
     {
       "cinemaId": "cinesa-diagonal-mar",
       "status": "partial",
-      "sessions": 140,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 143,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión editorial de 3 pases concretos.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0382/",
       "programmeStatus": "partial",
-      "verifiedSessions": 137,
+      "verifiedSessions": 140,
       "staleSessions": 3
     },
     {
@@ -58323,12 +59196,12 @@
     {
       "cinemaId": "girona",
       "status": "partial",
-      "sessions": 10,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 17,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión editorial de 7 pases concretos.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0747/",
       "programmeStatus": "partial",
-      "verifiedSessions": 5,
+      "verifiedSessions": 12,
       "staleSessions": 5
     },
     {
@@ -58423,12 +59296,12 @@
       "cinemaId": "mooby-gran-sarria",
       "status": "partial",
       "sessions": 30,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión editorial de 4 pases concretos.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "programmeStatus": "stale_only",
-      "verifiedSessions": 0,
-      "staleSessions": 30
+      "programmeStatus": "partial",
+      "verifiedSessions": 4,
+      "staleSessions": 26
     },
     {
       "cinemaId": "palau-balana",
@@ -58477,12 +59350,12 @@
     {
       "cinemaId": "verdi",
       "status": "partial",
-      "sessions": 41,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 55,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión editorial de 14 pases concretos.",
       "checkedAt": "2026-12-07T09:04:25.688846+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
       "programmeStatus": "partial",
-      "verifiedSessions": 39,
+      "verifiedSessions": 53,
       "staleSessions": 2
     },
     {
