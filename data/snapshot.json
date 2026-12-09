@@ -16735,6 +16735,20 @@
           "status": "verified"
         }
       }
+    },
+    {
+      "id": "movie-263117d34b1bfca36087",
+      "title": "¡QUÉ BELLO ES VIVIR! [WILDER CINEMA]",
+      "originalTitle": null,
+      "year": null,
+      "director": "Frank Capra",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/que-bello-es-vivir-wilder-cinema/",
+      "imdbId": null
     }
   ],
   "cinemas": [
@@ -33125,6 +33139,30 @@
       ]
     },
     {
+      "id": "e264c2b1b64e2664a08b",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "zumzeig",
+      "startsAt": "2026-12-10T21:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38570/105343"
+      },
+      "bookingUrl": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38570/105343",
+      "sourceUrl": "https://zumzeigcine.coop/cinema/films/club-kid/",
+      "observedAt": "2026-12-09T09:26:59.563576+00:00",
+      "status": "verified"
+    },
+    {
       "id": "c7d705859a529fb38120",
       "movieId": "movie-eae6e4a29de654aac50b",
       "cinemaId": "cinesa-som",
@@ -34601,8 +34639,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -34630,8 +34668,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -34823,8 +34861,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -34852,8 +34890,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -34881,8 +34919,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -34910,8 +34948,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -34939,8 +34977,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -36101,8 +36139,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -36460,8 +36498,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -36489,8 +36527,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -36518,8 +36556,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -36607,8 +36645,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -36870,8 +36908,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -37151,8 +37189,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -38115,8 +38153,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -38144,8 +38182,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -38262,8 +38300,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -38322,8 +38360,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -38351,8 +38389,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -38438,8 +38476,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -39650,8 +39688,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -39679,8 +39717,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -39768,8 +39806,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -39855,8 +39893,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -40118,8 +40156,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -40147,8 +40185,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -40176,8 +40214,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
-      "observedAt": "2026-12-08T21:00:49.962780+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:10.510747+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-11",
@@ -40800,8 +40838,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -40829,8 +40867,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -40960,8 +40998,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -40989,8 +41027,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -41018,8 +41056,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -41047,8 +41085,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -41076,8 +41114,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -41422,8 +41460,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -41655,8 +41693,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -41684,8 +41722,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -41713,8 +41751,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -41769,8 +41807,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -41850,8 +41888,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -41981,8 +42019,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -42348,8 +42386,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -42377,8 +42415,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -42433,8 +42471,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -42489,8 +42527,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -42518,8 +42556,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -42547,8 +42585,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -43043,8 +43081,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -43072,8 +43110,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -43128,8 +43166,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -43157,8 +43195,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -43238,8 +43276,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -43267,8 +43305,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -43296,8 +43334,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
-      "observedAt": "2026-12-08T21:00:51.917799+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:12.188637+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-12",
@@ -44172,8 +44210,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -44201,8 +44239,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -44332,8 +44370,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -44361,8 +44399,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -44390,8 +44428,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -44419,8 +44457,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -44448,8 +44486,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -44743,8 +44781,8 @@
       },
       "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca/venda/index.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA&codiActiv=959&codiCicle=109",
       "sourceUrl": "https://www.filmoteca.cat/web/ca/film/ernest-i-celestine-contes-dhivern-0",
-      "observedAt": "2026-12-08T08:01:11.607967+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:26:57.177691+00:00",
+      "status": "verified",
       "room": "Sala Chomón"
     },
     {
@@ -44850,8 +44888,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45083,8 +45121,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45112,8 +45150,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45141,8 +45179,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45197,8 +45235,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45278,8 +45316,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45409,8 +45447,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45774,8 +45812,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45803,8 +45841,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45859,8 +45897,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45915,8 +45953,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45944,8 +45982,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -45973,8 +46011,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -46443,8 +46481,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -46472,8 +46510,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -46528,8 +46566,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -46584,8 +46622,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -46692,8 +46730,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -46721,8 +46759,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -46750,8 +46788,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
-      "observedAt": "2026-12-08T21:00:53.700723+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:42.497330+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-13",
@@ -46806,8 +46844,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -46835,8 +46873,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -46966,8 +47004,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -46995,8 +47033,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -47024,8 +47062,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -47053,8 +47091,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -47082,8 +47120,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -47431,8 +47469,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -47637,8 +47675,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -47666,8 +47704,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -47695,8 +47733,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -47751,8 +47789,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -47832,8 +47870,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -47992,8 +48030,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -48309,8 +48347,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -48338,8 +48376,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -48394,8 +48432,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -48450,8 +48488,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -48479,8 +48517,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -48508,8 +48546,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -48946,8 +48984,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -48975,8 +49013,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -49031,8 +49069,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 04",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -49087,8 +49125,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 07",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -49195,8 +49233,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 01",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -49224,8 +49262,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -49253,8 +49291,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
-      "observedAt": "2026-12-08T21:00:55.642153+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-09T09:29:53.714422+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-14",
@@ -49346,6 +49384,64 @@
       "status": "verified"
     },
     {
+      "id": "a0f1db67e8dbfb9c8431",
+      "movieId": "movie-db0fd754d7001ae0b15a",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T15:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "es",
+        "subtitles": null,
+        "label": "Versión Original Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1100489/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/la-bola-negra/1100489/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 02",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/la-bola-negra/"
+      ]
+    },
+    {
+      "id": "bf8911fa9bb5d02e1a9f",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T15:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1100617/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1100617/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 06",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/cartas-de-estado-yellow-letters/"
+      ]
+    },
+    {
       "id": "0b724433422f0b2ed182",
       "movieId": "movie-9ed40467826bad796eb0",
       "cinemaId": "mooby-arenas",
@@ -49419,6 +49515,151 @@
       "observedAt": "2026-12-09T08:00:32.134884+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "39c3e21e223dfb61dd31",
+      "movieId": "movie-54e69def2cad14810587",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T15:50:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1100635/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1100635/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/fatherland/"
+      ]
+    },
+    {
+      "id": "853b6cb0eec825cf7052",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T15:50:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "es",
+        "subtitles": null,
+        "label": "Versión Original Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1100528/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1100528/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 04",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/el-director/"
+      ]
+    },
+    {
+      "id": "b8d04e75c8867babed1a",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T15:50:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1100548/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1100548/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 05",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/club-kid/"
+      ]
+    },
+    {
+      "id": "c07b26c3af60c4fd5cf2",
+      "movieId": "movie-050743d943421611c6a3",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T15:50:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/guru/1100477/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/guru/1100477/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 01",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/guru/"
+      ]
+    },
+    {
+      "id": "cc6e7f9cc8eb3239b872",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T15:50:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1100592/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1100592/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 07",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/wild-horse-nine/"
+      ]
     },
     {
       "id": "5f30c9374b8974efc50c",
@@ -49795,6 +50036,35 @@
       "status": "verified"
     },
     {
+      "id": "815b28b5a164541d5c6a",
+      "movieId": "movie-cd7e29e5e9377fa864ff",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T17:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "es",
+        "subtitles": null,
+        "label": "Versión Original Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/lejos-de-los-arboles/1100511/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/lejos-de-los-arboles/1100511/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/lejos-de-los-arboles/"
+      ]
+    },
+    {
       "id": "421b95e31bf0d3581bd1",
       "movieId": "movie-d8829bdca3939d41d7ff",
       "cinemaId": "mooby-arenas",
@@ -49947,6 +50217,93 @@
       "room": null
     },
     {
+      "id": "02bf01df10f5a4d1590e",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T18:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "es",
+        "subtitles": null,
+        "label": "Versión Original Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1100529/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1100529/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 04",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/el-director/"
+      ]
+    },
+    {
+      "id": "61abb6a1ecdbe71cae63",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T18:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1100593/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1100593/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 07",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/wild-horse-nine/"
+      ]
+    },
+    {
+      "id": "e0c9d11fb788df592766",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T18:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1100549/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1100549/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 05",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/club-kid/"
+      ]
+    },
+    {
       "id": "c30443bfb7bdb5aece89",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -50047,6 +50404,35 @@
       "observedAt": "2026-12-09T08:00:32.134884+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "30b51674ca8a153d371d",
+      "movieId": "movie-54e69def2cad14810587",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T18:40:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1100506/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1100506/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 02",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/fatherland/"
+      ]
     },
     {
       "id": "4d9b97ea409bde8f6e81",
@@ -50414,11 +50800,13 @@
         "url": "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/eventos/"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/eventos/",
-      "observedAt": "2026-12-07T12:02:42.977751+00:00",
-      "status": "stale",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/",
         "https://www.cinesrenoir.com/pelicula/sucedera-esta-noche-proyecto-viridiana/eventos/"
       ],
       "notes": "Proyecto Viridiana. Coloquio en línea con el actor Louis Garrel."
@@ -50752,6 +51140,35 @@
       ]
     },
     {
+      "id": "e9aa5fe89edbbd22b429",
+      "movieId": "movie-263117d34b1bfca36087",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/que-bello-es-vivir-wilder-cinema/1098111/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/que-bello-es-vivir-wilder-cinema/1098111/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/que-bello-es-vivir-wilder-cinema/"
+      ]
+    },
+    {
       "id": "cd8e15c352a45c150131",
       "movieId": "movie-43915dcae24ebd755baa",
       "cinemaId": "yelmo-maquinista",
@@ -50802,6 +51219,64 @@
       "room": null
     },
     {
+      "id": "0dbd88817539b1462580",
+      "movieId": "movie-f1c0de249277440d3c5c",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T20:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "es",
+        "subtitles": null,
+        "label": "Versión Original Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1100530/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-director/1100530/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 04",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/el-director/"
+      ]
+    },
+    {
+      "id": "3a9bf4d0c2836b54e00a",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T20:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1100594/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/wild-horse-nine/1100594/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 07",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/wild-horse-nine/"
+      ]
+    },
+    {
       "id": "c41e15def6d173373f25",
       "movieId": "movie-f1c0de249277440d3c5c",
       "cinemaId": "yelmo-maquinista",
@@ -50848,14 +51323,45 @@
         "url": "https://www.cinesrenoir.com/pelicula/dune-parte-tres/eventos/"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://www.cinesrenoir.com/pelicula/dune-parte-tres/eventos/",
-      "observedAt": "2026-12-07T12:02:44.087416+00:00",
-      "status": "stale",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
       "room": "Sala 02",
       "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/dune-parte-tres/",
         "https://www.cinesrenoir.com/pelicula/dune-parte-tres/eventos/"
       ],
       "notes": "Preestreno."
+    },
+    {
+      "id": "f4529b8f3a0bf586b4f9",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T20:25:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1100550/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1100550/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 05",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/club-kid/"
+      ]
     },
     {
       "id": "53cfd1063569f5285070",
@@ -51424,6 +51930,35 @@
       "room": null
     },
     {
+      "id": "966fca95f2967c78eb9a",
+      "movieId": "movie-5cfbe963f90bee8a46a6",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T22:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/los-juegos-del-hambre-amanecer-en-la-cosecha/1100531/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/los-juegos-del-hambre-amanecer-en-la-cosecha/1100531/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 04",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/los-juegos-del-hambre-amanecer-en-la-cosecha/"
+      ]
+    },
+    {
       "id": "f5a8407c6ebf0fe5d62a",
       "movieId": "movie-b8100b2dc04bac0b78ed",
       "cinemaId": "yelmo-maquinista",
@@ -51451,6 +51986,35 @@
       "room": null
     },
     {
+      "id": "a5ed8c2acc16785a5b62",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T22:20:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1100595/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/cartas-de-estado-yellow-letters/1100595/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 07",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/cartas-de-estado-yellow-letters/"
+      ]
+    },
+    {
       "id": "daa791d8ef21587935b2",
       "movieId": "movie-8aed16eb922fd4b89cad",
       "cinemaId": "yelmo-maquinista",
@@ -51476,6 +52040,93 @@
       "observedAt": "2026-12-09T08:00:52.981807+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "1b23d7b8bf99ffaada40",
+      "movieId": "movie-54e69def2cad14810587",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T22:40:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1100618/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/fatherland/1100618/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/fatherland/"
+      ]
+    },
+    {
+      "id": "6157d6c9e0e138952bf3",
+      "movieId": "movie-de8c9f88851d64e017d1",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T22:40:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "es",
+        "subtitles": null,
+        "label": "Versión Original Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1100480/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/el-mal-padre/1100480/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 01",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/el-mal-padre/"
+      ]
+    },
+    {
+      "id": "60e29fc74566b4786c7f",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-15T22:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Versión Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Consultar",
+        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1100551/"
+      },
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/club-kid/1100551/",
+      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+      "observedAt": "2026-12-09T09:26:57.143720+00:00",
+      "status": "verified",
+      "room": "Sala 05",
+      "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-15",
+        "https://www.cinesrenoir.com/pelicula/club-kid/"
+      ]
     },
     {
       "id": "4c55b7ab7ac5baa6dfc3",
@@ -60392,8 +61043,8 @@
       "checkedAt": "2026-12-09T09:00:21.581142+01:00",
       "sourceUrl": "https://www.filmoteca.cat/web/ca/view-agenda-mensual",
       "programmeStatus": "partial",
-      "verifiedSessions": 72,
-      "staleSessions": 3
+      "verifiedSessions": 73,
+      "staleSessions": 2
     },
     {
       "cinemaId": "girona",
@@ -60530,13 +61181,13 @@
     {
       "cinemaId": "renoir-floridablanca",
       "status": "partial",
-      "sessions": 158,
+      "sessions": 179,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-09T09:00:21.581142+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0581/",
       "programmeStatus": "partial",
-      "verifiedSessions": 48,
-      "staleSessions": 110
+      "verifiedSessions": 179,
+      "staleSessions": 0
     },
     {
       "cinemaId": "texas",
@@ -60596,12 +61247,12 @@
     {
       "cinemaId": "zumzeig",
       "status": "partial",
-      "sessions": 27,
+      "sessions": 28,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-09T09:00:21.581142+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0850/",
       "programmeStatus": "partial",
-      "verifiedSessions": 3,
+      "verifiedSessions": 4,
       "staleSessions": 24
     }
   ]
