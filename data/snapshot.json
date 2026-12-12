@@ -14839,6 +14839,81 @@
       "imdbId": null,
       "aliases": [],
       "mergedIds": []
+    },
+    {
+      "id": "movie-8ad327e0d1fd2f9e3548",
+      "title": "Plácido",
+      "originalTitle": null,
+      "year": null,
+      "runtime": null,
+      "ageRating": null,
+      "director": null,
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/placido-wilder-cinema/eventos/"
+    },
+    {
+      "id": "movie-c34c95b49d532885706a",
+      "title": "Intocable",
+      "originalTitle": null,
+      "year": null,
+      "runtime": null,
+      "ageRating": null,
+      "director": null,
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/intocable-wilder-cinema/eventos/"
+    },
+    {
+      "id": "movie-10d79ba2325e08bb0d5b",
+      "title": "El señor de los anillos: La comunidad del anillo — versión extendida",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 212,
+      "ageRating": null,
+      "director": "Peter Jackson",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://phenomena-experience.com/index?pag=ficha&evento=98"
+    },
+    {
+      "id": "movie-b80b1b4a90d39550e1c0",
+      "title": "El señor de los anillos: Las dos torres — versión extendida",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 228,
+      "ageRating": null,
+      "director": "Peter Jackson",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://phenomena-experience.com/index?pag=ficha&evento=96"
+    },
+    {
+      "id": "movie-64f7666e59c89459b89e",
+      "title": "El señor de los anillos: El retorno del rey — versión extendida",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 253,
+      "ageRating": null,
+      "director": "Peter Jackson",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://phenomena-experience.com/index?pag=ficha&evento=95"
     }
   ],
   "cinemas": [
@@ -27789,6 +27864,62 @@
       "room": null
     },
     {
+      "id": "d407faae7714ada2b2c6",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-13T12:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "1e974115321f1ab787ee",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-13T12:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "d4b2df73dd35dff1e163",
       "movieId": "movie-e208cdc52d2e9816fa4f",
       "cinemaId": "cinesa-diagonal-mar",
@@ -27814,6 +27945,34 @@
       "room": null
     },
     {
+      "id": "4ec426fd2eafcd4a4ce1",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-13T12:05:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "81a7764af2801a6eb168",
       "movieId": "movie-2994489ecdbfb41b8702",
       "cinemaId": "cinesa-som",
@@ -27837,6 +27996,34 @@
       "observedAt": "2026-12-12T07:58:01.417037+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "b7ae9efcbd7457c4b4a7",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-13T12:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "3bc714d8bbd43bb16be3",
@@ -29072,6 +29259,34 @@
       "room": null
     },
     {
+      "id": "b1aeacc1178115bf41a7",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-13T15:55:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "e469b5686b9cd119fd13",
       "movieId": "movie-5cfbe963f90bee8a46a6",
       "cinemaId": "cinesa-diagonal-mar",
@@ -29236,6 +29451,118 @@
       "room": null
     },
     {
+      "id": "30977eb015c350779209",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-13T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "e82725f2da726bfde365",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-13T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "75ee37c4ed8e94f7f88b",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-13T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "0cc842e708e491f099c1",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-13T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "70d8f05a6278bd8cb15b",
       "movieId": "movie-f1c0de249277440d3c5c",
       "cinemaId": "cinesa-som",
@@ -29290,6 +29617,34 @@
       "room": null
     },
     {
+      "id": "e0441fcbef1823e68387",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-13T16:05:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "87bad01c1baa4c51aa75",
       "movieId": "movie-66ab69c6ccf914a36950",
       "cinemaId": "cinesa-diagonal",
@@ -29342,6 +29697,62 @@
       "observedAt": "2026-12-12T07:58:03.834107+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "ebf964c8117ae7fd3ddf",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-13T16:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "23decc95d401b0d87630",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-13T16:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "bc9f8ba706315c93cfbe",
@@ -30984,6 +31395,34 @@
       "room": null
     },
     {
+      "id": "59c027deae3173518758",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-13T18:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "4b6e57db43bcbc77fbd0",
       "movieId": "movie-ca04fa4d36b02ac3b0e6",
       "cinemaId": "cinesa-diagonal",
@@ -31194,6 +31633,62 @@
       "room": null
     },
     {
+      "id": "3f9f10dece1a3d7f0890",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-13T18:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "61134dcbf32484879fca",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-13T18:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "d2b6c06de4f031fa7e84",
       "movieId": "movie-54e69def2cad14810587",
       "cinemaId": "renoir-floridablanca",
@@ -31247,6 +31742,90 @@
       "observedAt": "2026-12-12T07:58:03.834107+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "84a30d35b7186a8b0fe1",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-13T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "014316d4dc1ec4cbfb4d",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-13T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "33cc4f57c5b2dc5cd86d",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-13T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "540d59e5d05466d004e5",
@@ -31303,6 +31882,34 @@
       "room": null
     },
     {
+      "id": "d5a8cedb11a1a194befa",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-13T18:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "80b1220b746ed9ad5f73",
       "movieId": "movie-8aed16eb922fd4b89cad",
       "cinemaId": "cinesa-som",
@@ -31328,6 +31935,34 @@
       "observedAt": "2026-12-12T07:58:01.417037+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "01f7686b2ed2a66f1f99",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-13T18:50:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "03da2e7a9a9bb9318246",
@@ -31509,6 +32144,34 @@
       "observedAt": "2026-12-12T07:58:01.417037+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "b14c3169f7818b0c5f7f",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-13T19:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "a828d0ae0d5b7e1da018",
@@ -32043,6 +32706,34 @@
       "room": "Sala Chomón"
     },
     {
+      "id": "24c371fd19f59bdaaa6b",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-13T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "2d38011f9745eea417e4",
       "movieId": "movie-8aed16eb922fd4b89cad",
       "cinemaId": "cinesa-diagonal",
@@ -32287,6 +32978,34 @@
       "observedAt": "2026-12-12T07:58:03.834107+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "51818652e3a1eeed64dc",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-13T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "c74646a2cade3f6e2467",
@@ -32673,6 +33392,34 @@
       "room": null
     },
     {
+      "id": "1ff3eced5369abe98f0b",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-13T20:50:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "4970f9ccc82ed617aa1f",
       "movieId": "movie-e208cdc52d2e9816fa4f",
       "cinemaId": "cinesa-diagonal-mar",
@@ -32883,6 +33630,62 @@
       "room": null
     },
     {
+      "id": "c9dbcc49d7d3f975339e",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-13T21:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "1904847bebd61d29e571",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-13T21:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "9053b3d89107f0305915",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "cinesa-diagonal-mar",
@@ -33010,6 +33813,90 @@
       "observedAt": "2026-12-12T07:57:35.277242+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "be7630973104e51cd38d",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-13T21:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "6b157fdf706a849096b0",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-13T21:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "27c25bec72f05feb4cd9",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-13T21:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "3cc759952217449a53c6",
@@ -33168,6 +34055,34 @@
       "room": null
     },
     {
+      "id": "177ae0a62d1c6a2eefac",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-13T21:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "39b533f1ec090e78faef",
       "movieId": "movie-5b25699bb12ec3b9b536",
       "cinemaId": "phenomena",
@@ -33224,6 +34139,34 @@
       "observedAt": "2026-12-12T07:57:55.831008+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "2b721a2966a655f6a79f",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-13T21:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "2d46fc674b67ebf1a9ce",
@@ -33587,6 +34530,34 @@
       "room": "Sala 02",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/renoir-floridablanca-cines"
+      ]
+    },
+    {
+      "id": "ee6c40150899ce955b31",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-13T22:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
       ]
     },
     {
@@ -34912,6 +35883,90 @@
       "room": null
     },
     {
+      "id": "b481da18a501599859a3",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-14T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "90ec7c4e858464996ced",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-14T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "dc299a882c70c6aede9b",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-14T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "0fa769cc4ea63e5fb05b",
       "movieId": "movie-639496b4285665677683",
       "cinemaId": "yelmo-maquinista",
@@ -34937,6 +35992,34 @@
       "observedAt": "2026-12-12T07:58:03.834107+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "2f3a7c8fda6bd9dfddc3",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-14T16:05:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "bce25b59c6c0d27e1366",
@@ -34998,6 +36081,34 @@
       "observedAt": "2026-12-12T07:58:03.834107+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "08ad6e40f17917226b5f",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-14T16:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "3cfb2af29bbfbbac6557",
@@ -36446,6 +37557,34 @@
       "room": null
     },
     {
+      "id": "ccc3b2197f82e2c96815",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-14T18:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "5b4aa8d6686278d41b59",
       "movieId": "movie-db0fd754d7001ae0b15a",
       "cinemaId": "cinesa-diagonal-mar",
@@ -36663,6 +37802,90 @@
       ]
     },
     {
+      "id": "c04715b7efd263696c19",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-14T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "da1f23195340416b68ea",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-14T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "b4fb7f6fb0cce69a08fa",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-14T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "8e94e035a2ba7c634217",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "cinesa-diagonal-mar",
@@ -36715,6 +37938,34 @@
       "observedAt": "2026-12-12T07:58:01.417037+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "8502223105b2e8b4b590",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-14T18:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "83e8c4b976053904c5fa",
@@ -36896,6 +38147,34 @@
       "observedAt": "2026-12-12T07:58:01.417037+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "763253c139cbbb33402d",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-14T19:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "4aa43c9cc6f0e97f4252",
@@ -37383,6 +38662,34 @@
       ]
     },
     {
+      "id": "5ca26ff30b14af8c026f",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-14T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "08cb5d1eb483ce645a79",
       "movieId": "movie-8aed16eb922fd4b89cad",
       "cinemaId": "cinesa-diagonal",
@@ -37625,6 +38932,34 @@
       "observedAt": "2026-12-12T07:58:03.834107+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "1563069fd97de1c555c4",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-14T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "7eead58a924f7af93f5c",
@@ -38142,6 +39477,62 @@
       "room": null
     },
     {
+      "id": "5992735eb7e1f6b96ba6",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-14T21:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "58f1ad9f61faa81a2c35",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-14T21:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "879a5d5530b9fa3023d0",
       "movieId": "movie-1060e8bbc94014eac292",
       "cinemaId": "cinesa-diagonal-mar",
@@ -38298,6 +39689,34 @@
       "room": null
     },
     {
+      "id": "90470c69480a4f23987a",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-14T21:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "d0d8dbf99956f785daec",
       "movieId": "movie-db0fd754d7001ae0b15a",
       "cinemaId": "cinesa-diagonal",
@@ -38323,6 +39742,34 @@
       "observedAt": "2026-12-12T07:57:55.831008+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "ae6a50b31f7a1a97a462",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-14T21:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "68b3053a2e0f4f6d379a",
@@ -38450,6 +39897,34 @@
       "observedAt": "2026-12-12T07:57:55.831008+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "a23f1fb9d89a6fb83fd2",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-14T21:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "9a50d51cd861e87d56e9",
@@ -38764,6 +40239,34 @@
       "room": "Sala 02",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/renoir-floridablanca-cines"
+      ]
+    },
+    {
+      "id": "80f971dd5be864ec2325",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-14T22:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
       ]
     },
     {
@@ -39853,6 +41356,34 @@
       "room": null
     },
     {
+      "id": "9b10ca140dc1a4558850",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-15T15:55:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "3dd225350f25236ba93d",
       "movieId": "movie-5cfbe963f90bee8a46a6",
       "cinemaId": "cinesa-som",
@@ -40012,6 +41543,90 @@
       ]
     },
     {
+      "id": "4a0f306f5d8d4ad27fe6",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-15T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "d6dc85cf2372506add1c",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-15T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "5968833a469f3ad8bb06",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-15T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "0b118ca17c401655ff03",
       "movieId": "movie-639496b4285665677683",
       "cinemaId": "yelmo-maquinista",
@@ -40091,6 +41706,62 @@
       "observedAt": "2026-12-12T07:58:03.834107+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "d81ae89b78887a827316",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-15T16:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "1d965e3066ec5ced2719",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-15T16:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "6ce65e9aa6f7195367d7",
@@ -40384,6 +42055,34 @@
       "observedAt": "2026-12-12T07:58:01.417037+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "dd0783de6d5a1b45ad4f",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-15T16:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "b3c72f5916e0ac146c7f",
@@ -41580,6 +43279,34 @@
       "room": null
     },
     {
+      "id": "e2f86e7810a2e432d2de",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-15T18:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "fc7a1c0cbe78131022f5",
       "movieId": "movie-db0fd754d7001ae0b15a",
       "cinemaId": "cinesa-diagonal-mar",
@@ -41709,6 +43436,62 @@
       "room": null
     },
     {
+      "id": "098c8f9de7b17b8a1938",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-15T18:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "206b2796156c7c04154a",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-15T18:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "110b8c398aa2f242bb95",
       "movieId": "movie-54e69def2cad14810587",
       "cinemaId": "renoir-floridablanca",
@@ -41762,6 +43545,34 @@
       "observedAt": "2026-12-12T07:58:03.834107+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "582b74508eb91030dce3",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-15T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "9375ed167b6513d91edd",
@@ -41818,6 +43629,34 @@
       "room": null
     },
     {
+      "id": "316963855f9609763763",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-15T18:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "4e537de4f6752c3c29fb",
       "movieId": "movie-8aed16eb922fd4b89cad",
       "cinemaId": "cinesa-som",
@@ -41843,6 +43682,34 @@
       "observedAt": "2026-12-12T07:58:01.417037+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "196f7593807c58cad057",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-15T18:50:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "bed413a8cf62a0e84622",
@@ -42204,6 +44071,34 @@
       "observedAt": "2026-12-12T07:58:01.417037+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "eea7d676b45e3f79c895",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-15T19:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "a6f319e7ef8e5fc077dc",
@@ -43116,6 +45011,34 @@
       ]
     },
     {
+      "id": "61f0cdc8c807192aac14",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-15T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "09bcc979062c8b7d5a2a",
       "movieId": "movie-465ef3b5edc8d487c86e",
       "cinemaId": "renoir-floridablanca",
@@ -43470,6 +45393,34 @@
       "room": null
     },
     {
+      "id": "6a949007f089acf26179",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-15T20:50:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "589dcab939b9809e4309",
       "movieId": "movie-639496b4285665677683",
       "cinemaId": "cinesa-diagonal",
@@ -43707,6 +45658,62 @@
       "room": null
     },
     {
+      "id": "422c3081d7105d1bace7",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-15T21:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "9e97191875a1c451f022",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-15T21:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "5de02593478817cdc9e0",
       "movieId": "movie-826380439142d6cac7b0",
       "cinemaId": "cinesa-diagonal",
@@ -43887,6 +45894,34 @@
       "status": "verified"
     },
     {
+      "id": "f4a133868cf91083a4ab",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-15T21:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "10af037383792d64483d",
       "movieId": "movie-5cfbe963f90bee8a46a6",
       "cinemaId": "cinesa-diagonal",
@@ -44014,6 +46049,62 @@
       "observedAt": "2026-12-12T07:57:35.277242+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "7eaf25814048b686438d",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-15T21:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "1f8de5fb8177940c8f4c",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-15T21:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "584c0b6bf02db3edad6c",
@@ -44307,6 +46398,34 @@
       "observedAt": "2026-12-12T07:57:35.277242+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "4a172f564cdf1196aab6",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-15T22:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "3d8743ab5832b89440d6",
@@ -45528,6 +47647,34 @@
       "room": null
     },
     {
+      "id": "f7623dc6b50210a4b608",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-16T15:55:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "c14132a743485fac7279",
       "movieId": "movie-5cfbe963f90bee8a46a6",
       "cinemaId": "cinesa-diagonal-mar",
@@ -45741,6 +47888,90 @@
       "room": null
     },
     {
+      "id": "f6500b8e6bd2a2dbd695",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-16T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "9af5423219c2e89a1e83",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-16T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "bbde5dfa7ceca8bc737b",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-16T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "058898f7898d1a566610",
       "movieId": "movie-639496b4285665677683",
       "cinemaId": "yelmo-maquinista",
@@ -45768,6 +47999,34 @@
       "room": null
     },
     {
+      "id": "a3a9f15e367b39dec6c8",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-16T16:05:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "2ddbb4c3961f252010d0",
       "movieId": "movie-ca04fa4d36b02ac3b0e6",
       "cinemaId": "yelmo-maquinista",
@@ -45793,6 +48052,62 @@
       "observedAt": "2026-12-12T07:58:03.834107+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "01070b8f393d6deff5c1",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-16T16:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "c79d23367e6056f701dd",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-16T16:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "4b1d962418438e3fa2ae",
@@ -47361,6 +49676,34 @@
       "room": null
     },
     {
+      "id": "a75340dabb22ca4ae17c",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-16T18:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "bac8987e543173eb9917",
       "movieId": "movie-ca04fa4d36b02ac3b0e6",
       "cinemaId": "cinesa-diagonal",
@@ -47542,6 +49885,34 @@
       "room": null
     },
     {
+      "id": "d8a3e5a5e5eb924cbb62",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-16T18:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "1d4df76c85ddc66ea787",
       "movieId": "movie-54e69def2cad14810587",
       "cinemaId": "renoir-floridablanca",
@@ -47567,6 +49938,90 @@
       "room": "Sala 02",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/renoir-floridablanca-cines"
+      ]
+    },
+    {
+      "id": "724c4c2eac691e83d28f",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-16T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "55a137578ac21dac706c",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-16T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "b40ae963743e9fa39474",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-16T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
       ]
     },
     {
@@ -47624,6 +50079,34 @@
       "room": null
     },
     {
+      "id": "facc09005b2ac43f789a",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-16T18:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "659d9aa559f7073b3b88",
       "movieId": "movie-8aed16eb922fd4b89cad",
       "cinemaId": "cinesa-som",
@@ -47649,6 +50132,34 @@
       "observedAt": "2026-12-12T07:58:01.417037+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "9f06b4efd1e8b2227a0d",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-16T18:50:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "b7f0dc46aec4acf6fc0e",
@@ -47882,6 +50393,34 @@
       "observedAt": "2026-12-12T07:58:01.417037+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "3376f7883bfc6a80f910",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-16T19:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "3a716a9877eb978e5fd1",
@@ -48444,6 +50983,34 @@
       "notes": "Presentació i col·loqui a càrrec de Marta Balletbò-Coll, Anna Azcona i Mariona Bruzzo"
     },
     {
+      "id": "e4ab117e848e80cf737d",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-16T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "1b1013935b0d096fce57",
       "movieId": "movie-fccc48dccf2ad5e3ca19",
       "cinemaId": "yelmo-maquinista",
@@ -48715,6 +51282,34 @@
       "observedAt": "2026-12-12T07:58:03.834107+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "5a8af14564fdc8f21464",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-16T20:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
     },
     {
       "id": "a762508a6d420f84a142",
@@ -49290,6 +51885,62 @@
       "room": null
     },
     {
+      "id": "63ae69db09860f1e8a18",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-16T21:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
+      "id": "f73aa2e59da2284dc9c4",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-16T21:10:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
+    },
+    {
       "id": "53a392312c0df953ac29",
       "movieId": "movie-070ea2cf45d0e69119f0",
       "cinemaId": "cinesa-diagonal-mar",
@@ -49446,6 +52097,90 @@
       "room": null
     },
     {
+      "id": "15745ab6747165887320",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-16T21:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "7502cb6a391064358f82",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-16T21:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
+      "id": "fadcb19d29b9904934fd",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-16T21:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "acbf8f4ceced3dad69e4",
       "movieId": "movie-826380439142d6cac7b0",
       "cinemaId": "cinesa-diagonal",
@@ -49599,6 +52334,34 @@
       "status": "verified"
     },
     {
+      "id": "cc5565677871a7859808",
+      "movieId": "movie-465ef3b5edc8d487c86e",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-16T21:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/club-kid"
+      ]
+    },
+    {
       "id": "e805101b1bc87cbeea42",
       "movieId": "movie-5cfbe963f90bee8a46a6",
       "cinemaId": "cinesa-diagonal",
@@ -49622,6 +52385,34 @@
       "observedAt": "2026-12-12T07:57:55.831008+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "a1f9f285c64647fbb763",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-balmes",
+      "startsAt": "2026-12-16T21:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
+      ]
     },
     {
       "id": "e576a16c691450cc24bd",
@@ -49936,6 +52727,34 @@
       "room": "Sala 02",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/renoir-floridablanca-cines"
+      ]
+    },
+    {
+      "id": "cca1b78760a679288184",
+      "movieId": "movie-d18a9b1b2d22a65c2df2",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-16T22:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/preus"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/wild-horse-nine",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.moobycinemas.com/wild-horse-nine"
       ]
     },
     {
@@ -52625,11 +55444,15 @@
       },
       "formats": [],
       "price": {
-        "amount": null,
-        "kind": "unknown",
+        "amount": 0,
+        "kind": "published",
         "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://www.cinemamalda.com/cartelera-dia-a-dia/"
+        "label": "Entrada gratuita hasta completar aforo",
+        "category": "Entrada gratuita",
+        "conditions": "Fuera de la sesión continua; hay que salir y hacer cola. Sujeto a aforo.",
+        "status": "verified",
+        "url": "https://www.cinemamalda.com/salen-las-lobas/",
+        "observedAt": "2026-12-12T07:57:20.245268+00:00"
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinemamalda.com/cartelera-dia-a-dia/",
@@ -53951,6 +56774,123 @@
       ]
     },
     {
+      "id": "89b417c575a7350dd582",
+      "movieId": "fa-766877",
+      "cinemaId": "yelmo-maquinista",
+      "startsAt": "2026-12-18T12:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://yelmocines.es/cartelera/barcelona/westfield-la-maquinista"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona"
+      ]
+    },
+    {
+      "id": "0fa8b782fc24ceb1d933",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T14:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "iSense",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 10 iSense",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "aacb6762b96057afc25e",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T15:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 8",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "3f1453c55b43a2aa939b",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T15:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 7",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
       "id": "45be45afe96993d9ee6f",
       "movieId": "fa-766877",
       "cinemaId": "mooby-arenas",
@@ -54004,6 +56944,235 @@
       ]
     },
     {
+      "id": "67d50f9ef460fb5b13f4",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T15:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "IMAX"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 9 IMAX",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "d06802871576bdc9ab86",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T15:40:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "XL",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 3 XL",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "7eafbec2109fab241b1e",
+      "movieId": "fa-766877",
+      "cinemaId": "yelmo-maquinista",
+      "startsAt": "2026-12-18T16:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://yelmocines.es/cartelera/barcelona/westfield-la-maquinista"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona"
+      ]
+    },
+    {
+      "id": "37b7239e01a54d29449a",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T16:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 5",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "7464f16607cf95291229",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T16:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 8",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "239ffcd083301889a080",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T16:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 10",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "aae44ca42d132ea94f16",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T16:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 4",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "712642ad1b39f2ee21b0",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T16:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 16",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
       "id": "f78484990c31b5b00f9a",
       "movieId": "fa-766877",
       "cinemaId": "phenomena",
@@ -54040,6 +57209,34 @@
       ]
     },
     {
+      "id": "ae66c57579d6d9bface5",
+      "movieId": "fa-766877",
+      "cinemaId": "yelmo-maquinista",
+      "startsAt": "2026-12-18T16:55:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://yelmocines.es/cartelera/barcelona/westfield-la-maquinista"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona"
+      ]
+    },
+    {
       "id": "48afb4e8535253e8e70b",
       "movieId": "movie-f321e72020ab07dabf9a",
       "cinemaId": "filmoteca",
@@ -54065,6 +57262,235 @@
       "observedAt": "2026-12-12T07:57:27.152169+00:00",
       "status": "verified",
       "room": "Sala Chomón"
+    },
+    {
+      "id": "75f4ddc78d8ba9930075",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T17:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "XL",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 1 XL",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "44f8b151eb3d0256ca99",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T17:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 7",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "244cbb77b9a438c93afc",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T17:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "a9abd5a7313e7437caf7",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T17:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 9",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "f1e23accfa88772638ac",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T17:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 5",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "cb7f9ce8c0ad0a62a7b6",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T17:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 11",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "dc650aa7a8ff5f612348",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T17:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 2",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "ef0d148bed551efb829d",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T17:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 12",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
     },
     {
       "id": "d099da96af400403911b",
@@ -54117,6 +57543,90 @@
       "room": null,
       "sources": [
         "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
+    },
+    {
+      "id": "38d16095a626bc54dda9",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T17:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 6",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "182381cda8538bf3d364",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T17:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 3",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "cc838ac5473a5630c1a2",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T17:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 10",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
       ]
     },
     {
@@ -54177,6 +57687,239 @@
       "notes": "Presentació a càrrec de Josep Casamartina (historiador i escriptor) Entrada gratuïta (màxim dues per persona)"
     },
     {
+      "id": "0ffbcd855218c96428a1",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T18:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "XL",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 2 XL",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "3f4d3bbc1865686b02d3",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T18:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "iSense",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 10 iSense",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "f96575de0243a311303c",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T18:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "XL",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 5 XL",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "fcd776b3b14f617052d4",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T18:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 11",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "db9c82b8ee29c1b80a4c",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T18:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 7",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "896af98268a5e8f626d9",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T18:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 9",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "de3501b70dd139617707",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T18:40:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 4",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "a3496e73cad1b933f2ad",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T18:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 13",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
       "id": "099b6669b6b6f4b98d2c",
       "movieId": "fa-766877",
       "cinemaId": "mooby-arenas",
@@ -54230,6 +57973,125 @@
       ]
     },
     {
+      "id": "ba13f35e8c51a4fceb33",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T18:50:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "IMAX"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 9 IMAX",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "442d04056dd820f0c3b9",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T19:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "XL",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 3 XL",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "e5abce5abb97d90d6225",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T19:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 8",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "dc17fb8cb29349b64001",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T19:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 7",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
       "id": "534206f1d9c22284535b",
       "movieId": "movie-d94eb35a74d8b4cf5a81",
       "cinemaId": "zumzeig",
@@ -54252,6 +58114,34 @@
       "sourceUrl": "https://zumzeigcine.coop/cinema/films/el-dia-que-ella-volvio/",
       "observedAt": "2026-12-12T07:57:29.600412+00:00",
       "status": "verified"
+    },
+    {
+      "id": "3761626a8cccdb558608",
+      "movieId": "fa-766877",
+      "cinemaId": "yelmo-maquinista",
+      "startsAt": "2026-12-18T19:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://yelmocines.es/cartelera/barcelona/westfield-la-maquinista"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona"
+      ]
     },
     {
       "id": "01c7b4f30087524b0151",
@@ -54279,6 +58169,90 @@
       "room": null,
       "sources": [
         "https://www.cinemesgirona.cat/lejos-de-los-arboles"
+      ]
+    },
+    {
+      "id": "c2642ac55cc4a06e03e6",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T19:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 10",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "9877b51d1b6a25d91f98",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T19:40:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 4",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "13866b3c9573590c36e6",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T19:40:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 16",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
       ]
     },
     {
@@ -54342,6 +58316,291 @@
       "room": null,
       "sources": [
         "https://phenomena-experience.com/index?pag=cartelera"
+      ]
+    },
+    {
+      "id": "e345aa9ab39064476dc2",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 5",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "fdb85a69d2399e7528f0",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 1",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "e699a2955708149141bf",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 8",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "b07c92c1a4d203f94df2",
+      "movieId": "fa-766877",
+      "cinemaId": "yelmo-maquinista",
+      "startsAt": "2026-12-18T20:05:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://yelmocines.es/cartelera/barcelona/westfield-la-maquinista"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona"
+      ]
+    },
+    {
+      "id": "60727522a11eea540db7",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T20:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 9",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "36763fcfc5f61978a12b",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T20:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 5",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "3a11c11d82e694f0de93",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T20:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 11",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "8620c7adceaa65debd72",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T20:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "XL",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 1 XL",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "b6986217057ee6a8b93b",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T20:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 7",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "df94b7dbdd7b50f57493",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T20:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
       ]
     },
     {
@@ -54425,6 +58684,146 @@
       ]
     },
     {
+      "id": "26ac2cb50a59a961fba8",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T21:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 6",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "658e096f0acb94563247",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T21:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 3",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "156e522eb58aa313a47c",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T21:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 10",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "f76d945c59a2751cb5f6",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T21:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 2",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "50b886c61e807393a5a8",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T21:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 12",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
       "id": "a29183970a94efa7c1ec",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "mooby-arenas",
@@ -54450,6 +58849,526 @@
       "room": null,
       "sources": [
         "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
+    },
+    {
+      "id": "c49eccdacea0cce136b7",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T21:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 11",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "4d735e0ef8ee0eefe2f8",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T21:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "XL",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 2 XL",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "c85af08691b6557c0995",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T21:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "iSense",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 10 iSense",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "8f9a3a2db93aca9a0b87",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T21:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "XL",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 5 XL",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "1ce566aec676b7349fa7",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T22:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 4",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "d1c9195c1656aa382bbb",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T22:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 13",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "9f5f6a6e60a3978a95bb",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T22:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "IMAX"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 9 IMAX",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "199978c3846756a8ec28",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T22:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 7",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "1cf9c8686b42f891057d",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T22:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 6",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "11e0dc8ce76fd61d1eb9",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T22:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 9",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "e817dd886756a051eecd",
+      "movieId": "fa-766877",
+      "cinemaId": "yelmo-maquinista",
+      "startsAt": "2026-12-18T22:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://yelmocines.es/cartelera/barcelona/westfield-la-maquinista"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona"
+      ]
+    },
+    {
+      "id": "c9643a522b699c3be0f4",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T22:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "XL",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 3 XL",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "8dd05f63a3c82aa38a2c",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T22:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 8",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "846d72643fcca8c92c63",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T22:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 7",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "03b54c4e4410c1768676",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-18T23:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 10",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/"
+      ]
+    },
+    {
+      "id": "1fdc6ca8f0a7122abcb6",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-18T23:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 4",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "5e460baa39952ab40b5c",
+      "movieId": "fa-766877",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-18T23:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://ayuda.cinesa.es/hc/es/articles/7535845749533--Cu%C3%A1l-es-el-precio-de-las-entradas"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 16",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/"
+      ]
+    },
+    {
+      "id": "00f117f0d09aa6c23883",
+      "movieId": "fa-766877",
+      "cinemaId": "yelmo-maquinista",
+      "startsAt": "2026-12-18T23:05:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://yelmocines.es/cartelera/barcelona/westfield-la-maquinista"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://cineyelmo.com/es?cinema=westfield-la-maquinista-barcelona"
       ]
     },
     {
@@ -56284,6 +61203,35 @@
       "observedAt": "2026-12-12T07:57:30.371377+00:00",
       "status": "verified",
       "room": "Sala Chomón"
+    },
+    {
+      "id": "076445bbc6caf4db1744",
+      "movieId": "movie-8ad327e0d1fd2f9e3548",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-22T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/cine/renoir-floridablanca/precios-promociones/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/placido-wilder-cinema/eventos/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/placido-wilder-cinema/eventos/"
+      ],
+      "notes": "Wilder Cinema."
     },
     {
       "id": "b34017af9b0df44e7523",
@@ -58621,6 +63569,37 @@
       "room": null
     },
     {
+      "id": "5b59511f3c648569764a",
+      "movieId": "movie-10d79ba2325e08bb0d5b",
+      "cinemaId": "phenomena",
+      "startsAt": "2026-12-28T12:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "4K VOSE"
+      },
+      "formats": [
+        "4K"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://phenomena-experience.com/index?pag=cartelera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://phenomena-experience.com/index?pag=ficha&evento=98",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://phenomena-experience.com/index?pag=ficha&evento=98"
+      ],
+      "notes": "Trilogía El señor de los anillos. Versión extendida."
+    },
+    {
       "id": "cbf4ff02f3c55dc15131",
       "movieId": "fa-766877",
       "cinemaId": "mooby-arenas",
@@ -59120,6 +64099,37 @@
       "room": null
     },
     {
+      "id": "ac9be6825aa65bde46b0",
+      "movieId": "movie-b80b1b4a90d39550e1c0",
+      "cinemaId": "phenomena",
+      "startsAt": "2026-12-29T12:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "4K VOSE"
+      },
+      "formats": [
+        "4K"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://phenomena-experience.com/index?pag=cartelera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://phenomena-experience.com/index?pag=ficha&evento=96",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://phenomena-experience.com/index?pag=ficha&evento=96"
+      ],
+      "notes": "Trilogía El señor de los anillos. Versión extendida."
+    },
+    {
       "id": "4e1a91186905874cb266",
       "movieId": "movie-60f920efa37a6fa40790",
       "cinemaId": "mooby-arenas",
@@ -59466,6 +64476,35 @@
       "room": "Sala Laya"
     },
     {
+      "id": "3518a0acec99a5a726dd",
+      "movieId": "movie-c34c95b49d532885706a",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2026-12-29T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/cine/renoir-floridablanca/precios-promociones/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/intocable-wilder-cinema/eventos/",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/intocable-wilder-cinema/eventos/"
+      ],
+      "notes": "Wilder Cinema."
+    },
+    {
       "id": "d183c263b4d6a780f77f",
       "movieId": "fa-766877",
       "cinemaId": "phenomena",
@@ -59600,6 +64639,37 @@
       "observedAt": "2026-12-12T07:58:11.594608+00:00",
       "status": "verified",
       "room": "Sala Chomón"
+    },
+    {
+      "id": "22a33207e1dbd26324db",
+      "movieId": "movie-64f7666e59c89459b89e",
+      "cinemaId": "phenomena",
+      "startsAt": "2026-12-30T11:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "4K VOSE"
+      },
+      "formats": [
+        "4K"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://phenomena-experience.com/index?pag=cartelera"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://phenomena-experience.com/index?pag=ficha&evento=95",
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://phenomena-experience.com/index?pag=ficha&evento=95"
+      ],
+      "notes": "Trilogía El señor de los anillos. Versión extendida."
     },
     {
       "id": "04184d1795f0da346929",
@@ -61377,6 +66447,21 @@
       "status": "verified"
     },
     {
+      "id": "cbc26f38bc9cdc8abb9b",
+      "title": "Noche y día · Maldanins",
+      "type": "special-screening",
+      "cinemaId": "malda",
+      "startsAt": "2026-12-13T11:30:00+01:00",
+      "endDate": null,
+      "description": "Sesión de cine Maldanins (#sesionteta), exclusiva para familias con bebés.",
+      "url": "https://www.cinemamalda.com/cartelera-dia-a-dia/",
+      "venues": [
+        "Carrer del Pi, 5, 08002 Barcelona"
+      ],
+      "observedAt": "2026-12-12T23:08:00+01:00",
+      "status": "verified"
+    },
+    {
       "id": "72a53592716f54e715ce",
       "title": "JIM QUEEN — Diumenge 13/12/26 12:00 Sessió Filmin + PRESENTACIÓ abans de la projecció amb Sharonne (drag) i Paula Serna!",
       "type": "colloquium",
@@ -61538,6 +66623,21 @@
       "description": "Dilluns 14/12/26 20:00 + COL·LOQUI (Silencio Cinema)",
       "url": "https://espaitexas.cat/pelicula/salen-las-lobas/",
       "observedAt": "2026-12-12T07:57:35.822579+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "04616a678aaa0f5422d0",
+      "title": "Casas muertas · Proyección y debate",
+      "type": "colloquium",
+      "cinemaId": "girona",
+      "startsAt": "2026-12-14T20:00:00+01:00",
+      "endDate": null,
+      "description": "Estreno en Catalunya del documental de Rosana Matecki (2025), con debate posterior con el jurista Ian Barrera. El organizador indica que hay que pedir invitación.",
+      "url": "https://intercom.lafede.cat/index.php/activitats/cicle-dactes-sobre-venecuela-a-barcelona",
+      "venues": [
+        "Carrer de Girona, 175, 08037 Barcelona"
+      ],
+      "observedAt": "2026-12-12T23:08:00+01:00",
       "status": "verified"
     },
     {
@@ -61910,23 +67010,23 @@
     {
       "cinemaId": "cinesa-diagonal",
       "status": "partial",
-      "sessions": 165,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 185,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión oficial del 12/12: 20 pases añadidos para el 18 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0381/",
       "programmeStatus": "partial",
-      "verifiedSessions": 165,
+      "verifiedSessions": 185,
       "staleSessions": 0
     },
     {
       "cinemaId": "cinesa-diagonal-mar",
       "status": "partial",
-      "sessions": 196,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 220,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión oficial del 12/12: 24 pases añadidos para el 18 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0382/",
       "programmeStatus": "partial",
-      "verifiedSessions": 193,
+      "verifiedSessions": 217,
       "staleSessions": 3
     },
     {
@@ -61943,12 +67043,12 @@
     {
       "cinemaId": "cinesa-som",
       "status": "partial",
-      "sessions": 199,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 221,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión oficial del 12/12: 22 pases añadidos para el 18 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0388/",
       "programmeStatus": "partial",
-      "verifiedSessions": 199,
+      "verifiedSessions": 221,
       "staleSessions": 0
     },
     {
@@ -62020,56 +67120,56 @@
     {
       "cinemaId": "mooby-aribau",
       "status": "partial",
-      "sessions": 20,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 37,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión oficial del 12/12: 17 pases añadidos para el 13, 14, 15, 16 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0091/",
       "programmeStatus": "partial",
-      "verifiedSessions": 15,
+      "verifiedSessions": 32,
       "staleSessions": 5
     },
     {
       "cinemaId": "mooby-balmes",
       "status": "partial",
-      "sessions": 34,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 60,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión oficial del 12/12: 26 pases añadidos para el 13, 14, 15, 16 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0808/",
       "programmeStatus": "partial",
-      "verifiedSessions": 33,
+      "verifiedSessions": 59,
       "staleSessions": 1
     },
     {
       "cinemaId": "mooby-bosque",
       "status": "partial",
-      "sessions": 31,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 52,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión oficial del 12/12: 21 pases añadidos para el 13, 14, 15, 16 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0136/",
       "programmeStatus": "partial",
-      "verifiedSessions": 26,
+      "verifiedSessions": 47,
       "staleSessions": 5
     },
     {
       "cinemaId": "mooby-glories",
       "status": "partial",
-      "sessions": 25,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 43,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión oficial del 12/12: 18 pases añadidos para el 13, 14, 15, 16 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0442/",
       "programmeStatus": "partial",
-      "verifiedSessions": 24,
+      "verifiedSessions": 42,
       "staleSessions": 1
     },
     {
       "cinemaId": "mooby-gran-sarria",
       "status": "partial",
-      "sessions": 29,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 45,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión oficial del 12/12: 16 pases añadidos para el 13, 14, 15, 16 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
       "programmeStatus": "partial",
-      "verifiedSessions": 27,
+      "verifiedSessions": 43,
       "staleSessions": 2
     },
     {
@@ -62086,23 +67186,23 @@
     {
       "cinemaId": "phenomena",
       "status": "partial",
-      "sessions": 70,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 73,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión oficial del 12/12: 3 pases añadidos para el 28, 29, 30 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://phenomena-experience.com/index?pag=cartelera",
       "programmeStatus": "partial",
-      "verifiedSessions": 70,
+      "verifiedSessions": 73,
       "staleSessions": 0
     },
     {
       "cinemaId": "renoir-floridablanca",
       "status": "partial",
-      "sessions": 138,
-      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
+      "sessions": 140,
+      "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente. Revisión oficial del 12/12: 2 pases añadidos para el 22, 29 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0581/",
       "programmeStatus": "partial",
-      "verifiedSessions": 131,
+      "verifiedSessions": 133,
       "staleSessions": 7
     },
     {
@@ -62152,12 +67252,12 @@
     {
       "cinemaId": "yelmo-maquinista",
       "status": "partial",
-      "sessions": 220,
-      "message": "Cobertura parcial: fuente oficial sin verificar; horarios recuperados de fuentes secundarias.",
+      "sessions": 227,
+      "message": "Cobertura parcial: fuente oficial sin verificar; horarios recuperados de fuentes secundarias. Revisión oficial del 12/12: 7 pases añadidos para el 18 de diciembre.",
       "checkedAt": "2026-12-12T08:57:14.842232+01:00",
       "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/yelmo-westfield-la-maquinista",
       "programmeStatus": "partial",
-      "verifiedSessions": 218,
+      "verifiedSessions": 225,
       "staleSessions": 2
     },
     {
