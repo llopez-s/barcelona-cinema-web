@@ -46375,6 +46375,120 @@
       ]
     },
     {
+      "id": "e5d22ada59b4fb281234",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-17T15:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 03"
+    },
+    {
+      "id": "3173b79bb2186a2d5894",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-17T15:00:00+01:00",
+      "language": {
+        "version": "Doblada",
+        "audio": "es",
+        "subtitles": null,
+        "label": "DOBLADA ESP"
+      },
+      "formats": [
+        "Digital",
+        "2D",
+        "Dolby Atmos",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 01"
+    },
+    {
+      "id": "063d956835c6447ce570",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T15:00:00+01:00",
+      "language": {
+        "version": "Doblada",
+        "audio": "es",
+        "subtitles": null,
+        "label": "DOBLADA ESP"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
+    },
+    {
+      "id": "f41b879f2b997d0c04c3",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T15:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 08"
+    },
+    {
       "id": "5e5f07ee92326d2433be",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "cinesa-diagonal-mar",
@@ -46706,6 +46820,62 @@
       ]
     },
     {
+      "id": "7667022703ecffe6cce7",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-17T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 01"
+    },
+    {
+      "id": "12b5df6f4699d99eee0b",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-17T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 06"
+    },
+    {
       "id": "1b0f38de3c7aa5791710",
       "movieId": "movie-e47ab3fbe14d94258fb2",
       "cinemaId": "texas",
@@ -46987,6 +47157,34 @@
       ]
     },
     {
+      "id": "7494e37fb3c5159dd682",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T16:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 06"
+    },
+    {
       "id": "849b4f66ab7e22b5363e",
       "movieId": "movie-9ffdf52d4edef5052447",
       "cinemaId": "yelmo-maquinista",
@@ -47012,6 +47210,34 @@
       "observedAt": "2026-12-13T08:03:35.940435+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "fbf085ce7920fcdc7256",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T16:40:00+01:00",
+      "language": {
+        "version": "Doblada",
+        "audio": "es",
+        "subtitles": null,
+        "label": "DOBLADA ESP"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 07"
     },
     {
       "id": "c88fb31e78085c8f6327",
@@ -47327,6 +47553,62 @@
       "observedAt": "2026-12-13T08:03:34.138353+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "1fe0bb019fae1afb1e39",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-17T17:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
+    },
+    {
+      "id": "aa4fc04eb27e2edc0524",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-17T17:40:00+01:00",
+      "language": {
+        "version": "Doblada",
+        "audio": "es",
+        "subtitles": null,
+        "label": "DOBLADA ESP"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 09"
     },
     {
       "id": "e79b316ba13b198622fc",
@@ -47689,6 +47971,62 @@
       ]
     },
     {
+      "id": "792eecc2cd5159173bdb",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T18:15:00+01:00",
+      "language": {
+        "version": "Doblada",
+        "audio": "es",
+        "subtitles": null,
+        "label": "DOBLADA ESP"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
+    },
+    {
+      "id": "4d222c50c9156892c7d7",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T18:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 08"
+    },
+    {
       "id": "3775b59c6b095e3a2642",
       "movieId": "movie-826380439142d6cac7b0",
       "cinemaId": "texas",
@@ -47747,6 +48085,36 @@
       "observedAt": "2026-12-13T08:03:35.940435+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "eff854972eea415a1125",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-17T18:20:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D",
+        "Dolby Atmos",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 01"
     },
     {
       "id": "38d6e33a387ad694ad95",
@@ -48122,6 +48490,34 @@
       "notes": "Xerrada a càrrec del col·lectiu Estampa Entrada gratuïta disponible només a taquilla a partir del 3/12. (Màxim dues per persona)"
     },
     {
+      "id": "1cfae33923fb59684e6a",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-17T19:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 01"
+    },
+    {
       "id": "c558c63655d88ced385d",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "yelmo-maquinista",
@@ -48198,6 +48594,34 @@
       "observedAt": "2026-12-13T08:03:35.940435+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "b9d26c47524a8b7aae0a",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-17T19:20:00+01:00",
+      "language": {
+        "version": "Doblada",
+        "audio": "es",
+        "subtitles": null,
+        "label": "DOBLADA ESP"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 06"
     },
     {
       "id": "b7475286014a9cb91410",
@@ -48501,6 +48925,62 @@
       ]
     },
     {
+      "id": "3b9ea9c6dd77bdeae3f0",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-17T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 04"
+    },
+    {
+      "id": "7a7390252b64df4d9268",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 06"
+    },
+    {
       "id": "eee368bec6c82ed685d5",
       "movieId": "movie-17a91f15c5fc836b33c2",
       "cinemaId": "renoir-floridablanca",
@@ -48576,6 +49056,34 @@
       "observedAt": "2026-12-13T08:03:15.367733+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "bdf39ef4c819306b9817",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T20:10:00+01:00",
+      "language": {
+        "version": "Doblada",
+        "audio": "es",
+        "subtitles": null,
+        "label": "DOBLADA ESP"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 07"
     },
     {
       "id": "02eb98a0067adea4285d",
@@ -48691,6 +49199,34 @@
       "room": null
     },
     {
+      "id": "bd0869caec9ac0482885",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T20:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 01"
+    },
+    {
       "id": "d3c78b500dd7d8885af9",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "yelmo-maquinista",
@@ -48716,6 +49252,34 @@
       "observedAt": "2026-12-13T08:03:35.940435+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "36eb147916275d7c05a2",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-17T20:40:00+01:00",
+      "language": {
+        "version": "Doblada",
+        "audio": "es",
+        "subtitles": null,
+        "label": "DOBLADA ESP"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
     },
     {
       "id": "b5d001132abea55a7a8d",
@@ -48855,6 +49419,62 @@
       "observedAt": "2026-12-13T08:03:35.940435+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "577f142470c33aa81560",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-17T21:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
+    },
+    {
+      "id": "177c9f53974f00582286",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-17T21:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 09"
     },
     {
       "id": "3a461999e3c5bb20a6ac",
@@ -49127,6 +49747,120 @@
       "sources": [
         "https://www.filmagenda.es/cine/mooby-arenas"
       ]
+    },
+    {
+      "id": "0c69f4dffef0a834a7a4",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-17T21:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 03"
+    },
+    {
+      "id": "0b6f84417e42b0f1f28a",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-17T21:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D",
+        "Dolby Atmos",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 01"
+    },
+    {
+      "id": "253e359cddac61633536",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T21:30:00+01:00",
+      "language": {
+        "version": "Doblada",
+        "audio": "es",
+        "subtitles": null,
+        "label": "DOBLADA ESP"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
+    },
+    {
+      "id": "0142ee6e182665aa2496",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-glories",
+      "startsAt": "2026-12-17T21:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-13T12:15:47.764000+00:00",
+      "status": "verified",
+      "room": "Sala 08"
     },
     {
       "id": "02865a4c5444ce24b4a9",
@@ -60408,12 +61142,12 @@
     {
       "cinemaId": "mooby-aribau",
       "status": "partial",
-      "sessions": 32,
+      "sessions": 39,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-13T10:28:56.161283+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0091/",
       "programmeStatus": "partial",
-      "verifiedSessions": 15,
+      "verifiedSessions": 22,
       "staleSessions": 17
     },
     {
@@ -60430,23 +61164,23 @@
     {
       "cinemaId": "mooby-bosque",
       "status": "partial",
-      "sessions": 46,
+      "sessions": 54,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-13T10:28:56.161283+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0136/",
       "programmeStatus": "partial",
-      "verifiedSessions": 26,
+      "verifiedSessions": 34,
       "staleSessions": 20
     },
     {
       "cinemaId": "mooby-glories",
       "status": "partial",
-      "sessions": 38,
+      "sessions": 49,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-13T10:28:56.161283+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0442/",
       "programmeStatus": "partial",
-      "verifiedSessions": 24,
+      "verifiedSessions": 35,
       "staleSessions": 14
     },
     {
