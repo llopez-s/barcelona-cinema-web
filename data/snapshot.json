@@ -27740,6 +27740,31 @@
       "room": null
     },
     {
+      "id": "e8eeae4b4d72f6fb544e",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-14T11:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "e6064de98a166f2380c5",
       "movieId": "movie-0d5a5b5062925741819c",
       "cinemaId": "malda",
@@ -28629,6 +28654,31 @@
       "sources": [
         "https://espaitexas.cat/pelicula/guru/"
       ]
+    },
+    {
+      "id": "a251e36ad25fb4a4cd45",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-14T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
+      "status": "verified",
+      "room": null
     },
     {
       "id": "c66c536970b943072be0",
@@ -30194,6 +30244,31 @@
       ]
     },
     {
+      "id": "9f11e52f79af5af57981",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-14T18:20:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "c05db33012ffd0f23400",
       "movieId": "movie-ca04fa4d36b02ac3b0e6",
       "cinemaId": "yelmo-maquinista",
@@ -31539,6 +31614,31 @@
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=032-62180",
       "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-diagonal-mar",
       "observedAt": "2026-12-13T08:03:32.332958+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "9a3ab177d33e47fa672c",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-14T20:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
       "status": "verified",
       "room": null
     },
@@ -33419,6 +33519,31 @@
       "room": null
     },
     {
+      "id": "77bd7f61f0e693d36696",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-15T11:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "d86a6d4c474a00d2a42d",
       "movieId": "movie-465ef3b5edc8d487c86e",
       "cinemaId": "zumzeig",
@@ -34313,6 +34438,31 @@
       "sources": [
         "https://espaitexas.cat/pelicula/la-invasio-dels-barbars/"
       ]
+    },
+    {
+      "id": "4686d41340e3b6b5c351",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-15T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
+      "status": "verified",
+      "room": null
     },
     {
       "id": "0b118ca17c401655ff03",
@@ -35908,6 +36058,31 @@
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63686",
       "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
       "observedAt": "2026-12-13T08:03:34.138353+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "02c83c8923e088d1a09b",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-15T18:20:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
       "status": "verified",
       "room": null
     },
@@ -37613,6 +37788,31 @@
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=032-62237",
       "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-diagonal-mar",
       "observedAt": "2026-12-13T08:03:32.332958+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "227733dd6e07a93937ed",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-15T20:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
       "status": "verified",
       "room": null
     },
@@ -40629,6 +40829,31 @@
       ]
     },
     {
+      "id": "f92ec2115fed46069598",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "66fc9413831debc99756",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -42306,6 +42531,31 @@
       "room": null
     },
     {
+      "id": "4e31e91ad9087d61782a",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T18:20:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "540d08fa971be43e5a69",
       "movieId": "movie-ca04fa4d36b02ac3b0e6",
       "cinemaId": "yelmo-maquinista",
@@ -43882,6 +44132,31 @@
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=032-62216",
       "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-diagonal-mar",
       "observedAt": "2026-12-13T08:03:32.332958+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "3bdb51a9826d4de7f685",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T20:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
       "status": "verified",
       "room": null
     },
@@ -46464,6 +46739,31 @@
       ]
     },
     {
+      "id": "301003acb5ba382a43a6",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "5bddb86e0e4762fcbdea",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -47449,6 +47749,31 @@
       "room": null
     },
     {
+      "id": "38d6e33a387ad694ad95",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T18:20:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "124fcdc2db905cbd7f45",
       "movieId": "movie-465ef3b5edc8d487c86e",
       "cinemaId": "yelmo-maquinista",
@@ -48287,6 +48612,31 @@
         "https://phenomena-experience.com/index?pag=cartelera",
         "https://www.publicine.net/cartelera-cine/barcelona/phenomena-experience"
       ]
+    },
+    {
+      "id": "7b3f37c9a4de9823ae24",
+      "movieId": "movie-a72a7c8c975df55714da",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T20:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/cartas-de-estado"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
+      "observedAt": "2026-12-13T10:22:20.684000+00:00",
+      "status": "verified",
+      "room": null
     },
     {
       "id": "c819564a1edc1e602521",
@@ -60157,12 +60507,12 @@
     {
       "cinemaId": "verdi",
       "status": "partial",
-      "sessions": 37,
+      "sessions": 51,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-13T10:28:56.161283+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
       "programmeStatus": "partial",
-      "verifiedSessions": 35,
+      "verifiedSessions": 49,
       "staleSessions": 2
     },
     {
