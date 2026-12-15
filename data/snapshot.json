@@ -23823,8 +23823,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/club-kid",
-      "observedAt": "2026-12-12T23:08:00+01:00",
-      "status": "stale",
+      "observedAt": "2026-12-15T10:58:48.770000+00:00",
+      "status": "verified",
       "room": null,
       "sources": [
         "https://www.moobycinemas.com/club-kid"
@@ -24201,6 +24201,31 @@
       "room": null
     },
     {
+      "id": "90a6fbcb716503d3f220",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLANO"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos",
+      "observedAt": "2026-12-15T11:04:21.319000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "66fc9413831debc99756",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -24331,8 +24356,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/club-kid",
-      "observedAt": "2026-12-12T23:08:00+01:00",
-      "status": "stale",
+      "observedAt": "2026-12-15T10:58:50.289000+00:00",
+      "status": "verified",
       "room": null,
       "sources": [
         "https://www.moobycinemas.com/club-kid"
@@ -25607,6 +25632,31 @@
       ]
     },
     {
+      "id": "9d0d411257d692fcd296",
+      "movieId": "movie-e7af11de13882f32319b",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T18:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/tiempos-de-ilusion"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/tiempos-de-ilusion",
+      "observedAt": "2026-12-15T11:03:48.685000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "5c0ef1c747d3d58f1a32",
       "movieId": "movie-0f553801cbd589da9e58",
       "cinemaId": "yelmo-maquinista",
@@ -26316,8 +26366,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/club-kid",
-      "observedAt": "2026-12-12T23:08:00+01:00",
-      "status": "stale",
+      "observedAt": "2026-12-15T10:58:48.770000+00:00",
+      "status": "verified",
       "room": null,
       "sources": [
         "https://www.moobycinemas.com/club-kid"
@@ -26566,8 +26616,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/club-kid",
-      "observedAt": "2026-12-12T23:08:00+01:00",
-      "status": "stale",
+      "observedAt": "2026-12-15T10:58:50.289000+00:00",
+      "status": "verified",
       "room": null,
       "sources": [
         "https://www.moobycinemas.com/club-kid"
@@ -27449,6 +27499,31 @@
       ]
     },
     {
+      "id": "6fc74fc94e83d5106740",
+      "movieId": "movie-9ed40467826bad796eb0",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T20:00:00+01:00",
+      "language": {
+        "version": null,
+        "audio": "es",
+        "subtitles": null,
+        "label": "CASTELLANO"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/ruega-por-nosotras"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/ruega-por-nosotras",
+      "observedAt": "2026-12-15T11:04:20.296000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "1b1013935b0d096fce57",
       "movieId": "movie-fccc48dccf2ad5e3ca19",
       "cinemaId": "yelmo-maquinista",
@@ -28100,6 +28175,31 @@
       "room": null
     },
     {
+      "id": "55da7b5e8af0e455b613",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T20:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLANO"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos",
+      "observedAt": "2026-12-15T11:04:21.319000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "22afa4f9e9dd28133df5",
       "movieId": "fa-161937",
       "cinemaId": "yelmo-maquinista",
@@ -28688,8 +28788,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/club-kid",
-      "observedAt": "2026-12-12T23:08:00+01:00",
-      "status": "stale",
+      "observedAt": "2026-12-15T10:58:48.770000+00:00",
+      "status": "verified",
       "room": null,
       "sources": [
         "https://www.moobycinemas.com/club-kid"
@@ -28873,8 +28973,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/club-kid",
-      "observedAt": "2026-12-12T23:08:00+01:00",
-      "status": "stale",
+      "observedAt": "2026-12-15T10:58:50.289000+00:00",
+      "status": "verified",
       "room": null,
       "sources": [
         "https://www.moobycinemas.com/club-kid"
@@ -30965,6 +31065,31 @@
       "room": null
     },
     {
+      "id": "49b00042c2d8de0d377c",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLANO"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos",
+      "observedAt": "2026-12-15T11:04:21.319000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "5bddb86e0e4762fcbdea",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -32030,6 +32155,31 @@
       "sources": [
         "https://espaitexas.cat/pelicula/la-bola-negra/"
       ]
+    },
+    {
+      "id": "599aa3cf2cb9ec8a840a",
+      "movieId": "movie-e7af11de13882f32319b",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T18:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/tiempos-de-ilusion"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/tiempos-de-ilusion",
+      "observedAt": "2026-12-15T11:03:48.685000+00:00",
+      "status": "verified",
+      "room": null
     },
     {
       "id": "1003c39939bb982618ed",
@@ -34008,6 +34158,31 @@
       ]
     },
     {
+      "id": "50e25ba8a71ed4be2e68",
+      "movieId": "movie-8efd68303c4aee962fae",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T20:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLANO"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/ahora-los-suegros-son-ellos",
+      "observedAt": "2026-12-15T11:04:21.319000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "bb933b453a3ffd4de00b",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "yelmo-maquinista",
@@ -35245,6 +35420,31 @@
       "bookingUrl": null,
       "sourceUrl": "https://barcelona.cines-verdi.com/wild-horse-nine",
       "observedAt": "2026-12-15T09:36:57.709000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "61b552cf6ecfd90975a0",
+      "movieId": "movie-9ed40467826bad796eb0",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T22:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": "es",
+        "subtitles": null,
+        "label": "CASTELLANO"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/ruega-por-nosotras"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/ruega-por-nosotras",
+      "observedAt": "2026-12-15T11:04:20.296000+00:00",
       "status": "verified",
       "room": null
     },
@@ -51877,8 +52077,8 @@
       "checkedAt": "2026-12-15T08:57:12.598713+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0136/",
       "programmeStatus": "partial",
-      "verifiedSessions": 102,
-      "staleSessions": 7
+      "verifiedSessions": 105,
+      "staleSessions": 4
     },
     {
       "cinemaId": "mooby-glories",
@@ -51888,8 +52088,8 @@
       "checkedAt": "2026-12-15T08:57:12.598713+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0442/",
       "programmeStatus": "partial",
-      "verifiedSessions": 134,
-      "staleSessions": 3
+      "verifiedSessions": 137,
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-gran-sarria",
@@ -51949,12 +52149,12 @@
     {
       "cinemaId": "verdi",
       "status": "partial",
-      "sessions": 85,
+      "sessions": 93,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-15T08:57:12.598713+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
       "programmeStatus": "partial",
-      "verifiedSessions": 85,
+      "verifiedSessions": 93,
       "staleSessions": 0
     },
     {
