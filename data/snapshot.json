@@ -20879,6 +20879,34 @@
       ]
     },
     {
+      "id": "7a57e1e8ccc75c7c0cc7",
+      "movieId": "fa-525057",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-15T21:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/club-kid"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/club-kid",
+      "observedAt": "2026-12-15T09:06:04.752000+00:00",
+      "status": "verified",
+      "room": "Sala 03"
+    },
+    {
       "id": "8f4f0e7b277a418c504f",
       "movieId": "fa-161937",
       "cinemaId": "mooby-balmes",
@@ -22978,6 +23006,31 @@
       "notes": "1r i 2n d'ESO Enllaç d'inscripcions (disponible a partir del 3/9/2026)"
     },
     {
+      "id": "e4f157e9d09f015f77ac",
+      "movieId": "fa-525057",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T11:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/club-kid"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/club-kid",
+      "observedAt": "2026-12-15T09:04:37.054000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "f50b7e33764f465e1a17",
       "movieId": "fa-385436",
       "cinemaId": "zumzeig",
@@ -23986,6 +24039,31 @@
       "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
       "observedAt": "2026-12-13T10:22:20.684000+00:00",
       "status": "stale",
+      "room": null
+    },
+    {
+      "id": "2c625200e5d4fc663fec",
+      "movieId": "fa-812894",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/fatherland"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/fatherland",
+      "observedAt": "2026-12-15T09:04:21.807000+00:00",
+      "status": "verified",
       "room": null
     },
     {
@@ -25484,6 +25562,31 @@
       ]
     },
     {
+      "id": "5e65f0412c00225123c9",
+      "movieId": "fa-525057",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T18:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/club-kid"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/club-kid",
+      "observedAt": "2026-12-15T09:04:37.054000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "9bc5765139ee6b4d1be7",
       "movieId": "movie-d8829bdca3939d41d7ff",
       "cinemaId": "yelmo-maquinista",
@@ -25928,6 +26031,31 @@
       "bookingUrl": null,
       "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
       "observedAt": "2026-12-15T07:57:22.211937+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "fc58a000a5e26c2cee96",
+      "movieId": "fa-812894",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T18:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/fatherland"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/fatherland",
+      "observedAt": "2026-12-15T09:04:21.807000+00:00",
       "status": "verified",
       "room": null
     },
@@ -27226,6 +27354,31 @@
       ]
     },
     {
+      "id": "a2b0bfe79b3a80923d65",
+      "movieId": "fa-525057",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T20:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/club-kid"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/club-kid",
+      "observedAt": "2026-12-15T09:04:37.054000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "5ec576706861eebdd041",
       "movieId": "fa-247502",
       "cinemaId": "yelmo-maquinista",
@@ -27607,6 +27760,31 @@
       "bookingUrl": "https://www.publicine.net/venda/16030/59/aHR0cHM6Ly9jaW5lLmVudHJhZGFzLmNvbS9jaW5lL2JhcmNlbG9uYS9jaW5lLXllbG1vLXdlc3RmaWVsZC1sYS1tYXF1aW5pc3RhL2V2ZW50by80OTY2MC9haG9yYS1sb3Mtc3VlZ3Jvcy1zb24tZWxsb3M/bW9kZT13aWRnZXQmY2hhbmdlPTAmcmVmPTc0NA",
       "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/yelmo-westfield-la-maquinista",
       "observedAt": "2026-12-15T07:57:42.352720+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "94c32b4e12d4cbb7a98b",
+      "movieId": "fa-812894",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T20:35:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/fatherland"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/fatherland",
+      "observedAt": "2026-12-15T09:04:21.807000+00:00",
       "status": "verified",
       "room": null
     },
@@ -29117,6 +29295,31 @@
       "room": null
     },
     {
+      "id": "b872078cdfb670179ae3",
+      "movieId": "fa-525057",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T22:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/club-kid"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/club-kid",
+      "observedAt": "2026-12-15T09:04:37.054000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "2d108fd318755bec5f98",
       "movieId": "movie-639496b4285665677683",
       "cinemaId": "cinesa-diagonal-mar",
@@ -29279,6 +29482,31 @@
       ]
     },
     {
+      "id": "0986b667b982bd2656b0",
+      "movieId": "fa-812894",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-16T22:40:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/fatherland"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/fatherland",
+      "observedAt": "2026-12-15T09:04:21.807000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "4f0f02d93d47090fc05c",
       "movieId": "fa-293691",
       "cinemaId": "renoir-floridablanca",
@@ -29389,6 +29617,31 @@
       "bookingUrl": "https://www.publicine.net/venda/16030/59/aHR0cHM6Ly9jaW5lLmVudHJhZGFzLmNvbS9jaW5lL2JhcmNlbG9uYS9jaW5lLXllbG1vLXdlc3RmaWVsZC1sYS1tYXF1aW5pc3RhL2V2ZW50by80OTY3MS9haG9yYS1sb3Mtc3VlZ3Jvcy1zb24tZWxsb3M/bW9kZT13aWRnZXQmY2hhbmdlPTAmcmVmPTc0NA",
       "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/yelmo-westfield-la-maquinista",
       "observedAt": "2026-12-15T07:57:42.352720+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "fbc4f9bc5ae7ed550b3d",
+      "movieId": "fa-525057",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T11:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/club-kid"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/club-kid",
+      "observedAt": "2026-12-15T09:04:37.054000+00:00",
       "status": "verified",
       "room": null
     },
@@ -30275,6 +30528,31 @@
       "sourceUrl": "https://barcelona.cines-verdi.com/cartas-de-estado",
       "observedAt": "2026-12-13T10:22:20.684000+00:00",
       "status": "stale",
+      "room": null
+    },
+    {
+      "id": "d4b3758742b224f74280",
+      "movieId": "fa-812894",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/fatherland"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/fatherland",
+      "observedAt": "2026-12-15T09:04:21.807000+00:00",
+      "status": "verified",
       "room": null
     },
     {
@@ -31345,6 +31623,31 @@
       "room": null
     },
     {
+      "id": "f9b554fe7ac241090f2f",
+      "movieId": "fa-525057",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T18:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/club-kid"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/club-kid",
+      "observedAt": "2026-12-15T09:04:37.054000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "68eb8e5362695671abb5",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "cinesa-diagonal",
@@ -31751,6 +32054,31 @@
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-60762",
       "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
       "observedAt": "2026-12-15T07:57:39.488937+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "130c1d408c988954135a",
+      "movieId": "fa-812894",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T18:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/fatherland"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/fatherland",
+      "observedAt": "2026-12-15T09:04:21.807000+00:00",
       "status": "verified",
       "room": null
     },
@@ -32316,6 +32644,31 @@
       "room": null
     },
     {
+      "id": "370bbd09142c6e1f76f6",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T19:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/vengadores-doomsday",
+      "observedAt": "2026-12-15T09:04:07.424000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "c24d934fbe4869b77e6b",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "cinesa-diagonal",
@@ -32688,6 +33041,31 @@
       ]
     },
     {
+      "id": "32a214589486eebee77c",
+      "movieId": "fa-525057",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T20:10:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/club-kid"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/club-kid",
+      "observedAt": "2026-12-15T09:04:37.054000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "bb74ae1d9c499a35076d",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "cinesa-som",
@@ -32843,6 +33221,31 @@
       "bookingUrl": "https://cine.entradas.com/cine/barcelona/cine-yelmo-westfield-la-maquinista/evento/46579/vengadores-doomsday?mode=widget&change=0&ref=744",
       "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/yelmo-westfield-la-maquinista",
       "observedAt": "2026-12-15T07:57:42.352720+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "702add3f9dff7c8ed628",
+      "movieId": "fa-812894",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T20:35:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/fatherland"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/fatherland",
+      "observedAt": "2026-12-15T09:04:21.807000+00:00",
       "status": "verified",
       "room": null
     },
@@ -33957,6 +34360,56 @@
       "room": null
     },
     {
+      "id": "2858af1b51ea35f75306",
+      "movieId": "fa-525057",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T22:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/club-kid"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/club-kid",
+      "observedAt": "2026-12-15T09:04:37.054000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
+      "id": "3f248cd0ff3f2f8e8d5d",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "verdi",
+      "startsAt": "2026-12-17T22:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLÀ"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/vengadores-doomsday",
+      "observedAt": "2026-12-15T09:04:07.424000+00:00",
+      "status": "verified",
+      "room": null
+    },
+    {
       "id": "58e1cba069ccc406b49f",
       "movieId": "fa-161937",
       "cinemaId": "yelmo-maquinista",
@@ -35040,6 +35493,34 @@
       ]
     },
     {
+      "id": "8685b4100b9652c27f33",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-18T17:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-15T09:05:05.941000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
+    },
+    {
       "id": "f3e86c6d19747a9f3b8d",
       "movieId": "fa-766877",
       "cinemaId": "cinesa-diagonal",
@@ -35409,6 +35890,34 @@
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/"
       ]
+    },
+    {
+      "id": "13e01a7eaf127d95fe1b",
+      "movieId": "fa-766877",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-18T18:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/dune-parte-tres"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-15T09:05:52.476000+00:00",
+      "status": "verified",
+      "room": "Sala 01"
     },
     {
       "id": "8634867056ba2f40015e",
@@ -36315,6 +36824,62 @@
       ]
     },
     {
+      "id": "fee541e4ac27bbff9c74",
+      "movieId": "fa-766877",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-18T21:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/dune-parte-tres"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-15T09:05:52.476000+00:00",
+      "status": "verified",
+      "room": "Sala 03"
+    },
+    {
+      "id": "9c3b4f2c5f2d24fb5c4d",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-18T21:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-15T09:05:05.941000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
+    },
+    {
       "id": "4765e9fc624bd8d7011e",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "cinesa-diagonal-mar",
@@ -37131,6 +37696,34 @@
       "room": "Sala Chomón"
     },
     {
+      "id": "846218ae71b069d57b01",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-19T17:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-15T09:05:05.941000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
+    },
+    {
       "id": "84026d5cb356636ec745",
       "movieId": "movie-2a906cf99d84262de935",
       "cinemaId": "zumzeig",
@@ -37233,6 +37826,34 @@
       "observedAt": "2026-12-15T07:57:34.545543+00:00",
       "status": "verified",
       "room": "Sala Laya"
+    },
+    {
+      "id": "816dc1e2217c9071ace8",
+      "movieId": "fa-766877",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-19T18:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/dune-parte-tres"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-15T09:05:52.476000+00:00",
+      "status": "verified",
+      "room": "Sala 01"
     },
     {
       "id": "13e67682ee818a533127",
@@ -37481,6 +38102,62 @@
       "sources": [
         "https://www.filmagenda.es/cine/mooby-arenas"
       ]
+    },
+    {
+      "id": "431897cff116b8f88b75",
+      "movieId": "fa-766877",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-19T21:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/dune-parte-tres"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-15T09:05:52.476000+00:00",
+      "status": "verified",
+      "room": "Sala 03"
+    },
+    {
+      "id": "4c189263db39a33008b5",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-19T21:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-15T09:05:05.941000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
     },
     {
       "id": "e1dfe17768b8f3235251",
@@ -37795,6 +38472,34 @@
       "room": "Sala Chomón"
     },
     {
+      "id": "bac4d917e51116837251",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-20T17:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-15T09:05:05.941000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
+    },
+    {
       "id": "1cc1c66af00bcda55957",
       "movieId": "movie-2a906cf99d84262de935",
       "cinemaId": "zumzeig",
@@ -37933,6 +38638,34 @@
       "observedAt": "2026-12-15T07:57:20.526446+00:00",
       "status": "verified",
       "room": "Sala Laya"
+    },
+    {
+      "id": "ea1926b722aab9305663",
+      "movieId": "fa-766877",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-20T18:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/dune-parte-tres"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-15T09:05:52.476000+00:00",
+      "status": "verified",
+      "room": "Sala 01"
     },
     {
       "id": "1a3fa253b755ae34c3f7",
@@ -38117,6 +38850,62 @@
       "sources": [
         "https://www.filmagenda.es/cine/mooby-arenas"
       ]
+    },
+    {
+      "id": "98007a99f7cd2558dafb",
+      "movieId": "fa-766877",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-20T21:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/dune-parte-tres"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-15T09:05:52.476000+00:00",
+      "status": "verified",
+      "room": "Sala 03"
+    },
+    {
+      "id": "24e118193c3c7f8896a7",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-aribau",
+      "startsAt": "2026-12-20T21:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-15T09:05:05.941000+00:00",
+      "status": "verified",
+      "room": "Sala 05"
     },
     {
       "id": "d3e80806db59ca7eba0b",
@@ -45136,12 +45925,12 @@
     {
       "cinemaId": "mooby-aribau",
       "status": "partial",
-      "sessions": 19,
+      "sessions": 32,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-15T08:57:12.598713+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0091/",
-      "programmeStatus": "stale_only",
-      "verifiedSessions": 0,
+      "programmeStatus": "partial",
+      "verifiedSessions": 13,
       "staleSessions": 19
     },
     {
@@ -45235,12 +46024,12 @@
     {
       "cinemaId": "verdi",
       "status": "partial",
-      "sessions": 39,
+      "sessions": 56,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-15T08:57:12.598713+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
       "programmeStatus": "partial",
-      "verifiedSessions": 33,
+      "verifiedSessions": 50,
       "staleSessions": 6
     },
     {
