@@ -12554,6 +12554,24 @@
           "identityStatus": "verified"
         }
       }
+    },
+    {
+      "id": "movie-11777f873cbef5eb4041",
+      "title": "SECRET FLASHBACK (11 enero 2027)",
+      "originalTitle": null,
+      "year": null,
+      "runtime": null,
+      "ageRating": null,
+      "director": null,
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesa.es/peliculas/secret-flashback-11-enero-2027/HO00003912/",
+      "sources": [
+        "https://www.cinesa.es/peliculas/secret-flashback-11-enero-2027/HO00003912/"
+      ]
     }
   ],
   "cinemas": [
@@ -65617,6 +65635,35 @@
       ]
     },
     {
+      "id": "b00f67996e146963d264",
+      "movieId": "movie-9ffdf52d4edef5052447",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-23T11:55:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/diagonal/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-16T10:07:31.086000+00:00",
+      "status": "verified",
+      "room": "Sala 7",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
+      ]
+    },
+    {
       "id": "a93f73f407a8c0294764",
       "movieId": "fa-161937",
       "cinemaId": "cinesa-diagonal-mar",
@@ -66176,6 +66223,35 @@
       ]
     },
     {
+      "id": "f0f30b1d85afc73574fe",
+      "movieId": "movie-9ffdf52d4edef5052447",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-23T12:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/som-multiespai/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-16T10:08:21.352000+00:00",
+      "status": "verified",
+      "room": "Sala 13",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
+      ]
+    },
+    {
       "id": "7dc3d3dd856355347847",
       "movieId": "movie-dc487abf227001d89aa4",
       "cinemaId": "cinesa-som",
@@ -66347,6 +66423,35 @@
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
         "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
+    },
+    {
+      "id": "b190ba92bd5244f7f0e3",
+      "movieId": "movie-9ffdf52d4edef5052447",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-23T12:35:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/som-multiespai/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-16T10:08:21.352000+00:00",
+      "status": "verified",
+      "room": "Sala 9",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
       ]
     },
     {
@@ -66896,6 +67001,35 @@
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
         "https://www.cinesa.es/peliculas/desposados/HO00003989/"
+      ]
+    },
+    {
+      "id": "11d299e18481ca62c220",
+      "movieId": "movie-9ffdf52d4edef5052447",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-23T15:50:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/som-multiespai/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-16T10:08:21.352000+00:00",
+      "status": "verified",
+      "room": "Sala 9",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
       ]
     },
     {
@@ -67723,6 +67857,35 @@
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
         "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
+      ]
+    },
+    {
+      "id": "cc4e4c40ed0bdccd3e9d",
+      "movieId": "movie-9ffdf52d4edef5052447",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-23T16:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/diagonal/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-16T10:07:31.086000+00:00",
+      "status": "verified",
+      "room": "Sala 7",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
       ]
     },
     {
@@ -71693,6 +71856,35 @@
       ]
     },
     {
+      "id": "3fe6b94149750224bf6f",
+      "movieId": "movie-9ffdf52d4edef5052447",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-23T22:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/som-multiespai/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-16T10:08:21.352000+00:00",
+      "status": "verified",
+      "room": "Sala 7",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
+      ]
+    },
+    {
       "id": "cb7999594548a8f1047c",
       "movieId": "movie-8efd68303c4aee962fae",
       "cinemaId": "cinesa-diagonal-mar",
@@ -73307,6 +73499,35 @@
       ]
     },
     {
+      "id": "bc67d1476f55fe5c91f0",
+      "movieId": "movie-9ffdf52d4edef5052447",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-24T16:25:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/som-multiespai/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-16T10:08:22.919000+00:00",
+      "status": "verified",
+      "room": "Sala 6",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
+      ]
+    },
+    {
       "id": "fa62dde75d8891bfe024",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "cinesa-diagonal",
@@ -73821,6 +74042,35 @@
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
         "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
+    },
+    {
+      "id": "221e5524528795a39944",
+      "movieId": "movie-9ffdf52d4edef5052447",
+      "cinemaId": "cinesa-diagonal",
+      "startsAt": "2026-12-24T17:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/diagonal/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-16T10:07:34.965000+00:00",
+      "status": "verified",
+      "room": "Sala 8",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
       ]
     },
     {
@@ -86466,8 +86716,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-15T11:28:21.076000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-16T10:08:26.652000+00:00",
+      "status": "verified",
       "room": "Sala 11",
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
@@ -86550,8 +86800,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-15T11:28:22.321000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-16T10:08:28.226000+00:00",
+      "status": "verified",
       "room": "Sala 11",
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
@@ -86631,8 +86881,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-15T11:28:24.174000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-16T10:08:29.473000+00:00",
+      "status": "verified",
       "room": "Sala 11",
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
@@ -86665,6 +86915,35 @@
       "room": null,
       "sources": [
         "https://www.cinemesgirona.cat/le-corsaire-ballet-de-la-opera-nacional-de-burdeos"
+      ]
+    },
+    {
+      "id": "b342f3c85dc5b912f560",
+      "movieId": "movie-11777f873cbef5eb4041",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-11T19:45:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/som-multiespai/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-16T10:08:31.687000+00:00",
+      "status": "verified",
+      "room": "Sala 6",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/secret-flashback-11-enero-2027/HO00003912/"
       ]
     },
     {
@@ -87204,12 +87483,12 @@
     {
       "cinemaId": "cinesa-diagonal",
       "status": "partial",
-      "sessions": 216,
+      "sessions": 219,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-16T09:34:19.389704+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0381/",
       "programmeStatus": "partial",
-      "verifiedSessions": 213,
+      "verifiedSessions": 216,
       "staleSessions": 3
     },
     {
@@ -87237,13 +87516,13 @@
     {
       "cinemaId": "cinesa-som",
       "status": "partial",
-      "sessions": 278,
+      "sessions": 284,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-16T09:34:19.389704+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0388/",
       "programmeStatus": "partial",
-      "verifiedSessions": 275,
-      "staleSessions": 3
+      "verifiedSessions": 284,
+      "staleSessions": 0
     },
     {
       "cinemaId": "filmoteca",
