@@ -4877,14 +4877,17 @@
       },
       "sourceUrl": "https://www.publicine.net/pelicula/14280/placido",
       "sources": [
-        "https://www.publicine.net/pelicula/14280/placido"
+        "https://www.publicine.net/pelicula/14280/placido",
+        "https://www.cinesrenoir.com/pelicula/placido-wilder-cinema/eventos/"
       ],
       "filmaffinityId": "895672",
       "imdbId": "tt0055310",
       "aliases": [
         "Placido"
       ],
-      "mergedIds": [],
+      "mergedIds": [
+        "movie-8ad327e0d1fd2f9e3548"
+      ],
       "metadataSources": {
         "runtime": {
           "source": "publicine",
@@ -8103,14 +8106,17 @@
       },
       "sourceUrl": "https://www.sensacine.com/peliculas/pelicula-1000039457/",
       "sources": [
-        "https://www.sensacine.com/peliculas/pelicula-1000039457/"
+        "https://www.sensacine.com/peliculas/pelicula-1000039457/",
+        "https://zumzeigcine.coop/cinema/films/el-dia-que-ella-volvio/"
       ],
       "filmaffinityId": "752081",
       "imdbId": "tt39368030",
       "aliases": [
-        "El día que ella volvió",
-        "Geunyeoga doraon nal",
-        "The Day She Returns"
+        "The Day She Returns",
+        "그녀가 돌아온 날"
+      ],
+      "mergedIds": [
+        "movie-d94eb35a74d8b4cf5a81"
       ],
       "metadataSources": {
         "runtime": {
@@ -9865,79 +9871,6 @@
           "source": "official",
           "url": "https://zumzeigcine.coop/cinema/films/neva/",
           "observedAt": "2026-12-18T09:54:48.806643+00:00",
-          "status": "verified"
-        }
-      }
-    },
-    {
-      "id": "movie-d94eb35a74d8b4cf5a81",
-      "title": "El día que ella volvió",
-      "originalTitle": "그녀가 돌아온 날",
-      "year": 2026,
-      "runtime": 84,
-      "ageRating": {
-        "system": "ES",
-        "code": "12",
-        "label": "No recomanada per a menors de 12 anys"
-      },
-      "director": "Hong Sangsoo",
-      "genres": [],
-      "synopsis": "Una actriu dóna tres entrevistes sobre la pel·lícula independent que acaba de rodar, però quan a classe d'interpretació la seva professora li demana que recreï les entrevistes, no és capaç de recordar-les.",
-      "poster": null,
-      "trailer": null,
-      "ratings": {
-        "filmaffinity": {
-          "value": null,
-          "scale": 10,
-          "url": "https://www.filmaffinity.com/es/search.php?stext=%EA%B7%B8%EB%85%80%EA%B0%80+%EB%8F%8C%EC%95%84%EC%98%A8+%EB%82%A0&stype=title",
-          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=%EA%B7%B8%EB%85%80%EA%B0%80+%EB%8F%8C%EC%95%84%EC%98%A8+%EB%82%A0&stype=title",
-          "observedAt": "2026-12-18T10:11:57Z",
-          "status": "blocked",
-          "source": "filmaffinity",
-          "attribution": "FilmAffinity",
-          "metric": "user_rating"
-        },
-        "rottenTomatoes": {
-          "value": null,
-          "scale": 100,
-          "url": "https://www.rottentomatoes.com/search?search=%EA%B7%B8%EB%85%80%EA%B0%80+%EB%8F%8C%EC%95%84%EC%98%A8+%EB%82%A0",
-          "searchUrl": "https://www.rottentomatoes.com/search?search=%EA%B7%B8%EB%85%80%EA%B0%80+%EB%8F%8C%EC%95%84%EC%98%A8+%EB%82%A0",
-          "observedAt": "2026-12-17T12:31:04Z",
-          "status": "not_found",
-          "source": "rottenTomatoes",
-          "attribution": "Rotten Tomatoes",
-          "metric": "tomatometer",
-          "audience": {
-            "value": null,
-            "scale": 100,
-            "url": "https://www.rottentomatoes.com/search?search=%EA%B7%B8%EB%85%80%EA%B0%80+%EB%8F%8C%EC%95%84%EC%98%A8+%EB%82%A0",
-            "searchUrl": "https://www.rottentomatoes.com/search?search=%EA%B7%B8%EB%85%80%EA%B0%80+%EB%8F%8C%EC%95%84%EC%98%A8+%EB%82%A0",
-            "observedAt": "2026-12-17T12:31:04Z",
-            "status": "not_found",
-            "source": "rottenTomatoes",
-            "attribution": "Rotten Tomatoes",
-            "metric": "popcornmeter"
-          }
-        }
-      },
-      "sourceUrl": "https://zumzeigcine.coop/cinema/films/el-dia-que-ella-volvio/",
-      "sources": [
-        "https://zumzeigcine.coop/cinema/films/el-dia-que-ella-volvio/"
-      ],
-      "imdbId": null,
-      "aliases": [],
-      "mergedIds": [],
-      "metadataSources": {
-        "runtime": {
-          "source": "official",
-          "url": "https://zumzeigcine.coop/cinema/films/el-dia-que-ella-volvio/",
-          "observedAt": "2026-12-18T09:54:52.188507+00:00",
-          "status": "verified"
-        },
-        "ageRating": {
-          "source": "official",
-          "url": "https://zumzeigcine.coop/cinema/films/el-dia-que-ella-volvio/",
-          "observedAt": "2026-12-03T10:39:01.565470+00:00",
           "status": "verified"
         }
       }
@@ -12398,60 +12331,6 @@
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=224"
-      ],
-      "aliases": [],
-      "mergedIds": []
-    },
-    {
-      "id": "movie-8ad327e0d1fd2f9e3548",
-      "title": "Plácido",
-      "originalTitle": null,
-      "year": null,
-      "runtime": null,
-      "ageRating": null,
-      "director": null,
-      "genres": [],
-      "synopsis": null,
-      "poster": null,
-      "trailer": null,
-      "ratings": {
-        "filmaffinity": {
-          "value": null,
-          "scale": 10,
-          "url": "https://www.filmaffinity.com/es/search.php?stext=Pl%C3%A1cido&stype=title",
-          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Pl%C3%A1cido&stype=title",
-          "observedAt": "2026-12-17T12:32:57Z",
-          "status": "identity_unconfirmed",
-          "source": "filmaffinity",
-          "attribution": "FilmAffinity",
-          "metric": "user_rating"
-        },
-        "rottenTomatoes": {
-          "value": null,
-          "scale": 100,
-          "url": "https://www.rottentomatoes.com/search?search=Pl%C3%A1cido",
-          "searchUrl": "https://www.rottentomatoes.com/search?search=Pl%C3%A1cido",
-          "observedAt": "2026-12-17T12:32:57Z",
-          "status": "identity_unconfirmed",
-          "source": "rottenTomatoes",
-          "attribution": "Rotten Tomatoes",
-          "metric": "tomatometer",
-          "audience": {
-            "value": null,
-            "scale": 100,
-            "url": "https://www.rottentomatoes.com/search?search=Pl%C3%A1cido",
-            "searchUrl": "https://www.rottentomatoes.com/search?search=Pl%C3%A1cido",
-            "observedAt": "2026-12-17T12:32:57Z",
-            "status": "identity_unconfirmed",
-            "source": "rottenTomatoes",
-            "attribution": "Rotten Tomatoes",
-            "metric": "popcornmeter"
-          }
-        }
-      },
-      "sourceUrl": "https://www.cinesrenoir.com/pelicula/placido-wilder-cinema/eventos/",
-      "sources": [
-        "https://www.cinesrenoir.com/pelicula/placido-wilder-cinema/eventos/"
       ],
       "aliases": [],
       "mergedIds": []
@@ -20582,35 +20461,8 @@
       ]
     },
     {
-      "id": "f4247da6a453bef69705",
+      "id": "23065895d7fb541f4066",
       "movieId": "movie-3aaadaf29f2b015b90e3",
-      "cinemaId": "zumzeig",
-      "startsAt": "2026-12-18T19:15:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": null,
-        "subtitles": null,
-        "label": "Doblada"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://zumzeigcine.coop/cinema/films/el-dia-que-ella-volvio/"
-      },
-      "bookingUrl": "https://zumzeigcine.coop/cinema/films/el-dia-que-ella-volvio/",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0850/",
-      "observedAt": "2026-12-18T09:55:34.447218+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "534206f1d9c22284535b",
-      "movieId": "movie-d94eb35a74d8b4cf5a81",
       "cinemaId": "zumzeig",
       "startsAt": "2026-12-18T19:15:00+01:00",
       "language": {
@@ -20630,7 +20482,11 @@
       "bookingUrl": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38582/105971",
       "sourceUrl": "https://zumzeigcine.coop/cinema/films/el-dia-que-ella-volvio/",
       "observedAt": "2026-12-18T09:54:52.188507+00:00",
-      "status": "verified"
+      "status": "verified",
+      "sources": [
+        "https://zumzeigcine.coop/cinema/films/el-dia-que-ella-volvio/",
+        "https://www.sensacine.com/cines/cine/E0850/"
+      ]
     },
     {
       "id": "bec66aa2e2c3aad24ab4",
@@ -22179,34 +22035,11 @@
       "sourceUrl": "https://www.cinemamalda.com/cartelera-dia-a-dia/",
       "observedAt": "2026-12-18T09:54:41.278199+00:00",
       "status": "verified",
-      "notes": "(ESTRENO)"
-    },
-    {
-      "id": "d2110b61f1d8e8ad1014",
-      "movieId": "movie-82c723423b534105f0aa",
-      "cinemaId": "malda",
-      "startsAt": "2026-12-18T20:35:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": null,
-        "subtitles": null,
-        "label": "Doblada"
-      },
-      "formats": [
-        "Digital"
+      "sources": [
+        "https://www.cinemamalda.com/cartelera-dia-a-dia/",
+        "https://www.sensacine.com/cines/cine/E0682/"
       ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.cinemamalda.com/precios-cine-malda-barcelona-preus/"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0682/",
-      "observedAt": "2026-12-18T09:55:40.123463+00:00",
-      "status": "verified",
-      "room": null
+      "notes": "(ESTRENO)"
     },
     {
       "id": "0f3411153d924d3fb7b2",
@@ -23494,34 +23327,11 @@
       "bookingUrl": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38490/105801",
       "sourceUrl": "https://zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
       "observedAt": "2026-12-18T09:54:55.010661+00:00",
-      "status": "verified"
-    },
-    {
-      "id": "e1978640e9cfb49abadc",
-      "movieId": "fa-385436",
-      "cinemaId": "zumzeig",
-      "startsAt": "2026-12-18T21:15:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": null,
-        "subtitles": null,
-        "label": "Doblada"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://zumzeigcine.coop/cinema/films/lejos-de-los-arboles/"
-      },
-      "bookingUrl": "https://zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0850/",
-      "observedAt": "2026-12-18T09:55:34.447218+00:00",
       "status": "verified",
-      "room": null
+      "sources": [
+        "https://zumzeigcine.coop/cinema/films/lejos-de-los-arboles/",
+        "https://www.sensacine.com/cines/cine/E0850/"
+      ]
     },
     {
       "id": "e4eda52f927ef9b3ad9c",
@@ -38824,8 +38634,8 @@
       "room": null
     },
     {
-      "id": "502c098e54b0c2b6a05d",
-      "movieId": "movie-d94eb35a74d8b4cf5a81",
+      "id": "58a1b68ac8c45bf8f761",
+      "movieId": "movie-3aaadaf29f2b015b90e3",
       "cinemaId": "zumzeig",
       "startsAt": "2026-12-20T19:00:00+01:00",
       "language": {
@@ -51192,8 +51002,8 @@
       ]
     },
     {
-      "id": "6f90fbc9136a787e53aa",
-      "movieId": "movie-d94eb35a74d8b4cf5a81",
+      "id": "c85c80aac0a6b2694845",
+      "movieId": "movie-3aaadaf29f2b015b90e3",
       "cinemaId": "zumzeig",
       "startsAt": "2026-12-22T17:15:00+01:00",
       "language": {
@@ -53606,15 +53416,15 @@
       ]
     },
     {
-      "id": "ae415b6dea1191f3baa1",
+      "id": "122b7a26faac3ad7598c",
       "movieId": "movie-54059de5386eea83a239",
       "cinemaId": "renoir-floridablanca",
       "startsAt": "2026-12-22T20:00:00+01:00",
       "language": {
-        "version": null,
-        "audio": null,
+        "version": "VO",
+        "audio": "es",
         "subtitles": null,
-        "label": "DIGITAL"
+        "label": "Original Castellano"
       },
       "formats": [
         "Digital"
@@ -53624,41 +53434,17 @@
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/placido-wilder-cinema/1098113/"
-      },
-      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/placido-wilder-cinema/1098113/",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/renoir-floridablanca-cines",
-      "observedAt": "2026-12-18T09:55:32.946359+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "f48aa7b951508e903cba",
-      "movieId": "movie-8ad327e0d1fd2f9e3548",
-      "cinemaId": "renoir-floridablanca",
-      "startsAt": "2026-12-22T20:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
         "url": "https://www.cinesrenoir.com/cine/renoir-floridablanca/precios-promociones/"
       },
-      "bookingUrl": null,
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/placido-wilder-cinema/1098113/",
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/placido-wilder-cinema/eventos/",
-      "observedAt": "2026-12-15T12:06:27.929000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-18T18:41:44.833896+01:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/placido-wilder-cinema/eventos/",
-        "https://www.filmaffinity.com/es/theater-showtimes.php?id=376"
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=376",
+        "https://www.publicine.net/cartelera-cine/barcelona/renoir-floridablanca-cines"
       ],
       "notes": "Wilder Cinema."
     },
@@ -56441,8 +56227,8 @@
       ]
     },
     {
-      "id": "24ec24d0a6ad977806e3",
-      "movieId": "movie-d94eb35a74d8b4cf5a81",
+      "id": "a6eb5bcd2750a1d3f874",
+      "movieId": "movie-3aaadaf29f2b015b90e3",
       "cinemaId": "zumzeig",
       "startsAt": "2026-12-23T12:00:00+01:00",
       "language": {
@@ -68317,13 +68103,13 @@
       ]
     },
     {
-      "id": "2e28da8e15f547709a02",
+      "id": "30b73ebcd9dbab6a6985",
       "movieId": "fa-757838",
       "cinemaId": "renoir-floridablanca",
       "startsAt": "2026-12-25T19:00:00+01:00",
       "language": {
         "version": "VO",
-        "audio": null,
+        "audio": "en",
         "subtitles": "es",
         "label": "Original subtitulada a Castellano"
       },
@@ -68336,13 +68122,14 @@
         "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/puedes-verlo-todo/1099202/"
       },
       "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/puedes-verlo-todo/1099202/",
-      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-25",
-      "observedAt": "2026-12-16T10:12:49.441000+00:00",
-      "status": "stale",
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/puedes-verlo-todo/",
+      "observedAt": "2026-12-18T18:41:44.833896+01:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-25",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=376",
-        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-25"
+        "https://www.cinesrenoir.com/pelicula/puedes-verlo-todo/"
       ]
     },
     {
@@ -69503,13 +69290,13 @@
       ]
     },
     {
-      "id": "fea1615fc2af09f61c8e",
+      "id": "709909c7f4dca08f29df",
       "movieId": "fa-757838",
       "cinemaId": "renoir-floridablanca",
       "startsAt": "2026-12-26T19:00:00+01:00",
       "language": {
         "version": "VO",
-        "audio": null,
+        "audio": "en",
         "subtitles": "es",
         "label": "Original subtitulada a Castellano"
       },
@@ -69522,13 +69309,14 @@
         "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/puedes-verlo-todo/1099203/"
       },
       "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/puedes-verlo-todo/1099203/",
-      "sourceUrl": "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-26",
-      "observedAt": "2026-12-16T10:12:47.814000+00:00",
-      "status": "stale",
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/puedes-verlo-todo/",
+      "observedAt": "2026-12-18T18:41:44.833896+01:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
+        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-26",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=376",
-        "https://www.cinesrenoir.com/cine/renoir-floridablanca/cartelera/?fecha=2026-12-26"
+        "https://www.cinesrenoir.com/pelicula/puedes-verlo-todo/"
       ]
     },
     {
@@ -74828,15 +74616,15 @@
       "room": "Sala Laya"
     },
     {
-      "id": "bb9be2ff53608578fc61",
+      "id": "61410d2906c9acee2016",
       "movieId": "movie-c34c95b49d532885706a",
       "cinemaId": "renoir-floridablanca",
       "startsAt": "2026-12-29T20:00:00+01:00",
       "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
+        "version": "VO",
+        "audio": "fr",
+        "subtitles": "es",
+        "label": "Original subtitulada a Castellano"
       },
       "formats": [],
       "price": {
@@ -74848,8 +74636,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/intocable-wilder-cinema/eventos/",
-      "observedAt": "2026-12-16T10:11:51.150000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-18T18:41:44.833896+01:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/intocable-wilder-cinema/eventos/",
@@ -81173,12 +80961,12 @@
     {
       "cinemaId": "malda",
       "status": "partial",
-      "sessions": 40,
+      "sessions": 39,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-18T10:54:33.329009+01:00",
       "sourceUrl": "https://www.cinemamalda.com/",
       "programmeStatus": "partial",
-      "verifiedSessions": 40,
+      "verifiedSessions": 39,
       "staleSessions": 0
     },
     {
@@ -81283,13 +81071,13 @@
     {
       "cinemaId": "renoir-floridablanca",
       "status": "partial",
-      "sessions": 173,
+      "sessions": 172,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-18T10:54:33.329009+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0581/",
       "programmeStatus": "partial",
-      "verifiedSessions": 169,
-      "staleSessions": 4
+      "verifiedSessions": 172,
+      "staleSessions": 0
     },
     {
       "cinemaId": "texas",
@@ -81349,12 +81137,12 @@
     {
       "cinemaId": "zumzeig",
       "status": "partial",
-      "sessions": 43,
+      "sessions": 41,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-18T10:54:33.329009+01:00",
       "sourceUrl": "https://zumzeigcine.coop/cinema/sessions/",
       "programmeStatus": "partial",
-      "verifiedSessions": 43,
+      "verifiedSessions": 41,
       "staleSessions": 0
     }
   ]
