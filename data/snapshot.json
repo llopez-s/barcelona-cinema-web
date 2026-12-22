@@ -10565,8 +10565,9 @@
           }
         }
       },
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
+      "sourceUrl": "https://www.moobycinemas.com/concierto-de-fin-de-ano-de-la-filarmonica-de-berlin-2026",
       "sources": [
+        "https://www.moobycinemas.com/concierto-de-fin-de-ano-de-la-filarmonica-de-berlin-2026",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=224"
       ],
@@ -10620,8 +10621,9 @@
           }
         }
       },
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
+      "sourceUrl": "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
       "sources": [
+        "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=224"
       ],
@@ -10675,8 +10677,9 @@
           }
         }
       },
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
+      "sourceUrl": "https://www.moobycinemas.com/the-royal-opera-tosca",
       "sources": [
+        "https://www.moobycinemas.com/the-royal-opera-tosca",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=224"
       ],
@@ -10730,8 +10733,9 @@
           }
         }
       },
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
+      "sourceUrl": "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
       "sources": [
+        "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=224"
       ],
@@ -12862,8 +12866,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:12.937000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:12.753000+00:00",
+      "status": "verified",
       "room": "Sala 07"
     },
     {
@@ -13862,8 +13866,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:32.026000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:56.910000+00:00",
+      "status": "verified",
       "room": "Sala 02"
     },
     {
@@ -13917,8 +13921,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:48.726000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:10.973000+00:00",
+      "status": "verified",
       "room": "Sala 04"
     },
     {
@@ -13999,8 +14003,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:35.616000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:57.450000+00:00",
+      "status": "verified",
       "room": "Sala 10"
     },
     {
@@ -14081,8 +14085,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:55.572000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:11.675000+00:00",
+      "status": "verified",
       "room": "Sala 02"
     },
     {
@@ -15623,8 +15627,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:55.572000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:11.675000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -16055,8 +16059,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:48.726000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:10.973000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -16112,8 +16116,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:55.572000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:11.675000+00:00",
+      "status": "verified",
       "room": "Sala 09"
     },
     {
@@ -16233,8 +16237,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:12.937000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:12.753000+00:00",
+      "status": "verified",
       "room": "Sala 08"
     },
     {
@@ -16692,8 +16696,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:51.245000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:58.518000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -16991,8 +16995,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:35.616000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:57.450000+00:00",
+      "status": "verified",
       "room": "Sala 08"
     },
     {
@@ -17046,8 +17050,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:55.572000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:11.675000+00:00",
+      "status": "verified",
       "room": "Sala 07"
     },
     {
@@ -17133,8 +17137,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:18.940000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:13.248000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -17366,8 +17370,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:56.019000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:59.002000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -17834,8 +17838,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:32.026000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:56.910000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -17916,8 +17920,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:55.572000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:11.675000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -18461,8 +18465,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:12.937000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:12.753000+00:00",
+      "status": "verified",
       "room": "Sala 07"
     },
     {
@@ -18884,8 +18888,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:18.940000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:13.248000+00:00",
+      "status": "verified",
       "room": "Sala 04"
     },
     {
@@ -18939,8 +18943,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:35.616000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:57.450000+00:00",
+      "status": "verified",
       "room": "Sala 10"
     },
     {
@@ -19219,8 +19223,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:55.572000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:11.675000+00:00",
+      "status": "verified",
       "room": "Sala 02"
     },
     {
@@ -19274,8 +19278,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:00.861000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:12.231000+00:00",
+      "status": "verified",
       "room": "Sala 06"
     },
     {
@@ -19373,14 +19377,12 @@
       "cinemaId": "cinesa-diagonal-mar",
       "startsAt": "2026-12-22T19:40:00+01:00",
       "language": {
-        "version": "VO",
+        "version": null,
         "audio": null,
-        "subtitles": "es",
-        "label": "DIGITAL"
+        "subtitles": null,
+        "label": "Idioma no publicado"
       },
-      "formats": [
-        "Digital"
-      ],
+      "formats": [],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -19389,11 +19391,13 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=032-59774"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=032-59774",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-diagonal-mar",
-      "observedAt": "2026-12-21T08:25:38.092805+00:00",
-      "status": "stale",
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-22T11:30:28.828Z",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-diagonal-mar"
       ]
     },
@@ -19857,8 +19861,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:55.572000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:11.675000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -19887,6 +19891,34 @@
       "observedAt": "2026-12-22T08:02:32.194979+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "5b437657de823547a948",
+      "movieId": "fa-766877",
+      "cinemaId": "mooby-bosque",
+      "startsAt": "2026-12-22T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/dune-parte-tres"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2026-12-22T11:25:58.006000+00:00",
+      "status": "verified",
+      "room": "Sala 08"
     },
     {
       "id": "efe29015723af9a8c2ac",
@@ -20135,8 +20167,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:35.616000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:57.450000+00:00",
+      "status": "verified",
       "room": "Sala 03"
     },
     {
@@ -20222,8 +20254,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:12.937000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:12.753000+00:00",
+      "status": "verified",
       "room": "Sala 02"
     },
     {
@@ -20306,6 +20338,34 @@
       "observedAt": "2026-12-22T08:02:38.913447+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "a6c92ae380f5314198b4",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "mooby-gran-sarria",
+      "startsAt": "2026-12-22T20:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "Digital",
+        "2D"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2026-12-22T11:26:13.248000+00:00",
+      "status": "verified",
+      "room": "Sala 02"
     },
     {
       "id": "fc2fea521b6c491c5db9",
@@ -20616,8 +20676,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:55.572000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:11.675000+00:00",
+      "status": "verified",
       "room": "Sala 06"
     },
     {
@@ -21260,8 +21320,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:32.026000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:56.910000+00:00",
+      "status": "verified",
       "room": "Sala 03"
     },
     {
@@ -21315,8 +21375,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:48.726000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:10.973000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -21426,8 +21486,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:55.572000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:11.675000+00:00",
+      "status": "verified",
       "room": "Sala 09"
     },
     {
@@ -21484,8 +21544,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:00.861000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:12.231000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -21539,8 +21599,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:51.245000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:58.518000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -21626,8 +21686,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:12.937000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:12.753000+00:00",
+      "status": "verified",
       "room": "Sala 08"
     },
     {
@@ -21768,8 +21828,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:18.940000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:13.248000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -21823,8 +21883,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:41.272000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:58.006000+00:00",
+      "status": "verified",
       "room": "Sala 09"
     },
     {
@@ -21905,8 +21965,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:56.019000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:59.002000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -22051,8 +22111,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:35.616000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:25:57.450000+00:00",
+      "status": "verified",
       "room": "Sala 08"
     },
     {
@@ -22440,8 +22500,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:09:55.572000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:11.675000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -26032,8 +26092,8 @@
       },
       "bookingUrl": "https://girona.admit-one.eu/?p=tickets&perfCode=40519&language=CAT",
       "sourceUrl": "https://www.cinemesgirona.cat/el-lago-de-los-cisnes-ballet-opera-de-paris-26-27",
-      "observedAt": "2026-12-16T09:19:10.045000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:28:16.573000+00:00",
+      "status": "verified",
       "sources": [
         "https://www.cinemesgirona.cat/el-lago-de-los-cisnes-ballet-opera-de-paris-26-27"
       ]
@@ -27605,8 +27665,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:01.319000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:14.348000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -31170,8 +31230,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:01.319000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:14.348000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -35730,8 +35790,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:01.704000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:14.902000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -37318,8 +37378,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-15T09:43:37.368000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:15.362000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -38881,8 +38941,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-15T09:43:37.368000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:15.362000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -41379,8 +41439,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:02.063000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:15.901000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -42938,8 +42998,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:02.063000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:15.901000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -45659,8 +45719,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:02.371000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:16.367000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -46958,8 +47018,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:02.371000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:16.367000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -49154,8 +49214,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:02.723000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:16.882000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -50423,8 +50483,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:02.723000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:16.882000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -51482,10 +51542,10 @@
       "cinemaId": "cinesa-diagonal-mar",
       "startsAt": "2026-12-29T12:45:00+01:00",
       "language": {
-        "version": null,
+        "version": "VO",
         "audio": null,
         "subtitles": null,
-        "label": "Idioma no publicado"
+        "label": "VO"
       },
       "formats": [],
       "price": {
@@ -51497,11 +51557,12 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-16T10:08:04.616000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:27:48.195Z",
+      "status": "verified",
       "room": "Sala 8",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
+        "https://www.cinesa.es/peliculas/bts-world-tour-arirang-in-jakarta-live-viewi/HO00003918/",
         "https://www.cinesa.es/peliculas/bts-world-tour-arirang-in-jakarta/HO00003918/"
       ]
     },
@@ -52721,8 +52782,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:03.028000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:17.212000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -53940,8 +54001,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:03.028000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:17.212000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -56272,8 +56333,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:03.366000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:17.630000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -57488,8 +57549,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:03.366000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-22T11:26:17.630000+00:00",
+      "status": "verified",
       "room": "Sala 01"
     },
     {
@@ -59331,7 +59392,9 @@
         "subtitles": null,
         "label": "Idioma no publicado"
       },
-      "formats": [],
+      "formats": [
+        "Digital"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -59340,10 +59403,14 @@
         "url": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68775&language=esp&theatre=28"
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68775&language=esp&theatre=28",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
-      "observedAt": "2026-11-05T08:03:04.287313+00:00",
-      "status": "stale",
-      "room": "SALA 03"
+      "sourceUrl": "https://www.moobycinemas.com/concierto-de-fin-de-ano-de-la-filarmonica-de-berlin-2026",
+      "observedAt": "2026-12-22T11:29:39.035Z",
+      "status": "verified",
+      "room": "SALA 03",
+      "sources": [
+        "https://www.moobycinemas.com/concierto-de-fin-de-ano-de-la-filarmonica-de-berlin-2026",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=223"
+      ]
     },
     {
       "id": "8218e59e6b278bee301b",
@@ -59356,7 +59423,9 @@
         "subtitles": null,
         "label": "Idioma no publicado"
       },
-      "formats": [],
+      "formats": [
+        "Digital"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -59365,10 +59434,14 @@
         "url": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139527&language=esp&theatre=27"
       },
       "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139527&language=esp&theatre=27",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=224",
-      "observedAt": "2026-11-05T08:03:00.068825+00:00",
-      "status": "stale",
-      "room": "SALA 01"
+      "sourceUrl": "https://www.moobycinemas.com/concierto-de-fin-de-ano-de-la-filarmonica-de-berlin-2026",
+      "observedAt": "2026-12-22T11:29:47.267Z",
+      "status": "verified",
+      "room": "SALA 01",
+      "sources": [
+        "https://www.moobycinemas.com/concierto-de-fin-de-ano-de-la-filarmonica-de-berlin-2026",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=224"
+      ]
     },
     {
       "id": "f5f78af86972c56dd748",
@@ -63798,9 +63871,12 @@
         "version": null,
         "audio": null,
         "subtitles": null,
-        "label": "The Royal Ballet"
+        "label": "Idioma no publicado"
       },
-      "formats": [],
+      "formats": [
+        "Digital",
+        "2D"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -63809,10 +63885,14 @@
         "url": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68774&language=esp&theatre=28"
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68774&language=esp&theatre=28",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
-      "observedAt": "2026-11-05T08:03:04.287313+00:00",
-      "status": "stale",
-      "room": "SALA 03"
+      "sourceUrl": "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
+      "observedAt": "2026-12-22T11:29:48.693Z",
+      "status": "verified",
+      "room": "SALA 03",
+      "sources": [
+        "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=223"
+      ]
     },
     {
       "id": "d97edd15ca2fc2e6a395",
@@ -63823,9 +63903,12 @@
         "version": null,
         "audio": null,
         "subtitles": null,
-        "label": "The Royal Ballet"
+        "label": "Idioma no publicado"
       },
-      "formats": [],
+      "formats": [
+        "Digital",
+        "2D"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -63834,10 +63917,14 @@
         "url": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139523&language=esp&theatre=27"
       },
       "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139523&language=esp&theatre=27",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=224",
-      "observedAt": "2026-11-05T08:03:00.068825+00:00",
-      "status": "stale",
-      "room": "SALA 01"
+      "sourceUrl": "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
+      "observedAt": "2026-12-22T11:29:56.899Z",
+      "status": "verified",
+      "room": "SALA 01",
+      "sources": [
+        "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=224"
+      ]
     },
     {
       "id": "90ac4287eb844ef3516f",
@@ -63845,12 +63932,14 @@
       "cinemaId": "mooby-aribau",
       "startsAt": "2027-05-05T20:00:00+02:00",
       "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
+        "version": "VO",
+        "audio": "it",
+        "subtitles": "es",
+        "label": "VOSE"
       },
-      "formats": [],
+      "formats": [
+        "Digital"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -63859,10 +63948,14 @@
         "url": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68772&language=esp&theatre=28"
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68772&language=esp&theatre=28",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
-      "observedAt": "2026-11-05T08:03:04.287313+00:00",
-      "status": "stale",
-      "room": "SALA 03"
+      "sourceUrl": "https://www.moobycinemas.com/the-royal-opera-tosca",
+      "observedAt": "2026-12-22T11:29:58.274Z",
+      "status": "verified",
+      "room": "SALA 03",
+      "sources": [
+        "https://www.moobycinemas.com/the-royal-opera-tosca",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=223"
+      ]
     },
     {
       "id": "25de8ee89a9689eb510d",
@@ -63870,12 +63963,14 @@
       "cinemaId": "mooby-bosque",
       "startsAt": "2027-05-05T20:00:00+02:00",
       "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
+        "version": "VO",
+        "audio": "it",
+        "subtitles": "es",
+        "label": "VOSE"
       },
-      "formats": [],
+      "formats": [
+        "Digital"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -63884,10 +63979,14 @@
         "url": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139525&language=esp&theatre=27"
       },
       "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139525&language=esp&theatre=27",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=224",
-      "observedAt": "2026-11-05T08:03:00.068825+00:00",
-      "status": "stale",
-      "room": "SALA 01"
+      "sourceUrl": "https://www.moobycinemas.com/the-royal-opera-tosca",
+      "observedAt": "2026-12-22T11:30:06.483Z",
+      "status": "verified",
+      "room": "SALA 01",
+      "sources": [
+        "https://www.moobycinemas.com/the-royal-opera-tosca",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=224"
+      ]
     },
     {
       "id": "432f25dd00d53535ea5b",
@@ -63898,9 +63997,11 @@
         "version": null,
         "audio": null,
         "subtitles": null,
-        "label": "The Royal Ballet"
+        "label": "Idioma no publicado"
       },
-      "formats": [],
+      "formats": [
+        "Digital"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -63909,10 +64010,14 @@
         "url": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68773&language=esp&theatre=28"
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68773&language=esp&theatre=28",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
-      "observedAt": "2026-11-05T08:03:04.287313+00:00",
-      "status": "stale",
-      "room": "SALA 03"
+      "sourceUrl": "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
+      "observedAt": "2026-12-22T11:30:07.523Z",
+      "status": "verified",
+      "room": "SALA 03",
+      "sources": [
+        "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=223"
+      ]
     },
     {
       "id": "2690686b647589ed3db6",
@@ -63923,9 +64028,11 @@
         "version": null,
         "audio": null,
         "subtitles": null,
-        "label": "The Royal Ballet"
+        "label": "Idioma no publicado"
       },
-      "formats": [],
+      "formats": [
+        "Digital"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -63934,10 +64041,14 @@
         "url": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139526&language=esp&theatre=27"
       },
       "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139526&language=esp&theatre=27",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=224",
-      "observedAt": "2026-11-05T08:03:00.068825+00:00",
-      "status": "stale",
-      "room": "SALA 01"
+      "sourceUrl": "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
+      "observedAt": "2026-12-22T11:30:15.674Z",
+      "status": "verified",
+      "room": "SALA 01",
+      "sources": [
+        "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=224"
+      ]
     }
   ],
   "events": [
@@ -64127,8 +64238,8 @@
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0382/",
       "programmeStatus": "partial",
-      "verifiedSessions": 257,
-      "staleSessions": 2
+      "verifiedSessions": 259,
+      "staleSessions": 0
     },
     {
       "cinemaId": "cinesa-maremagnum",
@@ -64171,8 +64282,8 @@
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0747/",
       "programmeStatus": "partial",
-      "verifiedSessions": 63,
-      "staleSessions": 6
+      "verifiedSessions": 64,
+      "staleSessions": 5
     },
     {
       "cinemaId": "lauren-universitat",
@@ -64226,8 +64337,8 @@
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0091/",
       "programmeStatus": "partial",
-      "verifiedSessions": 62,
-      "staleSessions": 10
+      "verifiedSessions": 72,
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-balmes",
@@ -64237,19 +64348,19 @@
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0808/",
       "programmeStatus": "partial",
-      "verifiedSessions": 126,
-      "staleSessions": 15
+      "verifiedSessions": 141,
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-bosque",
       "status": "partial",
-      "sessions": 70,
+      "sessions": 71,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0136/",
       "programmeStatus": "partial",
-      "verifiedSessions": 48,
-      "staleSessions": 22
+      "verifiedSessions": 71,
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-glories",
@@ -64259,19 +64370,19 @@
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0442/",
       "programmeStatus": "partial",
-      "verifiedSessions": 119,
-      "staleSessions": 8
+      "verifiedSessions": 126,
+      "staleSessions": 1
     },
     {
       "cinemaId": "mooby-gran-sarria",
       "status": "partial",
-      "sessions": 96,
+      "sessions": 97,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
       "programmeStatus": "partial",
-      "verifiedSessions": 88,
-      "staleSessions": 8
+      "verifiedSessions": 94,
+      "staleSessions": 3
     },
     {
       "cinemaId": "palau-balana",
