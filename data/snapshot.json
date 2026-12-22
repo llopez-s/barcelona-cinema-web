@@ -24272,11 +24272,9 @@
         "version": null,
         "audio": null,
         "subtitles": null,
-        "label": "DIGITAL"
+        "label": "Idioma no publicado"
       },
-      "formats": [
-        "Digital"
-      ],
+      "formats": [],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -24285,11 +24283,13 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=012-58536"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=012-58536",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-diagonal",
-      "observedAt": "2026-12-22T08:02:41.856263+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
+      "observedAt": "2026-12-22T11:45:22.341Z",
       "status": "verified",
       "room": "Sala 9",
       "sources": [
+        "https://www.cinesa.es/cines/diagonal/",
+        "https://www.cinesa.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/HO00003802/",
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-diagonal"
       ]
     },
@@ -31571,35 +31571,6 @@
       "status": "verified"
     },
     {
-      "id": "bdd5b1602548b1c0bde3",
-      "movieId": "fa-161937",
-      "cinemaId": "cinesa-diagonal",
-      "startsAt": "2026-12-23T21:20:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://web.cinesa.es/compra/butacas/?showtimeId=012-58519"
-      },
-      "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=012-58519",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-diagonal",
-      "observedAt": "2026-12-17T12:14:09.077103+00:00",
-      "status": "stale",
-      "room": "Sala 11",
-      "sources": [
-        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-diagonal",
-        "https://www.cinesa.es/cines/diagonal/"
-      ]
-    },
-    {
       "id": "9083b2cbe66987b32b62",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "mooby-arenas",
@@ -34108,34 +34079,6 @@
       ]
     },
     {
-      "id": "d7d4a16eebe6b951f289",
-      "movieId": "fa-766877",
-      "cinemaId": "girona",
-      "startsAt": "2026-12-24T16:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.cinemesgirona.cat/dune-parte-tres"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemesgirona.cat/dune-parte-tres",
-      "observedAt": "2026-12-16T09:19:05.791000+00:00",
-      "status": "stale",
-      "room": null,
-      "sources": [
-        "https://www.cinemesgirona.cat/dune-parte-tres"
-      ]
-    },
-    {
       "id": "f09581707e35824f8015",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "mooby-aribau",
@@ -34995,34 +34938,6 @@
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-diagonal-mar"
       ]
-    },
-    {
-      "id": "741f410c4a469aa42eb0",
-      "movieId": "fa-766877",
-      "cinemaId": "mooby-gran-sarria",
-      "startsAt": "2026-12-24T16:40:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "en",
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [
-        "Digital",
-        "2D"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/dune-parte-tres"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-15T12:05:13.711000+00:00",
-      "status": "stale",
-      "room": "Sala 05"
     },
     {
       "id": "68f72f01b6c124501bd3",
@@ -36741,34 +36656,6 @@
       ]
     },
     {
-      "id": "05bc34a38a33779298ef",
-      "movieId": "fa-766877",
-      "cinemaId": "girona",
-      "startsAt": "2026-12-24T18:45:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.cinemesgirona.cat/dune-parte-tres"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemesgirona.cat/dune-parte-tres",
-      "observedAt": "2026-12-16T09:19:05.791000+00:00",
-      "status": "stale",
-      "room": null,
-      "sources": [
-        "https://www.cinemesgirona.cat/dune-parte-tres"
-      ]
-    },
-    {
       "id": "4d213c0c578d1db64ba4",
       "movieId": "fa-812894",
       "cinemaId": "verdi",
@@ -37021,34 +36908,6 @@
       "observedAt": "2026-12-22T10:02:46.081000+00:00",
       "status": "verified",
       "room": null
-    },
-    {
-      "id": "4bdb99fbccbd7f0b302b",
-      "movieId": "fa-766877",
-      "cinemaId": "girona",
-      "startsAt": "2026-12-24T21:30:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.cinemesgirona.cat/dune-parte-tres"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemesgirona.cat/dune-parte-tres",
-      "observedAt": "2026-12-16T09:19:05.791000+00:00",
-      "status": "stale",
-      "room": null,
-      "sources": [
-        "https://www.cinemesgirona.cat/dune-parte-tres"
-      ]
     },
     {
       "id": "6cc8a5740dd6361f535c",
@@ -45159,34 +45018,6 @@
       "room": "Sala Chomón"
     },
     {
-      "id": "8fdffcd6c0564af6d085",
-      "movieId": "fa-757838",
-      "cinemaId": "girona",
-      "startsAt": "2026-12-27T17:00:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "VOSE (Anglès)"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.cinemesgirona.cat/puedes-verlo-todo"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemesgirona.cat/puedes-verlo-todo",
-      "observedAt": "2026-12-16T09:19:05.890000+00:00",
-      "status": "stale",
-      "room": null,
-      "sources": [
-        "https://www.cinemesgirona.cat/puedes-verlo-todo"
-      ]
-    },
-    {
       "id": "8ef08b2a7a78fc9008aa",
       "movieId": "fa-766877",
       "cinemaId": "girona",
@@ -45920,34 +45751,6 @@
       "observedAt": "2026-12-22T10:10:49.762000+00:00",
       "status": "verified",
       "room": "Sala 03"
-    },
-    {
-      "id": "7a89864f63e66d272152",
-      "movieId": "movie-e27045e70a7d46df3e0a",
-      "cinemaId": "mooby-gran-sarria",
-      "startsAt": "2026-12-27T18:25:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "en",
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [
-        "Digital",
-        "2D"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/vengadores-doomsday"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:20.399000+00:00",
-      "status": "stale",
-      "room": "Sala 04"
     },
     {
       "id": "31c7ec01136dc1d350c5",
@@ -49924,34 +49727,6 @@
       ]
     },
     {
-      "id": "236de7ce908c7c062fc6",
-      "movieId": "fa-385436",
-      "cinemaId": "girona",
-      "startsAt": "2026-12-28T19:30:00+01:00",
-      "language": {
-        "version": null,
-        "audio": "es",
-        "subtitles": null,
-        "label": "Castellano"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.cinemesgirona.cat/lejos-de-los-arboles"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemesgirona.cat/lejos-de-los-arboles",
-      "observedAt": "2026-12-16T09:19:08.272000+00:00",
-      "status": "stale",
-      "room": null,
-      "sources": [
-        "https://www.cinemesgirona.cat/lejos-de-los-arboles"
-      ]
-    },
-    {
       "id": "02d61805bf0878b2e8d8",
       "movieId": "movie-8712caa2c5b39883e5a5",
       "cinemaId": "cinesa-diagonal",
@@ -52983,34 +52758,6 @@
       "observedAt": "2026-12-22T10:10:50.419000+00:00",
       "status": "verified",
       "room": "Sala 03"
-    },
-    {
-      "id": "695cd2caeabbd1cdac14",
-      "movieId": "movie-e27045e70a7d46df3e0a",
-      "cinemaId": "mooby-gran-sarria",
-      "startsAt": "2026-12-29T18:25:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "en",
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [
-        "Digital",
-        "2D"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/vengadores-doomsday"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-16T10:10:21.107000+00:00",
-      "status": "stale",
-      "room": "Sala 04"
     },
     {
       "id": "17338a01184d158eb5a2",
@@ -59858,34 +59605,6 @@
       "room": "Sala 09"
     },
     {
-      "id": "1d4e443dff1338e50baf",
-      "movieId": "fa-766877",
-      "cinemaId": "mooby-glories",
-      "startsAt": "2026-12-31T18:20:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "en",
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [
-        "Digital",
-        "2D"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/dune-parte-tres"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-16T10:10:54.068000+00:00",
-      "status": "stale",
-      "room": "Sala 07"
-    },
-    {
       "id": "9ed33a29f89a2161c8fb",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "mooby-glories",
@@ -64222,13 +63941,13 @@
     {
       "cinemaId": "cinesa-diagonal",
       "status": "partial",
-      "sessions": 175,
+      "sessions": 174,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0381/",
       "programmeStatus": "partial",
       "verifiedSessions": 174,
-      "staleSessions": 1
+      "staleSessions": 0
     },
     {
       "cinemaId": "cinesa-diagonal-mar",
@@ -64277,13 +63996,13 @@
     {
       "cinemaId": "girona",
       "status": "partial",
-      "sessions": 69,
+      "sessions": 64,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0747/",
       "programmeStatus": "partial",
       "verifiedSessions": 64,
-      "staleSessions": 5
+      "staleSessions": 0
     },
     {
       "cinemaId": "lauren-universitat",
@@ -64365,24 +64084,24 @@
     {
       "cinemaId": "mooby-glories",
       "status": "partial",
-      "sessions": 127,
+      "sessions": 126,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0442/",
       "programmeStatus": "partial",
       "verifiedSessions": 126,
-      "staleSessions": 1
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-gran-sarria",
       "status": "partial",
-      "sessions": 97,
+      "sessions": 94,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-22T09:02:16.404036+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
       "programmeStatus": "partial",
       "verifiedSessions": 94,
-      "staleSessions": 3
+      "staleSessions": 0
     },
     {
       "cinemaId": "palau-balana",
