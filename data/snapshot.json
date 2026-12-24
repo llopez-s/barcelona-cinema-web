@@ -17867,33 +17867,6 @@
       ]
     },
     {
-      "id": "946d62c85cdfe065b395",
-      "movieId": "movie-7615fdbb713c696c2c9f",
-      "cinemaId": "verdi",
-      "startsAt": "2026-12-24T20:30:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": null,
-        "subtitles": null,
-        "label": "Doblada"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://verdibcn.admit-one.eu/seats/223947"
-      },
-      "bookingUrl": "https://verdibcn.admit-one.eu/seats/223947",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
-      "observedAt": "2026-12-24T08:03:03.589563+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
       "id": "ac51da656a644b825c63",
       "movieId": "movie-7615fdbb713c696c2c9f",
       "cinemaId": "verdi",
@@ -17901,7 +17874,7 @@
       "language": {
         "version": "VO",
         "audio": null,
-        "subtitles": null,
+        "subtitles": "en",
         "label": "V.O. SUB. INGLÉS"
       },
       "formats": [],
@@ -17914,8 +17887,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://barcelona.cines-verdi.com/el-ser-querido",
-      "observedAt": "2026-12-22T10:02:55.289000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-24T12:39:04.281000+00:00",
+      "status": "verified",
       "room": null
     },
     {
@@ -17948,56 +17921,6 @@
         "https://www.sensacine.com/cines/cine/E0608/",
         "https://barcelona.cines-verdi.com/meditar"
       ]
-    },
-    {
-      "id": "c99ca145d5eb535a3d98",
-      "movieId": "fa-812894",
-      "cinemaId": "verdi",
-      "startsAt": "2026-12-24T20:35:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "V.O. SUB. CASTELLÀ"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://barcelona.cines-verdi.com/fatherland"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://barcelona.cines-verdi.com/fatherland",
-      "observedAt": "2026-12-22T10:02:46.081000+00:00",
-      "status": "stale",
-      "room": null
-    },
-    {
-      "id": "6cc8a5740dd6361f535c",
-      "movieId": "fa-525057",
-      "cinemaId": "verdi",
-      "startsAt": "2026-12-24T22:45:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "V.O. SUB. CASTELLÀ"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://barcelona.cines-verdi.com/club-kid"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://barcelona.cines-verdi.com/club-kid",
-      "observedAt": "2026-12-22T10:02:45.834000+00:00",
-      "status": "stale",
-      "room": null
     },
     {
       "id": "876be5fb5d4c79d8a903",
@@ -20264,34 +20187,6 @@
       "observedAt": "2026-12-24T08:03:30.542965+00:00",
       "status": "verified",
       "room": null
-    },
-    {
-      "id": "c623d27321d54f403170",
-      "movieId": "movie-e27045e70a7d46df3e0a",
-      "cinemaId": "mooby-balmes",
-      "startsAt": "2026-12-25T20:00:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "en",
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [
-        "Digital",
-        "2D"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/vengadores-doomsday"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-22T11:00:38.729000+00:00",
-      "status": "stale",
-      "room": "Sala 07"
     },
     {
       "id": "02c964d1a3be82f40914",
@@ -28188,31 +28083,6 @@
       "status": "verified"
     },
     {
-      "id": "42e714785c92db78cc80",
-      "movieId": "movie-463fed8b3eca194c6f1e",
-      "cinemaId": "texas",
-      "startsAt": "2026-12-26T20:15:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "ja",
-        "subtitles": "ca",
-        "label": "/ VOSC",
-        "audioLabel": "JAPONÈS"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261226-0000"
-      },
-      "bookingUrl": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261226-0000",
-      "sourceUrl": "https://espaitexas.cat/pelicula/detectiu-conan-el-cas-especial-no30/",
-      "observedAt": "2026-12-23T07:58:25.303273+00:00",
-      "status": "stale"
-    },
-    {
       "id": "fa41a45edf48dcd8ec08",
       "movieId": "fa-812894",
       "cinemaId": "verdi",
@@ -34390,31 +34260,6 @@
       "sourceUrl": "https://espaitexas.cat/pelicula/detectiu-conan-el-cas-especial-no30/",
       "observedAt": "2026-12-24T08:03:06.137489+00:00",
       "status": "verified"
-    },
-    {
-      "id": "822beef6de2a8165d12f",
-      "movieId": "movie-463fed8b3eca194c6f1e",
-      "cinemaId": "texas",
-      "startsAt": "2026-12-27T18:00:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "ja",
-        "subtitles": "ca",
-        "label": "/ VOSC",
-        "audioLabel": "JAPONÈS"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261227-0000"
-      },
-      "bookingUrl": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261227-0000",
-      "sourceUrl": "https://espaitexas.cat/pelicula/detectiu-conan-el-cas-especial-no30/",
-      "observedAt": "2026-12-23T07:58:25.303273+00:00",
-      "status": "stale"
     },
     {
       "id": "153705918c70856b079e",
@@ -43165,31 +43010,6 @@
       "status": "verified"
     },
     {
-      "id": "2fed2ad2de03a8188d87",
-      "movieId": "movie-463fed8b3eca194c6f1e",
-      "cinemaId": "texas",
-      "startsAt": "2026-12-28T20:45:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "ja",
-        "subtitles": "ca",
-        "label": "/ VOSC",
-        "audioLabel": "JAPONÈS"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Consultar",
-        "url": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261228-2045"
-      },
-      "bookingUrl": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261228-2045",
-      "sourceUrl": "https://espaitexas.cat/pelicula/detectiu-conan-el-cas-especial-no30/",
-      "observedAt": "2026-12-23T07:58:25.303273+00:00",
-      "status": "stale"
-    },
-    {
       "id": "443fa3024bcd4379026c",
       "movieId": "movie-e27045e70a7d46df3e0a",
       "cinemaId": "cinesa-diagonal-mar",
@@ -45571,10 +45391,10 @@
       "cinemaId": "cinesa-diagonal-mar",
       "startsAt": "2026-12-29T12:45:00+01:00",
       "language": {
-        "version": "VO",
+        "version": null,
         "audio": null,
         "subtitles": null,
-        "label": "VO"
+        "label": "Idioma no publicado"
       },
       "formats": [],
       "price": {
@@ -45586,13 +45406,42 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-22T11:27:48.195Z",
-      "status": "stale",
+      "observedAt": "2026-12-24T12:40:34.382000+00:00",
+      "status": "verified",
       "room": "Sala 8",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
         "https://www.cinesa.es/peliculas/bts-world-tour-arirang-in-jakarta-live-viewi/HO00003918/",
         "https://www.cinesa.es/peliculas/bts-world-tour-arirang-in-jakarta/HO00003918/"
+      ]
+    },
+    {
+      "id": "3e72ab627111f196f06b",
+      "movieId": "movie-60f920efa37a6fa40790",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2026-12-29T12:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/diagonal-mar/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-24T12:40:34.382000+00:00",
+      "status": "verified",
+      "room": "Sala 6",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/",
+        "https://www.cinesa.es/peliculas/bts-world-tour-arirang-in-jakarta-live-viewi/HO00003918/"
       ]
     },
     {
@@ -49539,8 +49388,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinemesgirona.cat/jaleos",
-      "observedAt": "2026-12-22T10:04:25.726000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-24T12:38:47.797000+00:00",
+      "status": "verified",
       "room": null,
       "sources": [
         "https://www.cinemesgirona.cat/jaleos"
@@ -59464,34 +59313,6 @@
       "room": null
     },
     {
-      "id": "b40365d06ac9ecbb3527",
-      "movieId": "movie-e27045e70a7d46df3e0a",
-      "cinemaId": "mooby-glories",
-      "startsAt": "2026-12-31T15:30:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": "es",
-        "subtitles": null,
-        "label": "DOBLADA ESP"
-      },
-      "formats": [
-        "Digital",
-        "2D"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/vengadores-doomsday"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-22T11:01:06.166000+00:00",
-      "status": "stale",
-      "room": "Sala 01"
-    },
-    {
       "id": "92d8fc4c3d873e9bdfff",
       "movieId": "movie-5b125e0e2abe3f8d3bd4",
       "cinemaId": "phenomena",
@@ -60959,34 +60780,6 @@
       "room": "Sala 08"
     },
     {
-      "id": "ae237f2644f9c1a3059b",
-      "movieId": "fa-766877",
-      "cinemaId": "mooby-bosque",
-      "startsAt": "2026-12-31T18:00:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": "es",
-        "subtitles": null,
-        "label": "DOBLADA ESP"
-      },
-      "formats": [
-        "Digital",
-        "2D"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/dune-parte-tres"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-22T10:10:44.632000+00:00",
-      "status": "stale",
-      "room": "Sala 05"
-    },
-    {
       "id": "b01e76d6189b9443dd85",
       "movieId": "fa-766877",
       "cinemaId": "mooby-gran-sarria",
@@ -61364,34 +61157,6 @@
       "observedAt": "2026-12-24T12:11:59.578000+00:00",
       "status": "verified",
       "room": "Sala 05"
-    },
-    {
-      "id": "9ed33a29f89a2161c8fb",
-      "movieId": "movie-e27045e70a7d46df3e0a",
-      "cinemaId": "mooby-glories",
-      "startsAt": "2026-12-31T18:20:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": "es",
-        "subtitles": null,
-        "label": "DOBLADA ESP"
-      },
-      "formats": [
-        "Digital",
-        "2D"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/vengadores-doomsday"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-22T11:01:06.166000+00:00",
-      "status": "stale",
-      "room": "Sala 01"
     },
     {
       "id": "9d7aa5ab45f545daab06",
@@ -64222,8 +63987,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinemesgirona.cat/corredora",
-      "observedAt": "2026-12-22T10:04:17.964000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-24T12:38:48.182000+00:00",
+      "status": "verified",
       "room": null,
       "sources": [
         "https://www.cinemesgirona.cat/corredora"
@@ -65983,13 +65748,13 @@
     {
       "cinemaId": "cinesa-diagonal-mar",
       "status": "partial",
-      "sessions": 245,
+      "sessions": 246,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-24T09:03:02.206023+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0382/",
       "programmeStatus": "partial",
-      "verifiedSessions": 244,
-      "staleSessions": 1
+      "verifiedSessions": 246,
+      "staleSessions": 0
     },
     {
       "cinemaId": "cinesa-maremagnum",
@@ -66032,8 +65797,8 @@
       "checkedAt": "2026-12-24T09:03:02.206023+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0747/",
       "programmeStatus": "partial",
-      "verifiedSessions": 52,
-      "staleSessions": 2
+      "verifiedSessions": 54,
+      "staleSessions": 0
     },
     {
       "cinemaId": "lauren-universitat",
@@ -66093,35 +65858,35 @@
     {
       "cinemaId": "mooby-balmes",
       "status": "partial",
-      "sessions": 96,
+      "sessions": 95,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-24T09:03:02.206023+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0808/",
       "programmeStatus": "partial",
       "verifiedSessions": 95,
-      "staleSessions": 1
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-bosque",
       "status": "partial",
-      "sessions": 82,
+      "sessions": 81,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-24T09:03:02.206023+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0136/",
       "programmeStatus": "partial",
       "verifiedSessions": 81,
-      "staleSessions": 1
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-glories",
       "status": "partial",
-      "sessions": 94,
+      "sessions": 92,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-24T09:03:02.206023+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0442/",
       "programmeStatus": "partial",
       "verifiedSessions": 92,
-      "staleSessions": 2
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-gran-sarria",
@@ -66170,24 +65935,24 @@
     {
       "cinemaId": "texas",
       "status": "partial",
-      "sessions": 31,
+      "sessions": 28,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-24T09:03:02.206023+01:00",
       "sourceUrl": "https://espaitexas.cat/cartellera-cinema/",
       "programmeStatus": "partial",
       "verifiedSessions": 28,
-      "staleSessions": 3
+      "staleSessions": 0
     },
     {
       "cinemaId": "verdi",
       "status": "partial",
-      "sessions": 245,
+      "sessions": 242,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-24T09:03:02.206023+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
       "programmeStatus": "partial",
       "verifiedSessions": 242,
-      "staleSessions": 3
+      "staleSessions": 0
     },
     {
       "cinemaId": "yelmo-comedia",
