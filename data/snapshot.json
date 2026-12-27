@@ -12622,6 +12622,132 @@
           "status": "verified"
         }
       }
+    },
+    {
+      "id": "movie-aea758a21ba8743476ba",
+      "title": "Venecia infinitamente vanguardista",
+      "originalTitle": "Venice: Infinitely Avant-Garde",
+      "year": 2022,
+      "runtime": 90,
+      "ageRating": null,
+      "director": "Michele Mally",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://barcelona.cines-verdi.com/venecia-infinitamente-vanguardista",
+      "sources": [
+        "https://barcelona.cines-verdi.com/venecia-infinitamente-vanguardista"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/venecia-infinitamente-vanguardista",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        },
+        "year": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/venecia-infinitamente-vanguardista",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        },
+        "director": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/venecia-infinitamente-vanguardista",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        },
+        "originalTitle": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/venecia-infinitamente-vanguardista",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-8698f26147448205b920",
+      "title": "Le Corsaire (English National Ballet) - London Coliseum",
+      "originalTitle": "Le Corsaire (English National Ballet)",
+      "year": 2014,
+      "runtime": 100,
+      "ageRating": null,
+      "director": null,
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet",
+      "sources": [
+        "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        },
+        "year": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        },
+        "originalTitle": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-23f850db9decdbf6a464",
+      "title": "Sessió Teta: Violette: Cambiar el agua de las flores",
+      "originalTitle": "Changer l'eau des fleurs",
+      "year": 2026,
+      "runtime": 135,
+      "ageRating": null,
+      "director": "Jean-Pierre Jeunet",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://barcelona.cines-verdi.com/sessio-teta-violetta-cambiar-el-agua-de-las-flores",
+      "sources": [
+        "https://barcelona.cines-verdi.com/sessio-teta-violetta-cambiar-el-agua-de-las-flores"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/sessio-teta-violetta-cambiar-el-agua-de-las-flores",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        },
+        "year": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/sessio-teta-violetta-cambiar-el-agua-de-las-flores",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        },
+        "director": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/sessio-teta-violetta-cambiar-el-agua-de-las-flores",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        },
+        "originalTitle": {
+          "source": "Cinemes Verdi",
+          "url": "https://barcelona.cines-verdi.com/sessio-teta-violetta-cambiar-el-agua-de-las-flores",
+          "observedAt": "2026-12-27T15:15:39.426Z",
+          "status": "verified"
+        }
+      }
     }
   ],
   "cinemas": [
@@ -18133,13 +18259,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63979"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63979",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 12",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
       ]
     },
     {
@@ -18187,37 +18315,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63983"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63983",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
-    },
-    {
-      "id": "ebb7fe0f46a4bbf10db9",
-      "movieId": "movie-c8716fb623c7a95e827b",
-      "cinemaId": "cinesa-som",
-      "startsAt": "2026-12-27T16:40:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": null,
-        "subtitles": null,
-        "label": "Doblada"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.cinesa.es/compra/butacas/?showtimeId=017-63983"
-      },
-      "bookingUrl": "https://www.cinesa.es/compra/butacas/?showtimeId=017-63983",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0388/",
-      "observedAt": "2026-12-27T08:01:18.134948+00:00",
-      "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/detective-conan-el-caso-especial-n-30/HO00004037/"
+      ]
     },
     {
       "id": "ce9ed87ae5ff0bab0bc2",
@@ -18334,13 +18440,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64092"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64092",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 6",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
       ]
     },
     {
@@ -18423,13 +18531,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63993"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63993",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 7",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
       ]
     },
     {
@@ -18931,13 +19041,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63997"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63997",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 9",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/jumanji-mundo-abierto/HO00003807/"
       ]
     },
     {
@@ -19952,13 +20064,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64005"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64005",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 14",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
       ]
     },
     {
@@ -21462,13 +21576,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64013"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64013",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 11",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
       ]
     },
     {
@@ -21760,13 +21876,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64017"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64017",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 6",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/ano-cero-el-nacimiento-de-cristo/HO00004036/"
       ]
     },
     {
@@ -22277,13 +22395,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64025"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64025",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 12",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
       ]
     },
     {
@@ -22845,13 +22965,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64029"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64029",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 9",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/jumanji-mundo-abierto/HO00003807/"
       ]
     },
     {
@@ -23063,13 +23185,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64033"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64033",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 7",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
       ]
     },
     {
@@ -24365,13 +24489,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64041"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64041",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 14",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
       ]
     },
     {
@@ -24967,13 +25093,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64047"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64047",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 6",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/HO00003802/"
       ]
     },
     {
@@ -25566,13 +25694,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64055"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64055",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null,
+      "room": "Sala 11",
       "sources": [
         "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-        "https://www.sensacine.com/cines/cine/E0388/"
+        "https://www.sensacine.com/cines/cine/E0388/",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
       ]
     },
     {
@@ -27021,10 +27151,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63964"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63964",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 14",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
+      ]
     },
     {
       "id": "9cc45e559de9a7f41301",
@@ -27548,7 +27683,8 @@
         "label": "DIGITAL"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "XL"
       ],
       "price": {
         "amount": null,
@@ -27558,10 +27694,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63970"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63970",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 5 XL",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/charlie-el-superperro/HO00003998/"
+      ]
     },
     {
       "id": "2fba4d72c9357948d95c",
@@ -28269,10 +28410,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63976"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63976",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 16",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/hechizo-bienvenidos-a-hexe/HO00003803/"
+      ]
     },
     {
       "id": "c8368c598eb6bbb89116",
@@ -28377,10 +28523,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64065"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64065",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/ahora-los-suegros-son-ellos/HO00003932/"
+      ]
     },
     {
       "id": "3ec6ac2c3c3794f2aeb4",
@@ -28461,10 +28612,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63980"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63980",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 12",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
+      ]
     },
     {
       "id": "e70f6e34a157507a52b5",
@@ -28629,10 +28785,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63984"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63984",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 6",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/detective-conan-el-caso-especial-n-30/HO00004037/"
+      ]
     },
     {
       "id": "5813c1c5d1d09d62dd88",
@@ -28710,10 +28871,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63994"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63994",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 7",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "c6d40061d35c515e8531",
@@ -29042,10 +29208,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63998"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63998",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 9",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/jumanji-mundo-abierto/HO00003807/"
+      ]
     },
     {
       "id": "b9b22f712d433b33d3c4",
@@ -29819,10 +29990,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64006"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64006",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 14",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "f18637b1da6bb6783254",
@@ -30767,10 +30943,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64014"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64014",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "46c84a4cc5c9e1058e70",
@@ -30958,10 +31139,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64018"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64018",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 6",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/ano-cero-el-nacimiento-de-cristo/HO00004036/"
+      ]
     },
     {
       "id": "c53e1a5f096d9985574b",
@@ -31331,10 +31517,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64026"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64026",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 12",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
+      ]
     },
     {
       "id": "7feb405afea8d0292ffd",
@@ -31735,7 +31926,8 @@
       "room": null,
       "sources": [
         "https://espaitexas.cat/pelicula/salen-las-lobas/"
-      ]
+      ],
+      "notes": "Sessió especial de Silencio Cinema."
     },
     {
       "id": "365933aa95bab2d57c45",
@@ -31858,10 +32050,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64030"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64030",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 9",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/jumanji-mundo-abierto/HO00003807/"
+      ]
     },
     {
       "id": "5e93a130401d4e8bc547",
@@ -32040,10 +32237,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64034"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64034",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 7",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "0fce2127744abb4c198d",
@@ -32943,10 +33145,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64042"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64042",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 14",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "9e9e091e4000d8ecc5ab",
@@ -33459,10 +33666,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64056"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64056",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 6",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "2d09a698fcb1697bf5d2",
@@ -33568,10 +33780,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64048"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64048",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/HO00003802/"
+      ]
     },
     {
       "id": "591bf0e5c293894e60bd",
@@ -35377,10 +35594,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63965"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63965",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 14",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
+      ]
     },
     {
       "id": "e3fe02c34a135dffc911",
@@ -35876,7 +36098,8 @@
         "label": "DIGITAL"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "XL"
       ],
       "price": {
         "amount": null,
@@ -35886,10 +36109,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63971"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63971",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 5 XL",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/charlie-el-superperro/HO00003998/"
+      ]
     },
     {
       "id": "a6dde25787fb393d03a9",
@@ -36219,8 +36447,22 @@
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
-        "label": "Cinema Sènior: 2 € (tarifa condicionada; consultar requisitos). Precio general pendiente",
-        "url": "https://espaitexas.koobin.cat/ca/rose-vosc-20261229-1600"
+        "label": "Cinema Sènior: 2 € per a persones de 65 anys o més. Preu general pendent.",
+        "url": "https://espaitexas.cat/pelicula/rose/",
+        "category": "Cinema Sènior (65 anys o més)",
+        "conditions": "Cinema Sènior a 2 € per a persones de 65 anys o més, a taquilla o al web del cinema. Preu general pendent. Despeses de gestió de la compra en línia no confirmades per a aquesta oferta.",
+        "observedAt": "2026-12-27T08:00:56.706143+00:00",
+        "status": "verified",
+        "conditionalOffer": {
+          "amount": 2,
+          "currency": "EUR",
+          "category": "Cinema Sènior",
+          "minimumAge": 65,
+          "conditions": "Cinema Sènior a 2 € per a persones de 65 anys o més, a taquilla o al web del cinema.",
+          "conditionsUrl": "https://espaitexas.cat/torna-el-dimarts-senior/",
+          "sourceUrl": "https://espaitexas.cat/pelicula/rose/",
+          "observedAt": "2026-12-27T08:00:56.706143+00:00"
+        }
       },
       "bookingUrl": "https://espaitexas.koobin.cat/ca/rose-vosc-20261229-1600",
       "sourceUrl": "https://espaitexas.cat/pelicula/rose/",
@@ -36248,8 +36490,22 @@
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
-        "label": "Cinema Sènior: 2 € (tarifa condicionada; consultar requisitos). Precio general pendiente",
-        "url": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261229-1600"
+        "label": "Cinema Sènior: 2 € per a persones de 65 anys o més. Preu general pendent.",
+        "url": "https://espaitexas.cat/pelicula/la-invasio-dels-barbars/",
+        "category": "Cinema Sènior (65 anys o més)",
+        "conditions": "Cinema Sènior a 2 € per a persones de 65 anys o més, a taquilla o al web del cinema. Preu general pendent. Despeses de gestió de la compra en línia no confirmades per a aquesta oferta.",
+        "observedAt": "2026-12-27T08:00:59.210468+00:00",
+        "status": "verified",
+        "conditionalOffer": {
+          "amount": 2,
+          "currency": "EUR",
+          "category": "Cinema Sènior",
+          "minimumAge": 65,
+          "conditions": "Cinema Sènior a 2 € per a persones de 65 anys o més, a taquilla o al web del cinema.",
+          "conditionsUrl": "https://espaitexas.cat/torna-el-dimarts-senior/",
+          "sourceUrl": "https://espaitexas.cat/pelicula/la-invasio-dels-barbars/",
+          "observedAt": "2026-12-27T08:00:59.210468+00:00"
+        }
       },
       "bookingUrl": "https://espaitexas.koobin.cat/ca/la-invasio-dels-barbars-vo-20261229-1600",
       "sourceUrl": "https://espaitexas.cat/pelicula/la-invasio-dels-barbars/",
@@ -36588,10 +36844,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63977"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63977",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 16",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/hechizo-bienvenidos-a-hexe/HO00003803/"
+      ]
     },
     {
       "id": "d1520c50b967f89c96b6",
@@ -36696,10 +36957,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64066"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64066",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/ahora-los-suegros-son-ellos/HO00003932/"
+      ]
     },
     {
       "id": "b601542c25512f29aa3d",
@@ -36778,10 +37044,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63981"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63981",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 12",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
+      ]
     },
     {
       "id": "b98b9000de319ca1ef82",
@@ -36946,10 +37217,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64067"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64067",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 6",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/detective-conan-el-caso-especial-n-30/HO00004037/"
+      ]
     },
     {
       "id": "4fa59d0efcbae9d6c270",
@@ -37027,10 +37303,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63995"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63995",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 7",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "b14442f2a76de7fecbdf",
@@ -37367,10 +37648,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63999"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63999",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 9",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/jumanji-mundo-abierto/HO00003807/"
+      ]
     },
     {
       "id": "60ee9eed9ca4a940cae6",
@@ -37494,10 +37780,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63769"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63769",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 8",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/puedes-verlo-todo/HO00003965/"
+      ]
     },
     {
       "id": "2afdec92255f7419aa78",
@@ -37596,8 +37887,22 @@
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
-        "label": "Cinema Sènior: 2 € (tarifa condicionada; consultar requisitos). Precio general pendiente",
-        "url": "https://espaitexas.koobin.cat/ca/la-bola-negra-vosc-20261229-1745"
+        "label": "Cinema Sènior: 2 € per a persones de 65 anys o més. Preu general pendent.",
+        "url": "https://espaitexas.cat/pelicula/la-bola-negra/",
+        "category": "Cinema Sènior (65 anys o més)",
+        "conditions": "Cinema Sènior a 2 € per a persones de 65 anys o més, a taquilla o al web del cinema. Preu general pendent. Despeses de gestió de la compra en línia no confirmades per a aquesta oferta.",
+        "observedAt": "2026-12-27T08:00:54.336629+00:00",
+        "status": "verified",
+        "conditionalOffer": {
+          "amount": 2,
+          "currency": "EUR",
+          "category": "Cinema Sènior",
+          "minimumAge": 65,
+          "conditions": "Cinema Sènior a 2 € per a persones de 65 anys o més, a taquilla o al web del cinema.",
+          "conditionsUrl": "https://espaitexas.cat/torna-el-dimarts-senior/",
+          "sourceUrl": "https://espaitexas.cat/pelicula/la-bola-negra/",
+          "observedAt": "2026-12-27T08:00:54.336629+00:00"
+        }
       },
       "bookingUrl": "https://espaitexas.koobin.cat/ca/la-bola-negra-vosc-20261229-1745",
       "sourceUrl": "https://espaitexas.cat/pelicula/la-bola-negra/",
@@ -38196,10 +38501,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64007"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64007",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 14",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "c0448ee1662f258d8824",
@@ -39094,10 +39404,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64015"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64015",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "3aafadfa98a358dc19a9",
@@ -39285,10 +39600,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64019"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64019",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 6",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/ano-cero-el-nacimiento-de-cristo/HO00004036/"
+      ]
     },
     {
       "id": "85a98719355fd51c8cca",
@@ -39622,10 +39942,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64027"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64027",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 12",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
+      ]
     },
     {
       "id": "b54f89700002db7c01f7",
@@ -39809,8 +40134,22 @@
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
-        "label": "Cinema Sènior: 2 € (tarifa condicionada; consultar requisitos). Precio general pendiente",
-        "url": "https://espaitexas.koobin.cat/ca/sanguine-vosc-20261229-2000"
+        "label": "Cinema Sènior: 2 € per a persones de 65 anys o més. Preu general pendent.",
+        "url": "https://espaitexas.cat/pelicula/sanguine/",
+        "category": "Cinema Sènior (65 anys o més)",
+        "conditions": "Cinema Sènior a 2 € per a persones de 65 anys o més, a taquilla o al web del cinema. Preu general pendent. Despeses de gestió de la compra en línia no confirmades per a aquesta oferta.",
+        "observedAt": "2026-12-27T08:00:57.962103+00:00",
+        "status": "verified",
+        "conditionalOffer": {
+          "amount": 2,
+          "currency": "EUR",
+          "category": "Cinema Sènior",
+          "minimumAge": 65,
+          "conditions": "Cinema Sènior a 2 € per a persones de 65 anys o més, a taquilla o al web del cinema.",
+          "conditionsUrl": "https://espaitexas.cat/torna-el-dimarts-senior/",
+          "sourceUrl": "https://espaitexas.cat/pelicula/sanguine/",
+          "observedAt": "2026-12-27T08:00:57.962103+00:00"
+        }
       },
       "bookingUrl": "https://espaitexas.koobin.cat/ca/sanguine-vosc-20261229-2000",
       "sourceUrl": "https://espaitexas.cat/pelicula/sanguine/",
@@ -40126,10 +40465,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64031"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64031",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 9",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/jumanji-mundo-abierto/HO00003807/"
+      ]
     },
     {
       "id": "5cdbdebefb6567a23490",
@@ -40280,10 +40624,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64035"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64035",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 7",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "e8a894d0daa142cbf286",
@@ -40556,8 +40905,22 @@
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
-        "label": "Cinema Sènior: 2 € (tarifa condicionada; consultar requisitos). Precio general pendiente",
-        "url": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261229-2045"
+        "label": "Cinema Sènior: 2 € per a persones de 65 anys o més. Preu general pendent.",
+        "url": "https://espaitexas.cat/pelicula/detectiu-conan-el-cas-especial-no30/",
+        "category": "Cinema Sènior (65 anys o més)",
+        "conditions": "Cinema Sènior a 2 € per a persones de 65 anys o més, a taquilla o al web del cinema. Preu general pendent. Despeses de gestió de la compra en línia no confirmades per a aquesta oferta.",
+        "observedAt": "2026-12-27T08:00:55.545770+00:00",
+        "status": "verified",
+        "conditionalOffer": {
+          "amount": 2,
+          "currency": "EUR",
+          "category": "Cinema Sènior",
+          "minimumAge": 65,
+          "conditions": "Cinema Sènior a 2 € per a persones de 65 anys o més, a taquilla o al web del cinema.",
+          "conditionsUrl": "https://espaitexas.cat/torna-el-dimarts-senior/",
+          "sourceUrl": "https://espaitexas.cat/pelicula/detectiu-conan-el-cas-especial-no30/",
+          "observedAt": "2026-12-27T08:00:55.545770+00:00"
+        }
       },
       "bookingUrl": "https://espaitexas.koobin.cat/ca/detectiu-conan-el-cas-especial-numero-30-dob.-cat-20261229-2045",
       "sourceUrl": "https://espaitexas.cat/pelicula/detectiu-conan-el-cas-especial-no30/",
@@ -41245,10 +41608,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63781"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63781",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 8",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/puedes-verlo-todo/HO00003965/"
+      ]
     },
     {
       "id": "332064fe6d6de3a59595",
@@ -41270,10 +41638,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64043"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64043",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 14",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "9d52a7be54ca757f5a88",
@@ -41764,10 +42137,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64062"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64062",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 6",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "4b7daae786000236d974",
@@ -41898,10 +42276,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64061"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64061",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/HO00003802/"
+      ]
     },
     {
       "id": "3845afb2e17b7c8881bb",
@@ -43760,10 +44143,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63966"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63966",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 14",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/"
+      ]
     },
     {
       "id": "c238c5e1179313800f00",
@@ -44324,7 +44712,8 @@
         "label": "DIGITAL"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "XL"
       ],
       "price": {
         "amount": null,
@@ -44334,10 +44723,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63972"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63972",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 5 XL",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/charlie-el-superperro/HO00003998/"
+      ]
     },
     {
       "id": "735a0d4cd48a5ea04c8d",
@@ -45065,10 +45459,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63978"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63978",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 16",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/hechizo-bienvenidos-a-hexe/HO00003803/"
+      ]
     },
     {
       "id": "27cf3db9bdd83a0d6b6e",
@@ -45173,10 +45572,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64068"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64068",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/ahora-los-suegros-son-ellos/HO00003932/"
+      ]
     },
     {
       "id": "7e92d593f95e35afcd8b",
@@ -45257,10 +45661,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63982"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63982",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 12",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
+      ]
     },
     {
       "id": "f697e262254bad48b0af",
@@ -45397,10 +45806,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64069"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64069",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 6",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/detective-conan-el-caso-especial-n-30/HO00004037/"
+      ]
     },
     {
       "id": "4424bf15fb2db91d3d7e",
@@ -45478,10 +45892,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63996"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63996",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 7",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "07b64da8f6a79bd8695d",
@@ -45861,10 +46280,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64000"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64000",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 9",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/jumanji-mundo-abierto/HO00003807/"
+      ]
     },
     {
       "id": "3b0e9604db49b1765452",
@@ -45961,10 +46385,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63782"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63782",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 8",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/puedes-verlo-todo/HO00003965/"
+      ]
     },
     {
       "id": "4b4724c9b7f36bec69a9",
@@ -46663,10 +47092,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64008"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64008",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 14",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "63f255f3d519f75f9285",
@@ -47586,10 +48020,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64016"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64016",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "7739e86019efecca0c93",
@@ -47814,10 +48253,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64020"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64020",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 6",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/ano-cero-el-nacimiento-de-cristo/HO00004036/"
+      ]
     },
     {
       "id": "d0e3b1c61199c9e0b930",
@@ -48177,10 +48621,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64028"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64028",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 12",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
+      ]
     },
     {
       "id": "ead8de93d9c0b3b01b37",
@@ -48680,10 +49129,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64032"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64032",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 9",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/jumanji-mundo-abierto/HO00003807/"
+      ]
     },
     {
       "id": "6bb79365c87a88d70c0d",
@@ -48862,10 +49316,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64036"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64036",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 7",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "b4199d767dfb24efadf3",
@@ -49765,10 +50224,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63770"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63770",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 8",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/puedes-verlo-todo/HO00003965/"
+      ]
     },
     {
       "id": "4a6143f6892156e47e90",
@@ -49790,10 +50254,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64044"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64044",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 14",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "506d3b7cee6c57e6d080",
@@ -50332,10 +50801,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64064"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64064",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 6",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "18e0862f24509e827da3",
@@ -50441,10 +50915,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64063"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64063",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/HO00003802/"
+      ]
     },
     {
       "id": "23f110f06148b652db9e",
@@ -52101,10 +52580,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64076"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64076",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 12",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
+      ]
     },
     {
       "id": "5f0f4fdfba2056b20dc4",
@@ -52264,10 +52748,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64077"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64077",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 9",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/puedes-verlo-todo/HO00003965/"
+      ]
     },
     {
       "id": "7a0f8728948873e646fc",
@@ -53144,10 +53633,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64075"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64075",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
+      ]
     },
     {
       "id": "233a34fb74de1661a8ec",
@@ -53250,10 +53744,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64078"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64078",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 14",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/hechizo-bienvenidos-a-hexe/HO00003803/"
+      ]
     },
     {
       "id": "f6043220886ae5645ad0",
@@ -53413,10 +53912,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64072"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64072",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 7",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "7bbe2a8d85d42ac619dd",
@@ -53639,10 +54143,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64074"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64074",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 8",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/jumanji-mundo-abierto/HO00003807/"
+      ]
     },
     {
       "id": "96fb66c325715ffee5db",
@@ -53746,10 +54255,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64073"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64073",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 16",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "29ce1ac16b5c0c31568c",
@@ -54018,10 +54532,47 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64070"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64070",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 10",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/jumanji-mundo-abierto/HO00003807/"
+      ]
+    },
+    {
+      "id": "662274ae8bb8f75c2533",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2026-12-31T17:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "DIGITAL"
+      },
+      "formats": [
+        "Digital"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64071"
+      },
+      "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64071",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/"
+      ]
     },
     {
       "id": "45b7b90112de945ac475",
@@ -54073,33 +54624,6 @@
       "bookingUrl": null,
       "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
       "observedAt": "2026-12-27T08:01:00.077518+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "662274ae8bb8f75c2533",
-      "movieId": "movie-e27045e70a7d46df3e0a",
-      "cinemaId": "cinesa-som",
-      "startsAt": "2026-12-31T17:30:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "DIGITAL"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64071"
-      },
-      "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64071",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
       "status": "verified",
       "room": null
     },
@@ -54273,10 +54797,15 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64079"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64079",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2026-12-27T08:01:19.103709+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286Z",
       "status": "verified",
-      "room": null
+      "room": "Sala 6",
+      "sources": [
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/ano-cero-el-nacimiento-de-cristo/HO00004036/"
+      ]
     },
     {
       "id": "df3b3ca3395c950334b3",
@@ -55316,6 +55845,35 @@
       ]
     },
     {
+      "id": "1d0921adeea654c9a931",
+      "movieId": "movie-73df89b0a6ab22ed5153",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-01T15:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 16",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
+      ]
+    },
+    {
       "id": "5975e235e7e26aefdc9a",
       "movieId": "fa-766877",
       "cinemaId": "phenomena",
@@ -55433,6 +55991,35 @@
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
         "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/"
+      ]
+    },
+    {
+      "id": "eca16831d10f1de0e8d2",
+      "movieId": "movie-73df89b0a6ab22ed5153",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-01T18:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 16",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
       ]
     },
     {
@@ -55854,6 +56441,35 @@
       ]
     },
     {
+      "id": "e0c33f91621d079a77f4",
+      "movieId": "movie-73df89b0a6ab22ed5153",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-02T15:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 16",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
+      ]
+    },
+    {
       "id": "5db89842e2b308ae9a99",
       "movieId": "movie-2a906cf99d84262de935",
       "cinemaId": "zumzeig",
@@ -55991,6 +56607,35 @@
       "sourceUrl": "https://zumzeigcine.coop/cinema/films/sucedera-esta-noche/",
       "observedAt": "2026-12-27T08:01:03.130095+00:00",
       "status": "verified"
+    },
+    {
+      "id": "0c4455a05e88d1994cb2",
+      "movieId": "movie-73df89b0a6ab22ed5153",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-02T18:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 16",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
+      ]
     },
     {
       "id": "0196d9efd009f0a6bc18",
@@ -56381,6 +57026,35 @@
       ]
     },
     {
+      "id": "82dd595b9776b1894347",
+      "movieId": "movie-73df89b0a6ab22ed5153",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-03T15:45:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 16",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
+      ]
+    },
+    {
       "id": "0b1f983721cd51778b21",
       "movieId": "movie-2a906cf99d84262de935",
       "cinemaId": "zumzeig",
@@ -56465,6 +57139,35 @@
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/"
+      ]
+    },
+    {
+      "id": "f0512bf63632f3caf71a",
+      "movieId": "movie-73df89b0a6ab22ed5153",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-03T18:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 16",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
       ]
     },
     {
@@ -58199,6 +58902,35 @@
       "room": null
     },
     {
+      "id": "0bad501e45232a9ad790",
+      "movieId": "movie-63bc445d7db4915983e3",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-08T16:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      ]
+    },
+    {
       "id": "4761194ba9963b7be5cb",
       "movieId": "movie-cad6bee35fbf239b6e92",
       "cinemaId": "filmoteca",
@@ -58305,6 +59037,35 @@
       "observedAt": "2026-12-27T08:01:00.077518+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "f08e75a90d21aff7b9ef",
+      "movieId": "movie-63bc445d7db4915983e3",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-08T19:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      ]
     },
     {
       "id": "fa345002da5b5da71575",
@@ -58414,8 +59175,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-24T12:21:18.094000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:15:27.286Z",
+      "status": "verified",
       "room": "Sala 11",
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
@@ -58498,6 +59259,35 @@
       "observedAt": "2026-12-27T08:01:00.077518+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "1c0a33cbffc56e6131c4",
+      "movieId": "movie-63bc445d7db4915983e3",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-08T22:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      ]
     },
     {
       "id": "75d214687c21a14df9ea",
@@ -58587,6 +59377,35 @@
       "observedAt": "2026-12-27T08:01:00.077518+00:00",
       "status": "verified",
       "room": null
+    },
+    {
+      "id": "950f3422d87b175d7ac1",
+      "movieId": "movie-63bc445d7db4915983e3",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-09T16:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      ]
     },
     {
       "id": "4d26276611f8faed7807",
@@ -58694,6 +59513,35 @@
       "room": null
     },
     {
+      "id": "9882d781a3d59bfe1f2c",
+      "movieId": "movie-63bc445d7db4915983e3",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-09T19:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      ]
+    },
+    {
       "id": "41a958d1ece8b4b9dba9",
       "movieId": "movie-aaf2bea9e4ef545e98a4",
       "cinemaId": "filmoteca",
@@ -58741,8 +59589,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-24T12:21:20.017000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:15:27.286Z",
+      "status": "verified",
       "room": "Sala 11",
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
@@ -58829,6 +59677,35 @@
       "sourceUrl": "https://zumzeigcine.coop/cinema/calendari/",
       "observedAt": "2026-12-27T08:01:19.663102+00:00",
       "status": "verified"
+    },
+    {
+      "id": "2c9f1d6231a0308d834f",
+      "movieId": "movie-63bc445d7db4915983e3",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-09T22:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      ]
     },
     {
       "id": "a2b15eb0925398fd3830",
@@ -58947,6 +59824,35 @@
       "status": "verified"
     },
     {
+      "id": "2ddda6d81380936e2a33",
+      "movieId": "movie-63bc445d7db4915983e3",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-10T16:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      ]
+    },
+    {
       "id": "b4cc327ca0638d0bb141",
       "movieId": "movie-779b60f3e6d200685d60",
       "cinemaId": "zumzeig",
@@ -59052,6 +59958,35 @@
       "status": "verified"
     },
     {
+      "id": "4fe1c2433b50e9cc28b1",
+      "movieId": "movie-63bc445d7db4915983e3",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-10T19:20:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      ]
+    },
+    {
       "id": "6c9462f07ca37fd43c6c",
       "movieId": "movie-5756b360484454e71526",
       "cinemaId": "cinesa-som",
@@ -59072,8 +60007,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-24T12:21:21.930000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:15:27.286Z",
+      "status": "verified",
       "room": "Sala 11",
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
@@ -59160,6 +60095,35 @@
       "sourceUrl": "https://phenomena-experience.com/index?pag=cartelera",
       "observedAt": "2026-12-27T08:00:54.471586+00:00",
       "status": "verified"
+    },
+    {
+      "id": "9b956cc908103c547437",
+      "movieId": "movie-63bc445d7db4915983e3",
+      "cinemaId": "cinesa-som",
+      "startsAt": "2027-01-10T22:15:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2026-12-27T15:15:27.286000+00:00",
+      "status": "verified",
+      "room": "Sala 15",
+      "sources": [
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.cinesa.es/peliculas/licantropo/HO00004052/"
+      ]
     },
     {
       "id": "634dc5b65299b5837411",
@@ -59345,8 +60309,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-24T12:21:30.350000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:15:27.286Z",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
@@ -59791,6 +60755,32 @@
       "room": null
     },
     {
+      "id": "27c794804f2bad90b979",
+      "movieId": "movie-aea758a21ba8743476ba",
+      "cinemaId": "verdi",
+      "startsAt": "2027-01-13T11:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "it",
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLANO"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/venecia-infinitamente-vanguardista"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/venecia-infinitamente-vanguardista",
+      "observedAt": "2026-12-27T15:15:39.426000+00:00",
+      "status": "verified",
+      "room": null,
+      "notes": "Dimecres Cultural."
+    },
+    {
       "id": "700b835128f539d45597",
       "movieId": "movie-63bc445d7db4915983e3",
       "cinemaId": "phenomena",
@@ -59899,6 +60889,32 @@
       "sourceUrl": "https://phenomena-experience.com/index?pag=cartelera",
       "observedAt": "2026-12-27T08:00:54.471586+00:00",
       "status": "verified"
+    },
+    {
+      "id": "09a1d0ca082c15567ff0",
+      "movieId": "movie-aea758a21ba8743476ba",
+      "cinemaId": "verdi",
+      "startsAt": "2027-01-13T18:15:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "it",
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLANO"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/venecia-infinitamente-vanguardista"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/venecia-infinitamente-vanguardista",
+      "observedAt": "2026-12-27T15:15:39.426000+00:00",
+      "status": "verified",
+      "room": null,
+      "notes": "Dimecres Cultural."
     },
     {
       "id": "3256a2c6489e33558730",
@@ -60418,6 +61434,32 @@
       "room": null
     },
     {
+      "id": "ea4139b334ac57839b66",
+      "movieId": "movie-8698f26147448205b920",
+      "cinemaId": "verdi",
+      "startsAt": "2027-01-17T11:30:00+01:00",
+      "language": {
+        "version": null,
+        "audio": null,
+        "subtitles": null,
+        "label": "Idioma no publicado"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet",
+      "observedAt": "2026-12-27T15:15:39.426000+00:00",
+      "status": "verified",
+      "room": null,
+      "notes": "Matins d’Òpera i Ballet · English National Ballet."
+    },
+    {
       "id": "5ad21f36c2e3276ecc77",
       "movieId": "movie-9dcb9ac28266688003eb",
       "cinemaId": "girona",
@@ -60720,6 +61762,32 @@
         "https://www.cinesrenoir.com/pelicula/leaving-las-vegas-wilder-cinema/eventos/"
       ],
       "notes": "Wilder Cinema."
+    },
+    {
+      "id": "bf1256cb6e2cc3697149",
+      "movieId": "movie-23f850db9decdbf6a464",
+      "cinemaId": "verdi",
+      "startsAt": "2027-01-31T11:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "fr",
+        "subtitles": "es",
+        "label": "V.O. SUB. CASTELLANO"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://barcelona.cines-verdi.com/sessio-teta-violetta-cambiar-el-agua-de-las-flores"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://barcelona.cines-verdi.com/sessio-teta-violetta-cambiar-el-agua-de-las-flores",
+      "observedAt": "2026-12-27T15:15:39.426000+00:00",
+      "status": "verified",
+      "room": null,
+      "notes": "Sessió Teta."
     },
     {
       "id": "40d04e84b4f52fffd149",
@@ -61084,6 +62152,21 @@
       "status": "verified"
     },
     {
+      "id": "1c109448ddecfaac79e3",
+      "title": "Salen las lobas · Silencio Cinema",
+      "type": "special-screening",
+      "cinemaId": "texas",
+      "startsAt": "2026-12-28T20:15:00+01:00",
+      "endDate": null,
+      "description": "Sessió especial de Silencio Cinema als Cinemes Texas el dilluns 28 de desembre a les 20.15 h.",
+      "url": "https://espaitexas.cat/pelicula/salen-las-lobas/",
+      "venues": [
+        "Espai Texas — Cinemes Texas"
+      ],
+      "observedAt": "2026-12-27T08:01:00.391783+00:00",
+      "status": "verified"
+    },
+    {
       "id": "4f69b3967a227d4ff617",
       "title": "HOMENAJE A GENEVIÈVE BUJOLD: FASCINACIÓN",
       "type": "special-screening",
@@ -61117,6 +62200,36 @@
       "description": "Amb una introducció al llibre homònim, editat per Edicions Cuc, i una presentació a càrrec del director i de les editores.",
       "url": "https://zumzeigcine.coop/cinema/films/pedra-patria/",
       "observedAt": "2026-12-27T08:01:11.938805+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "c59654fbaa9dedddb5de",
+      "title": "Le Corsaire · English National Ballet",
+      "type": "concert",
+      "cinemaId": "verdi",
+      "startsAt": "2027-01-17T11:30:00+01:00",
+      "endDate": null,
+      "description": "Projecció del ballet de l’English National Ballet al London Coliseum dins de Matins d’Òpera i Ballet.",
+      "url": "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet",
+      "venues": [
+        "Cinemes Verdi + Verdi Park"
+      ],
+      "observedAt": "2026-12-27T15:15:39.426000+00:00",
+      "status": "verified"
+    },
+    {
+      "id": "6887956aab27246f8316",
+      "title": "Sessió Teta: Violette: Cambiar el agua de las flores",
+      "type": "baby-friendly",
+      "cinemaId": "verdi",
+      "startsAt": "2027-01-31T11:30:00+01:00",
+      "endDate": null,
+      "description": "Sessió Teta de Violette: Cambiar el agua de las flores en versió original subtitulada al castellà.",
+      "url": "https://barcelona.cines-verdi.com/sessio-teta-violetta-cambiar-el-agua-de-las-flores",
+      "venues": [
+        "Cinemes Verdi + Verdi Park"
+      ],
+      "observedAt": "2026-12-27T15:15:39.426000+00:00",
       "status": "verified"
     },
     {
@@ -61212,13 +62325,13 @@
     {
       "cinemaId": "cinesa-som",
       "status": "partial",
-      "sessions": 149,
+      "sessions": 163,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-27T09:00:49.986801+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0388/",
       "programmeStatus": "partial",
-      "verifiedSessions": 145,
-      "staleSessions": 4
+      "verifiedSessions": 163,
+      "staleSessions": 0
     },
     {
       "cinemaId": "filmoteca",
@@ -61388,12 +62501,12 @@
     {
       "cinemaId": "verdi",
       "status": "partial",
-      "sessions": 175,
+      "sessions": 179,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-27T09:00:49.986801+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
       "programmeStatus": "partial",
-      "verifiedSessions": 175,
+      "verifiedSessions": 179,
       "staleSessions": 0
     },
     {
