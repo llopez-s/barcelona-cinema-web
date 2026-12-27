@@ -7348,7 +7348,8 @@
       },
       "sourceUrl": "https://www.publicine.net/pelicula/3879/intocable",
       "sources": [
-        "https://www.publicine.net/pelicula/3879/intocable"
+        "https://www.publicine.net/pelicula/3879/intocable",
+        "https://www.cinesrenoir.com/pelicula/intocable-wilder-cinema/eventos/"
       ],
       "filmaffinityId": "217719",
       "imdbId": "tt1675434",
@@ -7357,7 +7358,9 @@
         "The Intouchables",
         "Untouchable"
       ],
-      "mergedIds": [],
+      "mergedIds": [
+        "movie-c34c95b49d532885706a"
+      ],
       "metadataSources": {
         "runtime": {
           "source": "publicine",
@@ -11915,60 +11918,6 @@
       "mergedIds": []
     },
     {
-      "id": "movie-c34c95b49d532885706a",
-      "title": "Intocable",
-      "originalTitle": null,
-      "year": null,
-      "runtime": null,
-      "ageRating": null,
-      "director": null,
-      "genres": [],
-      "synopsis": null,
-      "poster": null,
-      "trailer": null,
-      "ratings": {
-        "filmaffinity": {
-          "value": null,
-          "scale": 10,
-          "url": "https://www.filmaffinity.com/es/search.php?stext=Intocable&stype=title",
-          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Intocable&stype=title",
-          "observedAt": "2026-12-27T08:10:20Z",
-          "status": "identity_unconfirmed",
-          "source": "filmaffinity",
-          "attribution": "FilmAffinity",
-          "metric": "user_rating"
-        },
-        "rottenTomatoes": {
-          "value": null,
-          "scale": 100,
-          "url": "https://www.rottentomatoes.com/search?search=Intocable",
-          "searchUrl": "https://www.rottentomatoes.com/search?search=Intocable",
-          "observedAt": "2026-12-27T08:10:20Z",
-          "status": "identity_unconfirmed",
-          "source": "rottenTomatoes",
-          "attribution": "Rotten Tomatoes",
-          "metric": "tomatometer",
-          "audience": {
-            "value": null,
-            "scale": 100,
-            "url": "https://www.rottentomatoes.com/search?search=Intocable",
-            "searchUrl": "https://www.rottentomatoes.com/search?search=Intocable",
-            "observedAt": "2026-12-27T08:10:20Z",
-            "status": "identity_unconfirmed",
-            "source": "rottenTomatoes",
-            "attribution": "Rotten Tomatoes",
-            "metric": "popcornmeter"
-          }
-        }
-      },
-      "sourceUrl": "https://www.cinesrenoir.com/pelicula/intocable-wilder-cinema/eventos/",
-      "sources": [
-        "https://www.cinesrenoir.com/pelicula/intocable-wilder-cinema/eventos/"
-      ],
-      "aliases": [],
-      "mergedIds": []
-    },
-    {
       "id": "movie-db45a17fdc78e151c367",
       "title": "Le Corsaire (Ballet de la Opera Nacional de Burdeos)",
       "originalTitle": null,
@@ -12354,6 +12303,322 @@
           "source": "Cartelera oficial",
           "url": "https://www.cinemesgirona.cat/curtmetratges-nominats-als-premis-goya",
           "observedAt": "2026-12-24T12:10:54.662000+00:00",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-683d51fdfdd49e27581d",
+      "title": "Mi vecino Totoro",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 86,
+      "ageRating": {
+        "system": "ES",
+        "code": "TP",
+        "label": "Apta para todos los públicos"
+      },
+      "director": "Hayao Miyazaki",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/mi-vecino-totoro-wilder-cinema/eventos/",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/mi-vecino-totoro-wilder-cinema/eventos/"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/mi-vecino-totoro-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:38.723934+00:00",
+          "status": "verified"
+        },
+        "ageRating": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/mi-vecino-totoro-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:38.723934+00:00",
+          "status": "verified"
+        },
+        "director": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/mi-vecino-totoro-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:38.723934+00:00",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-d9675c20669b19583bff",
+      "title": "Fjord",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 146,
+      "ageRating": {
+        "system": "ES",
+        "code": "12",
+        "label": "No recomendada para menores de 12 años"
+      },
+      "director": "Cristian Mungiu",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/fjord/eventos/",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/fjord/eventos/"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/fjord/eventos/",
+          "observedAt": "2026-12-27T09:12:39.883661+00:00",
+          "status": "verified"
+        },
+        "ageRating": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/fjord/eventos/",
+          "observedAt": "2026-12-27T09:12:39.883661+00:00",
+          "status": "verified"
+        },
+        "director": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/fjord/eventos/",
+          "observedAt": "2026-12-27T09:12:39.883661+00:00",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-e4c6a3f9e30bf3e59649",
+      "title": "Rocco y sus hermanos",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 170,
+      "ageRating": null,
+      "director": "Luchino Visconti",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/rocco-y-sus-hermanos-wilder-cinema/eventos/",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/rocco-y-sus-hermanos-wilder-cinema/eventos/"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/rocco-y-sus-hermanos-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:41.059939+00:00",
+          "status": "verified"
+        },
+        "director": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/rocco-y-sus-hermanos-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:41.059939+00:00",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-f95b2a487e34997e0f93",
+      "title": "Atrapado en el tiempo",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 101,
+      "ageRating": {
+        "system": "ES",
+        "code": "TP",
+        "label": "Apta para todos los públicos"
+      },
+      "director": "Harold Ramis",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/atrapado-en-el-tiempo-wilder-cinema/eventos/",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/atrapado-en-el-tiempo-wilder-cinema/eventos/"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/atrapado-en-el-tiempo-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:42.211741+00:00",
+          "status": "verified"
+        },
+        "ageRating": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/atrapado-en-el-tiempo-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:42.211741+00:00",
+          "status": "verified"
+        },
+        "director": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/atrapado-en-el-tiempo-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:42.211741+00:00",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-2bac060b7379cda9da47",
+      "title": "Una guineu sota la lluna rosa",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 77,
+      "ageRating": {
+        "system": "ES",
+        "code": "12",
+        "label": "No recomendada para menores de 12 años"
+      },
+      "director": "Mehrdad Oskouei",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/una-guineu-sota-la-lluna-rosa-docs-del-mes/eventos/",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/una-guineu-sota-la-lluna-rosa-docs-del-mes/eventos/"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/una-guineu-sota-la-lluna-rosa-docs-del-mes/eventos/",
+          "observedAt": "2026-12-27T09:12:44.587889+00:00",
+          "status": "verified"
+        },
+        "ageRating": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/una-guineu-sota-la-lluna-rosa-docs-del-mes/eventos/",
+          "observedAt": "2026-12-27T09:12:44.587889+00:00",
+          "status": "verified"
+        },
+        "director": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/una-guineu-sota-la-lluna-rosa-docs-del-mes/eventos/",
+          "observedAt": "2026-12-27T09:12:44.587889+00:00",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-bc67f4862f2436d042d0",
+      "title": "Parásitos",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 132,
+      "ageRating": {
+        "system": "ES",
+        "code": "16",
+        "label": "No recomendada para menores de 16 años"
+      },
+      "director": "Bong Joon-Ho",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/parasitos-wilder-cinema/eventos/",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/parasitos-wilder-cinema/eventos/"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/parasitos-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:46.849437+00:00",
+          "status": "verified"
+        },
+        "ageRating": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/parasitos-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:46.849437+00:00",
+          "status": "verified"
+        },
+        "director": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/parasitos-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:46.849437+00:00",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-49807390fe0bb68202b2",
+      "title": "El espíritu de la colmena",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 98,
+      "ageRating": {
+        "system": "ES",
+        "code": "TP",
+        "label": "Apta para todos los públicos"
+      },
+      "director": "Víctor Erice",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/el-espiritu-de-la-colmena-wilder-cinema/eventos/",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/el-espiritu-de-la-colmena-wilder-cinema/eventos/"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/el-espiritu-de-la-colmena-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:48.014972+00:00",
+          "status": "verified"
+        },
+        "ageRating": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/el-espiritu-de-la-colmena-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:48.014972+00:00",
+          "status": "verified"
+        },
+        "director": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/el-espiritu-de-la-colmena-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:48.014972+00:00",
+          "status": "verified"
+        }
+      }
+    },
+    {
+      "id": "movie-59c5fdc77f35a83b8408",
+      "title": "Leaving Las Vegas",
+      "originalTitle": null,
+      "year": null,
+      "runtime": 111,
+      "ageRating": null,
+      "director": "Mike Figgis",
+      "genres": [],
+      "synopsis": null,
+      "poster": null,
+      "trailer": null,
+      "ratings": {},
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/leaving-las-vegas-wilder-cinema/eventos/",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/leaving-las-vegas-wilder-cinema/eventos/"
+      ],
+      "metadataSources": {
+        "runtime": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/leaving-las-vegas-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:49.001736+00:00",
+          "status": "verified"
+        },
+        "director": {
+          "source": "Cines Renoir",
+          "url": "https://www.cinesrenoir.com/pelicula/leaving-las-vegas-wilder-cinema/eventos/",
+          "observedAt": "2026-12-27T09:12:49.001736+00:00",
           "status": "verified"
         }
       }
@@ -40013,33 +40278,8 @@
       "room": null
     },
     {
-      "id": "94752db1c9d5d9e5531c",
+      "id": "341d458f2c590ea8ebb3",
       "movieId": "movie-b3580306b2405e6d7069",
-      "cinemaId": "renoir-floridablanca",
-      "startsAt": "2026-12-29T20:00:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/intocable-wilder-cinema/1098114/"
-      },
-      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/intocable-wilder-cinema/1098114/",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/renoir-floridablanca-cines",
-      "observedAt": "2026-12-27T08:01:25.127080+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "61410d2906c9acee2016",
-      "movieId": "movie-c34c95b49d532885706a",
       "cinemaId": "renoir-floridablanca",
       "startsAt": "2026-12-29T20:00:00+01:00",
       "language": {
@@ -40056,14 +40296,15 @@
         "label": "Precio de sesión no publicado",
         "url": "https://www.cinesrenoir.com/cine/renoir-floridablanca/precios-promociones/"
       },
-      "bookingUrl": null,
+      "bookingUrl": "https://www.pillalas.com/pase/barcelona/renoir-floridablanca/intocable-wilder-cinema/1098114/",
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/intocable-wilder-cinema/eventos/",
-      "observedAt": "2026-12-24T12:18:42.438000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T09:12:37.537702+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/intocable-wilder-cinema/eventos/",
-        "https://www.filmaffinity.com/es/theater-showtimes.php?id=376"
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=376",
+        "https://www.publicine.net/cartelera-cine/barcelona/renoir-floridablanca-cines"
       ],
       "notes": "Wilder Cinema."
     },
@@ -58016,6 +58257,35 @@
       ]
     },
     {
+      "id": "de2835f72667e89f6a63",
+      "movieId": "movie-683d51fdfdd49e27581d",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2027-01-07T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "ja",
+        "subtitles": "es",
+        "label": "Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/mi-vecino-totoro-wilder-cinema/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/mi-vecino-totoro-wilder-cinema/eventos/",
+      "observedAt": "2026-12-27T09:12:38.723934+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/mi-vecino-totoro-wilder-cinema/eventos/"
+      ],
+      "notes": "Wilder Cinema."
+    },
+    {
       "id": "8b148f9f7055a7f90ff9",
       "movieId": "fa-757838",
       "cinemaId": "zumzeig",
@@ -59615,6 +59885,35 @@
       "room": null
     },
     {
+      "id": "35d10c205b19075f959c",
+      "movieId": "movie-d9675c20669b19583bff",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2027-01-12T19:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/fjord/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/fjord/eventos/",
+      "observedAt": "2026-12-27T09:12:39.883661+00:00",
+      "status": "verified",
+      "room": "Sala 05",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/fjord/eventos/"
+      ],
+      "notes": "Preestreno."
+    },
+    {
       "id": "4df3a3708aab7ba334df",
       "movieId": "movie-8c85d4df1134ce5b793b",
       "cinemaId": "girona",
@@ -59641,6 +59940,35 @@
       "sources": [
         "https://www.cinemesgirona.cat/viva"
       ]
+    },
+    {
+      "id": "b12414bd3734f454b30d",
+      "movieId": "movie-e4c6a3f9e30bf3e59649",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2027-01-12T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "it",
+        "subtitles": "es",
+        "label": "Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/rocco-y-sus-hermanos-wilder-cinema/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/rocco-y-sus-hermanos-wilder-cinema/eventos/",
+      "observedAt": "2026-12-27T09:12:41.059939+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/rocco-y-sus-hermanos-wilder-cinema/eventos/"
+      ],
+      "notes": "Wilder Cinema."
     },
     {
       "id": "6c186101268b1ba9f648",
@@ -60134,6 +60462,64 @@
       "status": "verified"
     },
     {
+      "id": "0cb169687df67a81c93c",
+      "movieId": "movie-f95b2a487e34997e0f93",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2027-01-14T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/atrapado-en-el-tiempo-wilder-cinema/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/atrapado-en-el-tiempo-wilder-cinema/eventos/",
+      "observedAt": "2026-12-27T09:12:42.211741+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/atrapado-en-el-tiempo-wilder-cinema/eventos/"
+      ],
+      "notes": "Wilder Cinema."
+    },
+    {
+      "id": "d94ddb04da84d6c79ce7",
+      "movieId": "movie-2bac060b7379cda9da47",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2027-01-14T20:30:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "ca",
+        "label": "Original subtitulada a Catalán"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/una-guineu-sota-la-lluna-rosa-docs-del-mes/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/una-guineu-sota-la-lluna-rosa-docs-del-mes/eventos/",
+      "observedAt": "2026-12-27T09:12:44.587889+00:00",
+      "status": "verified",
+      "room": "Sala 06",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/una-guineu-sota-la-lluna-rosa-docs-del-mes/eventos/"
+      ],
+      "notes": "Docs del Mes."
+    },
+    {
       "id": "909d8de5d6b6e75ae734",
       "movieId": "movie-ec73fe587009a1343fa4",
       "cinemaId": "verdi",
@@ -60401,6 +60787,35 @@
       ]
     },
     {
+      "id": "2adc4a68ee73bf72ee87",
+      "movieId": "movie-d5fb950b6405096d5c6e",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2027-01-19T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/la-dama-de-shanghai-wilder-cinema/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/la-dama-de-shanghai-wilder-cinema/eventos/",
+      "observedAt": "2026-12-27T09:12:45.683723+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/la-dama-de-shanghai-wilder-cinema/eventos/"
+      ],
+      "notes": "Wilder Cinema."
+    },
+    {
       "id": "ff3717ae8789bcca11d5",
       "movieId": "fa-161036",
       "cinemaId": "girona",
@@ -60457,6 +60872,35 @@
       ]
     },
     {
+      "id": "e6f27b135eff6d58ae83",
+      "movieId": "movie-bc67f4862f2436d042d0",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2027-01-21T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "ko",
+        "subtitles": "es",
+        "label": "Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/parasitos-wilder-cinema/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/parasitos-wilder-cinema/eventos/",
+      "observedAt": "2026-12-27T09:12:46.849437+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/parasitos-wilder-cinema/eventos/"
+      ],
+      "notes": "Wilder Cinema."
+    },
+    {
       "id": "80a1fc50bca5e3eabf8d",
       "movieId": "movie-c698e783d7728806ff96",
       "cinemaId": "zumzeig",
@@ -60479,6 +60923,64 @@
       "sourceUrl": "https://zumzeigcine.coop/cinema/films/les-festes-del-kinosaure-mes-enlla-del-gel-i-les-estrelles/",
       "observedAt": "2026-12-27T08:01:16.489797+00:00",
       "status": "verified"
+    },
+    {
+      "id": "bb1143826ad7bfde5f90",
+      "movieId": "movie-49807390fe0bb68202b2",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2027-01-26T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "es",
+        "subtitles": null,
+        "label": "Original Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/el-espiritu-de-la-colmena-wilder-cinema/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/el-espiritu-de-la-colmena-wilder-cinema/eventos/",
+      "observedAt": "2026-12-27T09:12:48.014972+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/el-espiritu-de-la-colmena-wilder-cinema/eventos/"
+      ],
+      "notes": "Wilder Cinema."
+    },
+    {
+      "id": "3cbcc8a7c2fddba62b01",
+      "movieId": "movie-59c5fdc77f35a83b8408",
+      "cinemaId": "renoir-floridablanca",
+      "startsAt": "2027-01-28T20:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "Original subtitulada a Castellano"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesrenoir.com/pelicula/leaving-las-vegas-wilder-cinema/eventos/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesrenoir.com/pelicula/leaving-las-vegas-wilder-cinema/eventos/",
+      "observedAt": "2026-12-27T09:12:49.001736+00:00",
+      "status": "verified",
+      "room": "Sala 03",
+      "sources": [
+        "https://www.cinesrenoir.com/pelicula/leaving-las-vegas-wilder-cinema/eventos/"
+      ],
+      "notes": "Wilder Cinema."
     },
     {
       "id": "40d04e84b4f52fffd149",
@@ -61043,13 +61545,13 @@
     {
       "cinemaId": "renoir-floridablanca",
       "status": "partial",
-      "sessions": 116,
+      "sessions": 124,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-27T09:00:49.986801+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0581/",
       "programmeStatus": "partial",
-      "verifiedSessions": 115,
-      "staleSessions": 1
+      "verifiedSessions": 124,
+      "staleSessions": 0
     },
     {
       "cinemaId": "texas",
