@@ -35269,8 +35269,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:40:34.382000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 8",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -35299,8 +35299,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:40:34.382000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -55836,8 +55836,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:17.262000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -55953,8 +55953,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-24T12:25:54.304000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:58:18.492000+00:00",
+      "status": "verified",
       "room": "Sala 2 XL",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -55985,8 +55985,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:17.262000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -56077,8 +56077,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:17.262000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -56147,10 +56147,10 @@
       "cinemaId": "cinesa-diagonal",
       "startsAt": "2027-01-01T21:45:00+01:00",
       "language": {
-        "version": null,
+        "version": "VO",
         "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
+        "subtitles": "es",
+        "label": "VOSE"
       },
       "formats": [
         "XL",
@@ -56165,8 +56165,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-24T12:25:54.304000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:58:18.492000+00:00",
+      "status": "verified",
       "room": "Sala 2 XL",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -56197,8 +56197,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:17.262000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -56228,8 +56228,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:17.262000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -56313,12 +56313,44 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:19.764000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:07.358000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
         "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/"
+      ]
+    },
+    {
+      "id": "806881b89219f1f67dd2",
+      "movieId": "movie-e27045e70a7d46df3e0a",
+      "cinemaId": "cinesa-diagonal-mar",
+      "startsAt": "2027-01-02T12:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": null,
+        "subtitles": "es",
+        "label": "VOSE"
+      },
+      "formats": [
+        "iSense",
+        "Infinity Vision"
+      ],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinesa.es/cines/diagonal-mar/"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
+      "observedAt": "2026-12-27T15:59:07.358000+00:00",
+      "status": "verified",
+      "room": "Sala 10 iSense",
+      "sources": [
+        "https://www.cinesa.es/cines/diagonal-mar/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/"
       ]
     },
     {
@@ -56432,8 +56464,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:19.764000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:07.358000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -56517,8 +56549,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-24T12:25:55.373000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:58:34.653000+00:00",
+      "status": "verified",
       "room": "Sala 2 XL",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -56549,8 +56581,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:19.764000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:07.358000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -56689,8 +56721,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:19.764000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:07.358000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -56745,8 +56777,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-24T12:25:55.373000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:58:34.653000+00:00",
+      "status": "verified",
       "room": "Sala 2 XL",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -56777,8 +56809,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:19.764000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:07.358000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -56839,8 +56871,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:19.764000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:07.358000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -56870,8 +56902,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:22.646000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:17.072000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -56902,11 +56934,12 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:22.646000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:17.072000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
-        "https://www.cinesa.es/cines/diagonal-mar/"
+        "https://www.cinesa.es/cines/diagonal-mar/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/"
       ]
     },
     {
@@ -57017,8 +57050,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:22.646000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:17.072000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -57102,8 +57135,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-24T12:25:56.757000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:15.011000+00:00",
+      "status": "verified",
       "room": "Sala 2 XL",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -57134,11 +57167,12 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:22.646000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:17.072000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
-        "https://www.cinesa.es/cines/diagonal-mar/"
+        "https://www.cinesa.es/cines/diagonal-mar/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/"
       ]
     },
     {
@@ -57217,8 +57251,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:22.646000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:17.072000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -57314,10 +57348,10 @@
       "cinemaId": "cinesa-diagonal",
       "startsAt": "2027-01-03T21:45:00+01:00",
       "language": {
-        "version": null,
+        "version": "VO",
         "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
+        "subtitles": "es",
+        "label": "VOSE"
       },
       "formats": [
         "XL",
@@ -57332,8 +57366,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-24T12:25:56.757000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:15.011000+00:00",
+      "status": "verified",
       "room": "Sala 2 XL",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -57364,11 +57398,12 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:22.646000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:17.072000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
-        "https://www.cinesa.es/cines/diagonal-mar/"
+        "https://www.cinesa.es/cines/diagonal-mar/",
+        "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/"
       ]
     },
     {
@@ -57394,8 +57429,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:22.646000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:17.072000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -57485,8 +57520,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:24.762000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:19.557000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -57569,8 +57604,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:24.762000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:19.557000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -57632,8 +57667,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:24.762000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:19.557000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -57745,8 +57780,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:24.762000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:19.557000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -57776,8 +57811,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:24.762000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:19.557000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -57836,8 +57871,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:27.311000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:21.590000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -57922,8 +57957,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:27.311000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:21.590000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -57953,8 +57988,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:27.311000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:21.590000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58017,8 +58052,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:27.311000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:21.590000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58048,8 +58083,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:27.311000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:21.590000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58139,8 +58174,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:29.849000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:28.737000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58227,8 +58262,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:29.849000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:28.737000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58258,8 +58293,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:29.849000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:28.737000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58424,8 +58459,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:29.849000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:28.737000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58455,8 +58490,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:29.849000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:28.737000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58486,8 +58521,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:32.391000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58578,8 +58613,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:32.391000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58633,8 +58668,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:32.391000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58775,8 +58810,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:32.391000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 10 iSense",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -58806,8 +58841,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-24T12:26:32.391000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T15:59:30.493000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -61834,10 +61869,13 @@
       },
       "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca_reserves/reserves/identificacio.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA#close",
       "sourceUrl": "https://www.filmoteca.cat/web/ca/film/viure-al-raval-sessio-de-curtmetratges-joves",
-      "observedAt": "2026-12-24T12:18:05.288000+00:00",
-      "status": "stale",
+      "observedAt": "2026-12-27T16:00:15.987000+00:00",
+      "status": "verified",
       "room": "Sala Chomón",
-      "notes": "Enllaç d'inscripcions (disponible a partir del 3/9/2026)"
+      "sources": [
+        "https://www.filmoteca.cat/web/ca/film/viure-al-raval-sessio-de-curtmetratges-joves"
+      ],
+      "notes": "Programa per a centres educatius 2026-2027 · Enllaç d'inscripcions (disponible a partir del 3/9/2026)"
     },
     {
       "id": "a6248652b0357c2c7e73",
@@ -61860,9 +61898,13 @@
       },
       "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca_reserves/reserves/identificacio.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA#close",
       "sourceUrl": "https://www.filmoteca.cat/web/ca/film/resseguint-els-feminismes-filmics",
-      "observedAt": "2026-12-24T12:18:05.995000+00:00",
-      "status": "stale",
-      "room": "Sala Laya"
+      "observedAt": "2026-12-27T16:00:23.750000+00:00",
+      "status": "verified",
+      "room": "Sala Laya",
+      "sources": [
+        "https://www.filmoteca.cat/web/ca/film/resseguint-els-feminismes-filmics"
+      ],
+      "notes": "Programa per a centres educatius 2026-2027"
     },
     {
       "id": "2f9f807e2d0e70ce22e0",
@@ -62297,19 +62339,19 @@
       "checkedAt": "2026-12-27T09:00:49.986801+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0381/",
       "programmeStatus": "partial",
-      "verifiedSessions": 136,
-      "staleSessions": 6
+      "verifiedSessions": 142,
+      "staleSessions": 0
     },
     {
       "cinemaId": "cinesa-diagonal-mar",
       "status": "partial",
-      "sessions": 186,
+      "sessions": 187,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2026-12-27T09:00:49.986801+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0382/",
       "programmeStatus": "partial",
-      "verifiedSessions": 146,
-      "staleSessions": 40
+      "verifiedSessions": 187,
+      "staleSessions": 0
     },
     {
       "cinemaId": "cinesa-maremagnum",
@@ -62341,8 +62383,8 @@
       "checkedAt": "2026-12-27T09:00:49.986801+01:00",
       "sourceUrl": "https://www.filmoteca.cat/web/ca/view-agenda-mensual",
       "programmeStatus": "partial",
-      "verifiedSessions": 23,
-      "staleSessions": 2
+      "verifiedSessions": 25,
+      "staleSessions": 0
     },
     {
       "cinemaId": "girona",
