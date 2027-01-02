@@ -18874,33 +18874,6 @@
       ]
     },
     {
-      "id": "c0c5ec5574143880200b",
-      "movieId": "fa-302450",
-      "cinemaId": "mooby-gran-sarria",
-      "startsAt": "2027-01-02T12:00:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119707&language=%s&theatre=%s"
-      },
-      "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119707&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2027-01-02T08:02:19.567937+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
       "id": "498e6b4e4bc8fc7eb375",
       "movieId": "fa-302450",
       "cinemaId": "mooby-gran-sarria",
@@ -18924,9 +18897,13 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2027-01-02T10:09:47.810000+00:00",
+      "observedAt": "2027-01-02T10:35:48.300000+00:00",
       "status": "verified",
-      "room": "Sala 04"
+      "room": "Sala 04",
+      "sources": [
+        "https://www.moobycinemas.com/vengadores-doomsday",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "ad17c745b215a3410cc2",
@@ -18993,33 +18970,6 @@
       ]
     },
     {
-      "id": "a8c5acbe0765c6b6e2d3",
-      "movieId": "fa-766877",
-      "cinemaId": "mooby-gran-sarria",
-      "startsAt": "2027-01-02T12:00:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119706&language=%s&theatre=%s"
-      },
-      "bookingUrl": "https://moobycinemas-sarria.admit-one.eu/?p=tickets&perfCode=119706&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
-      "observedAt": "2027-01-02T08:02:19.567937+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
       "id": "aefe146783a61cecff52",
       "movieId": "fa-766877",
       "cinemaId": "mooby-gran-sarria",
@@ -19043,9 +18993,13 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2027-01-02T10:09:47.249000+00:00",
+      "observedAt": "2027-01-02T10:35:46.934000+00:00",
       "status": "verified",
-      "room": "Sala 03"
+      "room": "Sala 03",
+      "sources": [
+        "https://www.moobycinemas.com/dune-parte-tres",
+        "https://www.sensacine.com/cines/cine/E0447/"
+      ]
     },
     {
       "id": "b0bc8b6e567679870154",
@@ -88512,12 +88466,12 @@
     {
       "cinemaId": "mooby-gran-sarria",
       "status": "partial",
-      "sessions": 147,
+      "sessions": 145,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
       "programmeStatus": "partial",
-      "verifiedSessions": 147,
+      "verifiedSessions": 145,
       "staleSessions": 0
     },
     {
