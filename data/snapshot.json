@@ -18977,8 +18977,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
-      "observedAt": "2026-12-30T14:31:54.479000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:47.810000+00:00",
+      "status": "verified",
       "room": "Sala 04"
     },
     {
@@ -19096,8 +19096,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-30T14:21:31.475000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:47.249000+00:00",
+      "status": "verified",
       "room": "Sala 03"
     },
     {
@@ -80394,8 +80394,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:48.109000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:04:32.388000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -80448,8 +80448,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T14:41:42.794000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:22.172000+00:00",
+      "status": "verified",
       "room": "Sala 4",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -80477,8 +80477,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:48.109000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:04:32.388000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -80506,8 +80506,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64102",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:34.610000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:26.940000+00:00",
+      "status": "verified",
       "room": "Sala 15",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -80672,8 +80672,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:48.109000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:04:32.388000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -80701,8 +80701,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T14:41:42.794000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:22.172000+00:00",
+      "status": "verified",
       "room": "Sala 4",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -80730,8 +80730,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:48.109000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:04:32.388000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -80759,8 +80759,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64101",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:34.610000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:26.940000+00:00",
+      "status": "verified",
       "room": "Sala 15",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -80875,8 +80875,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63478",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:34.610Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:26.940000+00:00",
+      "status": "verified",
       "room": "Sala 11",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -80934,8 +80934,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70405&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/el-caballero-oscuro-la-leyenda-renace",
-      "observedAt": "2026-12-30T16:19:53.204Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:12.146000+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.moobycinemas.com/el-caballero-oscuro-la-leyenda-renace",
@@ -81014,8 +81014,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:48.109000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:04:32.388000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -81043,8 +81043,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T14:41:42.794000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:22.172000+00:00",
+      "status": "verified",
       "room": "Sala 4",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -81072,8 +81072,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:48.109000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:04:32.388000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -81101,8 +81101,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64100",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:34.610000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:26.940000+00:00",
+      "status": "verified",
       "room": "Sala 15",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -81164,8 +81164,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:26.702000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:04.144000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -81227,8 +81227,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:26.702000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:04.144000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -81281,8 +81281,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T14:41:45.127000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:23.652000+00:00",
+      "status": "verified",
       "room": "Sala 4",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -81310,8 +81310,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:26.702000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:04.144000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -81339,8 +81339,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64105",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:20.130000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:28.726000+00:00",
+      "status": "verified",
       "room": "Sala 15",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -81529,8 +81529,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:26.702000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:04.144000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -81558,8 +81558,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T14:41:45.127000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:23.652000+00:00",
+      "status": "verified",
       "room": "Sala 4",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -81587,8 +81587,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:26.702000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:04.144000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -81616,8 +81616,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64104",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:20.130000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:28.726000+00:00",
+      "status": "verified",
       "room": "Sala 15",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -81700,8 +81700,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63480",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:20.130Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:28.726000+00:00",
+      "status": "verified",
       "room": "Sala 11",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -81839,8 +81839,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:26.702000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:04.144000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -81868,8 +81868,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T14:41:45.127000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:23.652000+00:00",
+      "status": "verified",
       "room": "Sala 4",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -81897,8 +81897,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:26.702000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:04.144000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -81926,8 +81926,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64103",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:20.130000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:28.726000+00:00",
+      "status": "verified",
       "room": "Sala 15",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -81988,8 +81988,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:30.940000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:05.774000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -82047,8 +82047,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:30.940000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:05.774000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -82133,8 +82133,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T14:41:55.162000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:25.184000+00:00",
+      "status": "verified",
       "room": "Sala 4",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -82162,8 +82162,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:30.940000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:05.774000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -82191,8 +82191,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64108",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:37.690000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:30.424000+00:00",
+      "status": "verified",
       "room": "Sala 15",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -82325,8 +82325,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:30.940000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:05.774000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -82410,8 +82410,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T14:41:55.162000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:25.184000+00:00",
+      "status": "verified",
       "room": "Sala 4",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -82439,8 +82439,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:30.940000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:05.774000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -82468,8 +82468,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64107",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:37.690000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:30.424000+00:00",
+      "status": "verified",
       "room": "Sala 15",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -82528,8 +82528,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-63479",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:37.690Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:30.424000+00:00",
+      "status": "verified",
       "room": "Sala 11",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -82667,8 +82667,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:30.940000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:05.774000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -82696,8 +82696,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T14:41:55.162000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:25.184000+00:00",
+      "status": "verified",
       "room": "Sala 4",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -82725,8 +82725,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:46:30.940000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:05.774000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -82754,8 +82754,8 @@
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64106",
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:37.690000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:30.424000+00:00",
+      "status": "verified",
       "room": "Sala 15",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=219",
@@ -82946,8 +82946,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:48:41.722000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:02.864000+00:00",
+      "status": "verified",
       "room": "Sala 6",
       "sources": [
         "https://www.cinesa.es/cines/som-multiespai/",
@@ -83299,8 +83299,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/fjord/eventos/",
-      "observedAt": "2026-12-30T14:44:58.333000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:27.650000+00:00",
+      "status": "verified",
       "room": "Sala 05",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/fjord/eventos/"
@@ -83356,8 +83356,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/rocco-y-sus-hermanos-wilder-cinema/eventos/",
-      "observedAt": "2026-12-30T14:45:03.773000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:34.384000+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/rocco-y-sus-hermanos-wilder-cinema/eventos/"
@@ -83963,8 +83963,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:47:30.105000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:08.166000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -84131,8 +84131,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:47:30.105000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:08.166000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -84243,8 +84243,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/atrapado-en-el-tiempo-wilder-cinema/eventos/",
-      "observedAt": "2026-12-30T14:45:09.407000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:35.194000+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/atrapado-en-el-tiempo-wilder-cinema/eventos/"
@@ -84272,8 +84272,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/una-guineu-sota-la-lluna-rosa-docs-del-mes/eventos/",
-      "observedAt": "2026-12-30T14:45:14.677000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:35.835000+00:00",
+      "status": "verified",
       "room": "Sala 06",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/una-guineu-sota-la-lluna-rosa-docs-del-mes/eventos/"
@@ -84404,8 +84404,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal-mar/",
-      "observedAt": "2026-12-30T14:47:30.105000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:08.166000+00:00",
+      "status": "verified",
       "room": "Sala 9 IMAX",
       "sources": [
         "https://www.cinesa.es/cines/diagonal-mar/",
@@ -85341,8 +85341,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/la-dama-de-shanghai-wilder-cinema/eventos/",
-      "observedAt": "2026-12-30T14:45:19.941000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:36.451000+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/la-dama-de-shanghai-wilder-cinema/eventos/"
@@ -85666,8 +85666,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T14:42:42.441000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:05:52.251000+00:00",
+      "status": "verified",
       "room": "Sala 8",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -85750,8 +85750,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/parasitos-wilder-cinema/eventos/",
-      "observedAt": "2026-12-30T14:45:25.658000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:42.887000+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/parasitos-wilder-cinema/eventos/"
@@ -86313,8 +86313,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/el-espiritu-de-la-colmena-wilder-cinema/eventos/",
-      "observedAt": "2026-12-30T14:45:31.331000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:58.944000+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/el-espiritu-de-la-colmena-wilder-cinema/eventos/"
@@ -86556,8 +86556,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesrenoir.com/pelicula/leaving-las-vegas-wilder-cinema/eventos/",
-      "observedAt": "2026-12-30T14:45:36.748000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:43.753000+00:00",
+      "status": "verified",
       "room": "Sala 03",
       "sources": [
         "https://www.cinesrenoir.com/pelicula/leaving-las-vegas-wilder-cinema/eventos/"
@@ -87314,8 +87314,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T16:04:11.154000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:00.487000+00:00",
+      "status": "verified",
       "room": "Sala 8",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -87371,8 +87371,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70395&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/el-fuera-de-la-ley",
-      "observedAt": "2026-12-30T16:20:00.143Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:13.856000+00:00",
+      "status": "verified",
       "room": "SALA 05 EVENT",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
@@ -87428,8 +87428,8 @@
       },
       "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca_reserves/reserves/identificacio.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA#close",
       "sourceUrl": "https://www.filmoteca.cat/web/ca/film/viure-al-raval-sessio-de-curtmetratges-joves",
-      "observedAt": "2026-12-30T14:32:31.893000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:51.092000+00:00",
+      "status": "verified",
       "room": "Sala Chomón",
       "sources": [
         "https://www.filmoteca.cat/web/ca/film/viure-al-raval-sessio-de-curtmetratges-joves"
@@ -87457,8 +87457,8 @@
       },
       "bookingUrl": "https://euromus.cultura.gencat.cat/filmoteca_reserves/reserves/identificacio.jsp?lang=1&nom_cache=FILMOTECA&property=FILMOTECA#close",
       "sourceUrl": "https://www.filmoteca.cat/web/ca/film/resseguint-els-feminismes-filmics",
-      "observedAt": "2026-12-30T14:32:34.579000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:07:56.737000+00:00",
+      "status": "verified",
       "room": "Sala Laya",
       "sources": [
         "https://www.filmoteca.cat/web/ca/film/resseguint-els-feminismes-filmics"
@@ -87486,8 +87486,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70403&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/robocop",
-      "observedAt": "2026-12-30T16:20:02.725Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:15.412000+00:00",
+      "status": "verified",
       "room": "SALA 05 EVENT",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
@@ -87515,8 +87515,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T16:04:39.985000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:02.324000+00:00",
+      "status": "verified",
       "room": "Sala 8",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -87547,8 +87547,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68774&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
-      "observedAt": "2026-12-30T16:19:36.609Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:08:32.521000+00:00",
+      "status": "verified",
       "room": "SALA 03",
       "sources": [
         "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
@@ -87579,8 +87579,8 @@
       },
       "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139523&language=esp&theatre=27",
       "sourceUrl": "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
-      "observedAt": "2026-12-30T16:19:37.092Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:08:40.694000+00:00",
+      "status": "verified",
       "room": "SALA 01",
       "sources": [
         "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
@@ -87611,8 +87611,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/alicia-en-el-pais-de-las-maravillas-roh",
-      "observedAt": "2026-12-30T16:19:37.806Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:08:20.051000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -87636,8 +87636,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70396&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/ben-hur",
-      "observedAt": "2026-12-30T16:20:05.184Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:16.520000+00:00",
+      "status": "verified",
       "room": "SALA 05 EVENT",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
@@ -87665,8 +87665,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70397&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/harry-el-suio",
-      "observedAt": "2026-12-30T16:20:08.345Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:21.083000+00:00",
+      "status": "verified",
       "room": "SALA 05 EVENT",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
@@ -87694,8 +87694,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T16:04:44.384000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:04.551000+00:00",
+      "status": "verified",
       "room": "Sala 8",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -87723,8 +87723,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70398&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/romeo-y-julieta-de-william-shakespeare",
-      "observedAt": "2026-12-30T16:20:11.341Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:22.812000+00:00",
+      "status": "verified",
       "room": "SALA 05 EVENT",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
@@ -87752,8 +87752,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T16:04:49.150000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:06.983000+00:00",
+      "status": "verified",
       "room": "Sala 8",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -87783,8 +87783,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68772&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/the-royal-opera-tosca",
-      "observedAt": "2026-12-30T16:19:41.073Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:08:41.874000+00:00",
+      "status": "verified",
       "room": "SALA 03",
       "sources": [
         "https://www.moobycinemas.com/the-royal-opera-tosca",
@@ -87814,8 +87814,8 @@
       },
       "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139525&language=esp&theatre=27",
       "sourceUrl": "https://www.moobycinemas.com/the-royal-opera-tosca",
-      "observedAt": "2026-12-30T16:19:41.631Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:08:49.996000+00:00",
+      "status": "verified",
       "room": "SALA 01",
       "sources": [
         "https://www.moobycinemas.com/the-royal-opera-tosca",
@@ -87845,8 +87845,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/the-royal-opera-tosca",
-      "observedAt": "2026-12-30T16:19:42.172Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:08:41.476000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -87870,8 +87870,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70399&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/la-chaqueta-metalica",
-      "observedAt": "2026-12-30T16:20:14.424Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:23.531000+00:00",
+      "status": "verified",
       "room": "SALA 05 EVENT",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
@@ -87899,8 +87899,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T16:04:53.735000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:09.095000+00:00",
+      "status": "verified",
       "room": "Sala 8",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -87930,8 +87930,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=68773&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
-      "observedAt": "2026-12-30T16:19:45.135Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:08:51.021000+00:00",
+      "status": "verified",
       "room": "SALA 03",
       "sources": [
         "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
@@ -87961,8 +87961,8 @@
       },
       "bookingUrl": "https://moobycinemas-bosque.admit-one.eu/?p=tickets&perfCode=139526&language=esp&theatre=27",
       "sourceUrl": "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
-      "observedAt": "2026-12-30T16:19:45.662Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:08:59.177000+00:00",
+      "status": "verified",
       "room": "SALA 01",
       "sources": [
         "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
@@ -87992,8 +87992,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.moobycinemas.com/the-royal-ballet-romeo-juliet",
-      "observedAt": "2026-12-30T16:19:46.213Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:08:50.671000+00:00",
+      "status": "verified",
       "room": "Sala 05"
     },
     {
@@ -88042,8 +88042,8 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://www.cinesa.es/cines/diagonal/",
-      "observedAt": "2026-12-30T16:04:58.535000+00:00",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:06:10.856000+00:00",
+      "status": "verified",
       "room": "Sala 8",
       "sources": [
         "https://www.cinesa.es/cines/diagonal/",
@@ -88071,8 +88071,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70401&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/mystic-river",
-      "observedAt": "2026-12-30T16:20:20.246Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:24.489000+00:00",
+      "status": "verified",
       "room": "SALA 05 EVENT",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
@@ -88100,8 +88100,8 @@
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70402&language=esp&theatre=28",
       "sourceUrl": "https://www.moobycinemas.com/hairspray",
-      "observedAt": "2026-12-30T16:20:23.069Z",
-      "status": "stale",
+      "observedAt": "2027-01-02T10:09:25.840000+00:00",
+      "status": "verified",
       "room": "SALA 05 EVENT",
       "sources": [
         "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
@@ -88427,8 +88427,8 @@
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0381/",
       "programmeStatus": "partial",
-      "verifiedSessions": 208,
-      "staleSessions": 16
+      "verifiedSessions": 224,
+      "staleSessions": 0
     },
     {
       "cinemaId": "cinesa-diagonal-mar",
@@ -88438,8 +88438,8 @@
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0382/",
       "programmeStatus": "partial",
-      "verifiedSessions": 200,
-      "staleSessions": 23
+      "verifiedSessions": 223,
+      "staleSessions": 0
     },
     {
       "cinemaId": "cinesa-maremagnum",
@@ -88460,8 +88460,8 @@
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0388/",
       "programmeStatus": "partial",
-      "verifiedSessions": 207,
-      "staleSessions": 14
+      "verifiedSessions": 220,
+      "staleSessions": 1
     },
     {
       "cinemaId": "filmoteca",
@@ -88471,8 +88471,8 @@
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.filmoteca.cat/web/ca/view-agenda-mensual",
       "programmeStatus": "partial",
-      "verifiedSessions": 106,
-      "staleSessions": 2
+      "verifiedSessions": 108,
+      "staleSessions": 0
     },
     {
       "cinemaId": "girona",
@@ -88537,8 +88537,8 @@
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0091/",
       "programmeStatus": "partial",
-      "verifiedSessions": 34,
-      "staleSessions": 14
+      "verifiedSessions": 46,
+      "staleSessions": 2
     },
     {
       "cinemaId": "mooby-balmes",
@@ -88559,8 +88559,8 @@
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0136/",
       "programmeStatus": "partial",
-      "verifiedSessions": 60,
-      "staleSessions": 3
+      "verifiedSessions": 63,
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-glories",
@@ -88581,8 +88581,8 @@
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0447/",
       "programmeStatus": "partial",
-      "verifiedSessions": 142,
-      "staleSessions": 5
+      "verifiedSessions": 147,
+      "staleSessions": 0
     },
     {
       "cinemaId": "palau-balana",
@@ -88614,8 +88614,8 @@
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0581/",
       "programmeStatus": "partial",
-      "verifiedSessions": 155,
-      "staleSessions": 8
+      "verifiedSessions": 163,
+      "staleSessions": 0
     },
     {
       "cinemaId": "texas",
