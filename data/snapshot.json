@@ -54887,8 +54887,8 @@
       "room": "Sala 07"
     },
     {
-      "id": "f52269b29a057501d3ef",
-      "movieId": "fa-766877",
+      "id": "db5d0e2bbb403ad73a8a",
+      "movieId": "fa-757838",
       "cinemaId": "mooby-glories",
       "startsAt": "2027-01-05T15:45:00+01:00",
       "language": {
@@ -54906,12 +54906,12 @@
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/dune-parte-tres"
+        "url": "https://www.moobycinemas.com/puedes-verlo-todo"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
-      "observedAt": "2026-12-29T20:43:54.566000+00:00",
-      "status": "stale",
+      "sourceUrl": "https://www.moobycinemas.com/puedes-verlo-todo",
+      "observedAt": "2027-01-02T09:27:11.048000+00:00",
+      "status": "verified",
       "room": "Sala 03"
     },
     {
@@ -59121,34 +59121,6 @@
       "room": null
     },
     {
-      "id": "197c560072421b17ff72",
-      "movieId": "fa-247502",
-      "cinemaId": "mooby-glories",
-      "startsAt": "2027-01-05T18:45:00+01:00",
-      "language": {
-        "version": null,
-        "audio": "es",
-        "subtitles": null,
-        "label": "ESP"
-      },
-      "formats": [
-        "Digital",
-        "2D"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/el-director"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/el-director",
-      "observedAt": "2026-12-29T20:11:57.329000+00:00",
-      "status": "stale",
-      "room": "Sala 03"
-    },
-    {
       "id": "787b9004428af97c045e",
       "movieId": "fa-592449",
       "cinemaId": "yelmo-maquinista",
@@ -61473,34 +61445,6 @@
       "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
       "observedAt": "2027-01-02T09:20:00.991000+00:00",
       "status": "verified",
-      "room": "Sala 03"
-    },
-    {
-      "id": "a9aaa4eb4c64b373d6ac",
-      "movieId": "fa-525057",
-      "cinemaId": "mooby-glories",
-      "startsAt": "2027-01-05T21:15:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [
-        "Digital",
-        "2D"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/club-kid"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.moobycinemas.com/club-kid",
-      "observedAt": "2026-12-29T20:48:39.591000+00:00",
-      "status": "stale",
       "room": "Sala 03"
     },
     {
@@ -88621,13 +88565,13 @@
     {
       "cinemaId": "mooby-glories",
       "status": "partial",
-      "sessions": 151,
+      "sessions": 149,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0442/",
       "programmeStatus": "partial",
-      "verifiedSessions": 148,
-      "staleSessions": 3
+      "verifiedSessions": 149,
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-gran-sarria",
