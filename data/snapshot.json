@@ -15094,60 +15094,6 @@
       "mergedIds": []
     },
     {
-      "id": "movie-db45a17fdc78e151c367",
-      "title": "Le Corsaire (Ballet de la Opera Nacional de Burdeos)",
-      "originalTitle": null,
-      "year": null,
-      "runtime": null,
-      "ageRating": null,
-      "director": null,
-      "genres": [],
-      "synopsis": null,
-      "poster": null,
-      "trailer": null,
-      "ratings": {
-        "filmaffinity": {
-          "value": null,
-          "scale": 10,
-          "url": "https://www.filmaffinity.com/es/search.php?stext=Le+Corsaire+%28Ballet+de+la+Opera+Nacional+de+Burdeos%29&stype=title",
-          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Le+Corsaire+%28Ballet+de+la+Opera+Nacional+de+Burdeos%29&stype=title",
-          "observedAt": "2027-01-01T08:28:26Z",
-          "status": "identity_unconfirmed",
-          "source": "filmaffinity",
-          "attribution": "FilmAffinity",
-          "metric": "user_rating"
-        },
-        "rottenTomatoes": {
-          "value": null,
-          "scale": 100,
-          "url": "https://www.rottentomatoes.com/search?search=Le+Corsaire+%28Ballet+de+la+Opera+Nacional+de+Burdeos%29",
-          "searchUrl": "https://www.rottentomatoes.com/search?search=Le+Corsaire+%28Ballet+de+la+Opera+Nacional+de+Burdeos%29",
-          "observedAt": "2027-01-01T08:28:26Z",
-          "status": "identity_unconfirmed",
-          "source": "rottenTomatoes",
-          "attribution": "Rotten Tomatoes",
-          "metric": "tomatometer",
-          "audience": {
-            "value": null,
-            "scale": 100,
-            "url": "https://www.rottentomatoes.com/search?search=Le+Corsaire+%28Ballet+de+la+Opera+Nacional+de+Burdeos%29",
-            "searchUrl": "https://www.rottentomatoes.com/search?search=Le+Corsaire+%28Ballet+de+la+Opera+Nacional+de+Burdeos%29",
-            "observedAt": "2027-01-01T08:28:26Z",
-            "status": "identity_unconfirmed",
-            "source": "rottenTomatoes",
-            "attribution": "Rotten Tomatoes",
-            "metric": "popcornmeter"
-          }
-        }
-      },
-      "sourceUrl": "https://www.cinemesgirona.cat/le-corsaire-ballet-de-la-opera-nacional-de-burdeos",
-      "sources": [
-        "https://www.cinemesgirona.cat/le-corsaire-ballet-de-la-opera-nacional-de-burdeos"
-      ],
-      "aliases": [],
-      "mergedIds": []
-    },
-    {
       "id": "movie-c3924a1d8a7589065ae3",
       "title": "Mumbo Jumbo es fa enorme",
       "originalTitle": "Da Mumbo Jumbo blev kæmpestor",
@@ -15640,7 +15586,8 @@
       },
       "sourceUrl": "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet",
       "sources": [
-        "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet"
+        "https://barcelona.cines-verdi.com/le-corsaire-english-national-ballet",
+        "https://www.cinemesgirona.cat/le-corsaire-english-national-ballet"
       ],
       "aliases": [],
       "mergedIds": [],
@@ -56880,12 +56827,14 @@
         "url": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64276"
       },
       "bookingUrl": "https://web.cinesa.es/compra/butacas/?showtimeId=017-64276",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
-      "observedAt": "2027-01-02T08:02:26.908844+00:00",
+      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
+      "observedAt": "2027-01-02T10:21:10.199000+00:00",
       "status": "verified",
       "room": "Sala 11",
       "sources": [
-        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city"
+        "https://www.cinesa.es/cines/som-multiespai/",
+        "https://www.publicine.net/cartelera-cine/barcelona/cinesa-som-multiespai-heron-city",
+        "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
       ]
     },
     {
@@ -59543,35 +59492,6 @@
       "observedAt": "2027-01-02T08:02:26.908844+00:00",
       "status": "verified",
       "room": null
-    },
-    {
-      "id": "9c01b4b8242e2b8180b4",
-      "movieId": "fa-105531",
-      "cinemaId": "cinesa-som",
-      "startsAt": "2027-01-05T19:20:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.cinesa.es/cines/som-multiespai/"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinesa.es/cines/som-multiespai/",
-      "observedAt": "2026-12-30T14:53:07.737000+00:00",
-      "status": "stale",
-      "room": "Sala 11",
-      "sources": [
-        "https://www.cinesa.es/cines/som-multiespai/",
-        "https://www.cinesa.es/peliculas/angry-birds-3-la-pelicula/HO00004027/"
-      ]
     },
     {
       "id": "970f5c3729042e55d5b2",
@@ -72844,6 +72764,34 @@
       ]
     },
     {
+      "id": "62ea70c4bc63f1f3652c",
+      "movieId": "movie-8698f26147448205b920",
+      "cinemaId": "girona",
+      "startsAt": "2027-01-07T16:00:00+01:00",
+      "language": {
+        "version": "VO",
+        "audio": "en",
+        "subtitles": "es",
+        "label": "VOSE (Anglès)"
+      },
+      "formats": [],
+      "price": {
+        "amount": null,
+        "kind": "unknown",
+        "currency": "EUR",
+        "label": "Precio de sesión no publicado",
+        "url": "https://www.cinemesgirona.cat/le-corsaire-english-national-ballet"
+      },
+      "bookingUrl": null,
+      "sourceUrl": "https://www.cinemesgirona.cat/le-corsaire-english-national-ballet",
+      "observedAt": "2027-01-02T10:20:53.581000+00:00",
+      "status": "verified",
+      "room": null,
+      "sources": [
+        "https://www.cinemesgirona.cat/le-corsaire-english-national-ballet"
+      ]
+    },
+    {
       "id": "a058f0bcf5dd0d5ffb6e",
       "movieId": "movie-b9d821dc6560109c8c45",
       "cinemaId": "girona",
@@ -72869,34 +72817,6 @@
       "room": null,
       "sources": [
         "https://www.cinemesgirona.cat/sucedera-esta-noche"
-      ]
-    },
-    {
-      "id": "e9071b7a4a98fde4070d",
-      "movieId": "movie-db45a17fdc78e151c367",
-      "cinemaId": "girona",
-      "startsAt": "2027-01-07T16:00:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.cinemesgirona.cat/le-corsaire-ballet-de-la-opera-nacional-de-burdeos"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.cinemesgirona.cat/le-corsaire-ballet-de-la-opera-nacional-de-burdeos",
-      "observedAt": "2026-12-30T14:27:30.602000+00:00",
-      "status": "stale",
-      "room": null,
-      "sources": [
-        "https://www.cinemesgirona.cat/le-corsaire-ballet-de-la-opera-nacional-de-burdeos"
       ]
     },
     {
@@ -82898,15 +82818,15 @@
       "status": "verified"
     },
     {
-      "id": "38e725f748f190365e40",
-      "movieId": "movie-db45a17fdc78e151c367",
+      "id": "d1ee7cf24c2b666c0666",
+      "movieId": "movie-8698f26147448205b920",
       "cinemaId": "girona",
       "startsAt": "2027-01-11T19:15:00+01:00",
       "language": {
         "version": "VO",
-        "audio": null,
+        "audio": "en",
         "subtitles": "es",
-        "label": "VOSE"
+        "label": "VOSE (Anglès)"
       },
       "formats": [],
       "price": {
@@ -82914,15 +82834,15 @@
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://www.cinemesgirona.cat/le-corsaire-ballet-de-la-opera-nacional-de-burdeos"
+        "url": "https://www.cinemesgirona.cat/le-corsaire-english-national-ballet"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://www.cinemesgirona.cat/le-corsaire-ballet-de-la-opera-nacional-de-burdeos",
-      "observedAt": "2026-12-30T14:27:30.602000+00:00",
-      "status": "stale",
+      "sourceUrl": "https://www.cinemesgirona.cat/le-corsaire-english-national-ballet",
+      "observedAt": "2027-01-02T10:20:53.581000+00:00",
+      "status": "verified",
       "room": null,
       "sources": [
-        "https://www.cinemesgirona.cat/le-corsaire-ballet-de-la-opera-nacional-de-burdeos"
+        "https://www.cinemesgirona.cat/le-corsaire-english-national-ballet"
       ]
     },
     {
@@ -87083,9 +87003,12 @@
         "version": "VO",
         "audio": null,
         "subtitles": "es",
-        "label": "(VOSE)"
+        "label": "VOSE"
       },
-      "formats": [],
+      "formats": [
+        "Digital",
+        "2D"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -87094,10 +87017,15 @@
         "url": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70394&language=esp&theatre=28"
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70394&language=esp&theatre=28",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
-      "observedAt": "2026-12-29T07:58:03.998312+00:00",
-      "status": "stale",
-      "room": "SALA 05 EVENT"
+      "sourceUrl": "https://www.moobycinemas.com/the-rocky-horror-picture-show",
+      "observedAt": "2027-01-02T10:20:38.313000+00:00",
+      "status": "verified",
+      "room": "SALA 05 EVENT",
+      "sources": [
+        "https://www.moobycinemas.com/the-rocky-horror-picture-show",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=223"
+      ],
+      "notes": "Mooby indica 2015 en su ficha. El catálogo recoge 1975 como año de producción."
     },
     {
       "id": "2f4f320000609b2e1399",
@@ -88002,12 +87930,15 @@
       "cinemaId": "mooby-aribau",
       "startsAt": "2027-06-11T21:00:00+02:00",
       "language": {
-        "version": "VO",
+        "version": null,
         "audio": null,
-        "subtitles": "es",
-        "label": "(VOSE)"
+        "subtitles": null,
+        "label": "Idioma no publicado"
       },
-      "formats": [],
+      "formats": [
+        "Digital",
+        "2D"
+      ],
       "price": {
         "amount": null,
         "kind": "unknown",
@@ -88016,10 +87947,15 @@
         "url": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70400&language=esp&theatre=28"
       },
       "bookingUrl": "https://moobycinemas-aribau.admit-one.eu/?p=tickets&perfCode=70400&language=esp&theatre=28",
-      "sourceUrl": "https://www.filmaffinity.com/es/theater-showtimes.php?id=223",
-      "observedAt": "2026-12-29T07:58:03.998312+00:00",
-      "status": "stale",
-      "room": "SALA 05 EVENT"
+      "sourceUrl": "https://www.moobycinemas.com/call-me-by-your-name",
+      "observedAt": "2027-01-02T10:20:44.764000+00:00",
+      "status": "verified",
+      "room": "SALA 05 EVENT",
+      "sources": [
+        "https://www.moobycinemas.com/call-me-by-your-name",
+        "https://www.filmaffinity.com/es/theater-showtimes.php?id=223"
+      ],
+      "notes": "Mooby confirma el pase en Digital 2D sin especificar la versión de proyección."
     },
     {
       "id": "fdf89cc07411b44dc2cc",
@@ -88455,13 +88391,13 @@
     {
       "cinemaId": "cinesa-som",
       "status": "partial",
-      "sessions": 221,
+      "sessions": 220,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0388/",
       "programmeStatus": "partial",
       "verifiedSessions": 220,
-      "staleSessions": 1
+      "staleSessions": 0
     },
     {
       "cinemaId": "filmoteca",
@@ -88482,8 +88418,8 @@
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0747/",
       "programmeStatus": "partial",
-      "verifiedSessions": 73,
-      "staleSessions": 2
+      "verifiedSessions": 75,
+      "staleSessions": 0
     },
     {
       "cinemaId": "lauren-universitat",
@@ -88537,8 +88473,8 @@
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0091/",
       "programmeStatus": "partial",
-      "verifiedSessions": 46,
-      "staleSessions": 2
+      "verifiedSessions": 48,
+      "staleSessions": 0
     },
     {
       "cinemaId": "mooby-balmes",
