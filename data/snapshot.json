@@ -11724,72 +11724,6 @@
       }
     },
     {
-      "id": "movie-c8716fb623c7a95e827b",
-      "title": "Detective Conan: El caso especial número 30",
-      "originalTitle": "Meitantei Conan: 30-go Satsujin Jiken",
-      "year": null,
-      "runtime": null,
-      "ageRating": {
-        "system": "ES",
-        "code": "7",
-        "label": "Pelicula no recomendada a menores de 7"
-      },
-      "director": null,
-      "genres": [
-        "Acción"
-      ],
-      "synopsis": "Tras confirmarse que un billete hallado en un caso de asesinato es falso en plena puesta en circulación de la nueva moneda de 10.000 yenes, Conan y Heiji viajan a Osaka mientras las pesquisas policiales se extienden a varias fábricas del país. Frente a una alarma social sin precedentes, el mayor elenco de investigadores de la saga aunará ...",
-      "poster": "https://es.web.img2.acsta.net/c_160_213/img/72/28/72284c3c8a678472976fe7972c5da91f.jpg",
-      "trailer": null,
-      "ratings": {
-        "filmaffinity": {
-          "value": null,
-          "scale": 10,
-          "url": "https://www.filmaffinity.com/es/search.php?stext=Detective+Conan%3A+El+caso+especial+n%C3%BAmero+30&stype=title",
-          "searchUrl": "https://www.filmaffinity.com/es/search.php?stext=Detective+Conan%3A+El+caso+especial+n%C3%BAmero+30&stype=title",
-          "observedAt": "2027-01-02T08:08:58Z",
-          "status": "identity_unconfirmed",
-          "source": "filmaffinity",
-          "attribution": "FilmAffinity",
-          "metric": "user_rating"
-        },
-        "rottenTomatoes": {
-          "value": null,
-          "scale": 100,
-          "url": "https://www.rottentomatoes.com/search?search=Meitantei+Conan%3A+30-go+Satsujin+Jiken",
-          "searchUrl": "https://www.rottentomatoes.com/search?search=Meitantei+Conan%3A+30-go+Satsujin+Jiken",
-          "observedAt": "2027-01-02T08:08:58Z",
-          "status": "identity_unconfirmed",
-          "source": "rottenTomatoes",
-          "attribution": "Rotten Tomatoes",
-          "metric": "tomatometer",
-          "audience": {
-            "value": null,
-            "scale": 100,
-            "url": "https://www.rottentomatoes.com/search?search=Meitantei+Conan%3A+30-go+Satsujin+Jiken",
-            "searchUrl": "https://www.rottentomatoes.com/search?search=Meitantei+Conan%3A+30-go+Satsujin+Jiken",
-            "observedAt": "2027-01-02T08:08:58Z",
-            "status": "identity_unconfirmed",
-            "source": "rottenTomatoes",
-            "attribution": "Rotten Tomatoes",
-            "metric": "popcornmeter"
-          }
-        }
-      },
-      "sourceUrl": "https://www.sensacine.com/peliculas/pelicula-1000052410/",
-      "sources": [
-        "https://www.sensacine.com/peliculas/pelicula-1000052410/"
-      ],
-      "metadataSources": {
-        "ageRating": {
-          "source": "sensacine",
-          "url": "https://www.sensacine.com/cines/cine/E0764/",
-          "observedAt": "2027-01-02T08:02:07.533577+00:00",
-          "status": "verified"
-        }
-      }
-    },
-    {
       "id": "movie-1f02d945b69e1c5aa42f",
       "title": "Wildwood",
       "originalTitle": "Wildwood",
@@ -18007,56 +17941,37 @@
       ]
     },
     {
-      "id": "2eace792d08338e0d330",
+      "id": "f565e40977952400cfad",
       "movieId": "movie-bc2b92889b9548fab8eb",
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T11:50:00+01:00",
       "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/preus"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
-      "observedAt": "2027-01-02T08:02:09.042482+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "f565e40977952400cfad",
-      "movieId": "movie-c8716fb623c7a95e827b",
-      "cinemaId": "mooby-arenas",
-      "startsAt": "2027-01-02T11:50:00+01:00",
-      "language": {
+        "label": "DOBLADA CAT",
         "version": "Doblada",
         "audio": "ca",
-        "subtitles": null,
-        "label": "Doblada · ca"
+        "subtitles": null
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196209&language=%s&theatre=%s"
+        "url": "https://www.moobycinemas.com/detective-conan-el-caso-especial-30"
       },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196209&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/detective-conan-el-caso-especial-30",
+      "observedAt": "2027-01-02T10:48:52.607000+00:00",
       "status": "verified",
-      "room": null
+      "room": "Sala 02",
+      "sources": [
+        "https://www.moobycinemas.com/detective-conan-el-caso-especial-30",
+        "https://www.sensacine.com/cines/cine/E0764/",
+        "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
     },
     {
       "id": "9614c638e1ec40180ddf",
@@ -18403,26 +18318,32 @@
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T12:00:00+01:00",
       "language": {
+        "label": "VOSE",
         "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
+        "audio": "en",
+        "subtitles": "es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196218&language=%s&theatre=%s"
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
       },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196218&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2027-01-02T10:48:48.160000+00:00",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.moobycinemas.com/vengadores-doomsday",
+        "https://www.sensacine.com/cines/cine/E0764/",
+        "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
     },
     {
       "id": "e8289e4f742cdd0d635a",
@@ -18430,52 +18351,30 @@
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T12:00:00+01:00",
       "language": {
+        "label": "DOBLADA ESP",
         "version": "Doblada",
         "audio": "es",
-        "subtitles": null,
-        "label": "Doblada · es"
+        "subtitles": null
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196219&language=%s&theatre=%s"
-      },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196219&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "94fdcf9ef9ad7a700cae",
-      "movieId": "fa-302450",
-      "cinemaId": "mooby-arenas",
-      "startsAt": "2027-01-02T12:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/preus"
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
-      "observedAt": "2027-01-02T08:02:09.042482+00:00",
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2027-01-02T10:48:48.160000+00:00",
       "status": "verified",
-      "room": null,
+      "room": "Sala 12",
       "sources": [
+        "https://www.moobycinemas.com/vengadores-doomsday",
+        "https://www.sensacine.com/cines/cine/E0764/",
         "https://www.filmagenda.es/cine/mooby-arenas"
       ]
     },
@@ -18485,51 +18384,32 @@
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T12:00:00+01:00",
       "language": {
+        "label": "ESP",
         "version": null,
         "audio": "es",
-        "subtitles": null,
-        "label": "Versión no publicada · es"
+        "subtitles": null
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196217&language=%s&theatre=%s"
-      },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196217&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "ed937ccb1dcbb112d0cb",
-      "movieId": "movie-f761ccb813069b87dbd3",
-      "cinemaId": "mooby-arenas",
-      "startsAt": "2027-01-02T12:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/preus"
+        "url": "https://www.moobycinemas.com/perfectos-conocidos"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
-      "observedAt": "2027-01-02T08:02:09.042482+00:00",
+      "sourceUrl": "https://www.moobycinemas.com/perfectos-conocidos",
+      "observedAt": "2027-01-02T10:48:50.810000+00:00",
       "status": "verified",
-      "room": null
+      "room": "Sala 10",
+      "sources": [
+        "https://www.moobycinemas.com/perfectos-conocidos",
+        "https://www.sensacine.com/cines/cine/E0764/",
+        "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
     },
     {
       "id": "0a8744190a99090c3b03",
@@ -20249,56 +20129,37 @@
       ]
     },
     {
-      "id": "b2d4ec82fb23e434f4be",
+      "id": "4c869e93f1dd98e00144",
       "movieId": "movie-bc2b92889b9548fab8eb",
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T15:30:00+01:00",
       "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/preus"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
-      "observedAt": "2027-01-02T08:02:09.042482+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "4c869e93f1dd98e00144",
-      "movieId": "movie-c8716fb623c7a95e827b",
-      "cinemaId": "mooby-arenas",
-      "startsAt": "2027-01-02T15:30:00+01:00",
-      "language": {
+        "label": "DOBLADA CAT",
         "version": "Doblada",
         "audio": "ca",
-        "subtitles": null,
-        "label": "Doblada · ca"
+        "subtitles": null
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196194&language=%s&theatre=%s"
+        "url": "https://www.moobycinemas.com/detective-conan-el-caso-especial-30"
       },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196194&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/detective-conan-el-caso-especial-30",
+      "observedAt": "2027-01-02T10:48:52.607000+00:00",
       "status": "verified",
-      "room": null
+      "room": "Sala 08",
+      "sources": [
+        "https://www.moobycinemas.com/detective-conan-el-caso-especial-30",
+        "https://www.sensacine.com/cines/cine/E0764/",
+        "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
     },
     {
       "id": "3f176f43d1c8d8d12fac",
@@ -21036,26 +20897,32 @@
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T15:50:00+01:00",
       "language": {
+        "label": "VOSE",
         "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
+        "audio": "en",
+        "subtitles": "es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196202&language=%s&theatre=%s"
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
       },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196202&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2027-01-02T10:48:48.160000+00:00",
       "status": "verified",
-      "room": null
+      "room": "Sala 11",
+      "sources": [
+        "https://www.moobycinemas.com/vengadores-doomsday",
+        "https://www.sensacine.com/cines/cine/E0764/",
+        "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
     },
     {
       "id": "7640b060afb1cf6bf460",
@@ -21063,52 +20930,30 @@
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T15:50:00+01:00",
       "language": {
+        "label": "DOBLADA ESP",
         "version": "Doblada",
         "audio": "es",
-        "subtitles": null,
-        "label": "Doblada · es"
+        "subtitles": null
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196205&language=%s&theatre=%s"
-      },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196205&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "b3faa14ae1b992e70530",
-      "movieId": "fa-302450",
-      "cinemaId": "mooby-arenas",
-      "startsAt": "2027-01-02T15:50:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/preus"
+        "url": "https://www.moobycinemas.com/vengadores-doomsday"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
-      "observedAt": "2027-01-02T08:02:09.042482+00:00",
+      "sourceUrl": "https://www.moobycinemas.com/vengadores-doomsday",
+      "observedAt": "2027-01-02T10:48:48.160000+00:00",
       "status": "verified",
-      "room": null,
+      "room": "Sala 12",
       "sources": [
+        "https://www.moobycinemas.com/vengadores-doomsday",
+        "https://www.sensacine.com/cines/cine/E0764/",
         "https://www.filmagenda.es/cine/mooby-arenas"
       ]
     },
@@ -21211,51 +21056,32 @@
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T15:50:00+01:00",
       "language": {
+        "label": "ESP",
         "version": null,
         "audio": "es",
-        "subtitles": null,
-        "label": "Versión no publicada · es"
+        "subtitles": null
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196180&language=%s&theatre=%s"
-      },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196180&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "976fa5b75b7bf1bf0024",
-      "movieId": "movie-f761ccb813069b87dbd3",
-      "cinemaId": "mooby-arenas",
-      "startsAt": "2027-01-02T15:50:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/preus"
+        "url": "https://www.moobycinemas.com/perfectos-conocidos"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
-      "observedAt": "2027-01-02T08:02:09.042482+00:00",
+      "sourceUrl": "https://www.moobycinemas.com/perfectos-conocidos",
+      "observedAt": "2027-01-02T10:48:50.810000+00:00",
       "status": "verified",
-      "room": null
+      "room": "Sala 04",
+      "sources": [
+        "https://www.moobycinemas.com/perfectos-conocidos",
+        "https://www.sensacine.com/cines/cine/E0764/",
+        "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
     },
     {
       "id": "7f07c4a6e318b8ea1307",
@@ -24748,36 +24574,10 @@
       },
       "bookingUrl": "https://www.codetickets.com/portal/zumzeigcooperativa/online/39004/106703",
       "sourceUrl": "https://zumzeigcine.coop/cinema/films/sucedera-esta-noche/",
-      "observedAt": "2027-01-02T08:02:07.680535+00:00",
-      "status": "verified"
-    },
-    {
-      "id": "5c21679ce89961af9ce6",
-      "movieId": "movie-b9d821dc6560109c8c45",
-      "cinemaId": "zumzeig",
-      "startsAt": "2027-01-02T18:00:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": null,
-        "subtitles": null,
-        "label": "Doblada"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://zumzeigcine.coop/cinema/films/sucedera-esta-noche/"
-      },
-      "bookingUrl": "https://zumzeigcine.coop/cinema/films/sucedera-esta-noche/",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0850/",
-      "observedAt": "2027-01-02T08:02:34.213235+00:00",
+      "observedAt": "2027-01-02T10:49:25.665000+00:00",
       "status": "verified",
-      "room": null,
       "sources": [
+        "https://zumzeigcine.coop/cinema/films/sucedera-esta-noche/",
         "https://www.sensacine.com/cines/cine/E0850/"
       ]
     },
@@ -25917,37 +25717,6 @@
       ]
     },
     {
-      "id": "16c941ba5cf02ef41693",
-      "movieId": "fa-757838",
-      "cinemaId": "phenomena",
-      "startsAt": "2027-01-02T18:25:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [
-        "4K"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13855/"
-      },
-      "bookingUrl": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13855/",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/phenomena-experience",
-      "observedAt": "2027-01-02T08:02:06.142853+00:00",
-      "status": "verified",
-      "room": null,
-      "sources": [
-        "https://www.publicine.net/cartelera-cine/barcelona/phenomena-experience",
-        "https://www.sensacine.com/cines/cine/E0544/"
-      ]
-    },
-    {
       "id": "0564b33532c296bbaf68",
       "movieId": "movie-678c85133891bf2940ea",
       "cinemaId": "phenomena",
@@ -25973,10 +25742,15 @@
         "status": "verified",
         "providerSessionId": "13855"
       },
-      "bookingUrl": null,
+      "bookingUrl": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13855/",
       "sourceUrl": "https://phenomena-experience.com/index?pag=cartelera",
       "observedAt": "2027-01-02T08:02:03.829152+00:00",
-      "status": "verified"
+      "status": "verified",
+      "sources": [
+        "https://phenomena-experience.com/index?pag=cartelera",
+        "https://www.publicine.net/cartelera-cine/barcelona/phenomena-experience",
+        "https://www.sensacine.com/cines/cine/E0544/"
+      ]
     },
     {
       "id": "a66386e09ce2ef4f63ba",
@@ -26476,26 +26250,32 @@
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T18:45:00+01:00",
       "language": {
+        "label": "ESP",
         "version": null,
         "audio": "es",
-        "subtitles": null,
-        "label": "Versión no publicada · es"
+        "subtitles": null
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196200&language=%s&theatre=%s"
+        "url": "https://www.moobycinemas.com/perfectos-conocidos"
       },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196200&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/perfectos-conocidos",
+      "observedAt": "2027-01-02T10:48:50.810000+00:00",
       "status": "verified",
-      "room": null
+      "room": "Sala 10",
+      "sources": [
+        "https://www.moobycinemas.com/perfectos-conocidos",
+        "https://www.sensacine.com/cines/cine/E0764/",
+        "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
     },
     {
       "id": "15e13ef9733ec17a257d",
@@ -26527,31 +26307,6 @@
         "https://www.sensacine.com/cines/cine/E0764/",
         "https://www.filmagenda.es/cine/mooby-arenas"
       ]
-    },
-    {
-      "id": "7474a6ad48b35f87ceac",
-      "movieId": "movie-f761ccb813069b87dbd3",
-      "cinemaId": "mooby-arenas",
-      "startsAt": "2027-01-02T18:45:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/preus"
-      },
-      "bookingUrl": null,
-      "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
-      "observedAt": "2027-01-02T08:02:09.042482+00:00",
-      "status": "verified",
-      "room": null
     },
     {
       "id": "990d0d59a1cd24f2db62",
@@ -27657,36 +27412,6 @@
       ]
     },
     {
-      "id": "10affec2ad417ca045dd",
-      "movieId": "fa-161036",
-      "cinemaId": "verdi",
-      "startsAt": "2027-01-02T19:45:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": null,
-        "subtitles": null,
-        "label": "Doblada"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://verdibcn.admit-one.eu/seats/224301"
-      },
-      "bookingUrl": "https://verdibcn.admit-one.eu/seats/224301",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
-      "observedAt": "2027-01-02T08:02:01.472754+00:00",
-      "status": "verified",
-      "room": null,
-      "sources": [
-        "https://www.sensacine.com/cines/cine/E0608/"
-      ]
-    },
-    {
       "id": "9570c97aadc0b4aa3e2f",
       "movieId": "fa-161036",
       "cinemaId": "verdi",
@@ -27694,7 +27419,7 @@
       "language": {
         "version": "VO",
         "audio": null,
-        "subtitles": null,
+        "subtitles": "en",
         "label": "V.O. SUB. INGLÉS"
       },
       "formats": [],
@@ -27707,9 +27432,13 @@
       },
       "bookingUrl": null,
       "sourceUrl": "https://barcelona.cines-verdi.com/la-bola-negra",
-      "observedAt": "2027-01-01T23:33:14.961000+00:00",
+      "observedAt": "2027-01-02T10:49:05.547000+00:00",
       "status": "verified",
-      "room": null
+      "room": null,
+      "sources": [
+        "https://barcelona.cines-verdi.com/la-bola-negra",
+        "https://www.sensacine.com/cines/cine/E0608/"
+      ]
     },
     {
       "id": "da7fed5096759f5fe3ad",
@@ -28624,36 +28353,10 @@
       },
       "bookingUrl": "https://www.codetickets.com/portal/zumzeigcooperativa/online/38434/106676",
       "sourceUrl": "https://zumzeigcine.coop/cinema/films/puedes-verlo-todo/",
-      "observedAt": "2027-01-02T08:02:09.177989+00:00",
-      "status": "verified"
-    },
-    {
-      "id": "4e176b1bfedc134b1ad4",
-      "movieId": "fa-757838",
-      "cinemaId": "zumzeig",
-      "startsAt": "2027-01-02T20:30:00+01:00",
-      "language": {
-        "version": "Doblada",
-        "audio": null,
-        "subtitles": null,
-        "label": "Doblada"
-      },
-      "formats": [
-        "Digital"
-      ],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://zumzeigcine.coop/cinema/films/puedes-verlo-todo/"
-      },
-      "bookingUrl": "https://zumzeigcine.coop/cinema/films/puedes-verlo-todo/",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0850/",
-      "observedAt": "2027-01-02T08:02:34.213235+00:00",
+      "observedAt": "2027-01-02T10:49:24.961000+00:00",
       "status": "verified",
-      "room": null,
       "sources": [
+        "https://zumzeigcine.coop/cinema/films/puedes-verlo-todo/",
         "https://www.sensacine.com/cines/cine/E0850/"
       ]
     },
@@ -29830,26 +29533,32 @@
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T21:20:00+01:00",
       "language": {
+        "label": "VOSE",
         "version": "VO",
-        "audio": "es",
-        "subtitles": null,
-        "label": "VO · es"
+        "audio": "en",
+        "subtitles": "es"
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196199&language=%s&theatre=%s"
+        "url": "https://www.moobycinemas.com/dune-parte-tres"
       },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196199&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
+      "bookingUrl": null,
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2027-01-02T10:48:49.657000+00:00",
       "status": "verified",
-      "room": null
+      "room": "Sala 10",
+      "sources": [
+        "https://www.moobycinemas.com/dune-parte-tres",
+        "https://www.sensacine.com/cines/cine/E0764/",
+        "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
     },
     {
       "id": "6838a549aedcad16decd",
@@ -29857,52 +29566,30 @@
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T21:20:00+01:00",
       "language": {
+        "label": "DOBLADA ESP",
         "version": "Doblada",
         "audio": "es",
-        "subtitles": null,
-        "label": "Doblada · es"
+        "subtitles": null
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196184&language=%s&theatre=%s"
-      },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196184&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "bd040cf4346736def8b4",
-      "movieId": "fa-766877",
-      "cinemaId": "mooby-arenas",
-      "startsAt": "2027-01-02T21:20:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/preus"
+        "url": "https://www.moobycinemas.com/dune-parte-tres"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
-      "observedAt": "2027-01-02T08:02:09.042482+00:00",
+      "sourceUrl": "https://www.moobycinemas.com/dune-parte-tres",
+      "observedAt": "2027-01-02T10:48:49.657000+00:00",
       "status": "verified",
-      "room": null,
+      "room": "Sala 06",
       "sources": [
+        "https://www.moobycinemas.com/dune-parte-tres",
+        "https://www.sensacine.com/cines/cine/E0764/",
         "https://www.filmagenda.es/cine/mooby-arenas"
       ]
     },
@@ -31102,51 +30789,32 @@
       "cinemaId": "mooby-arenas",
       "startsAt": "2027-01-02T22:00:00+01:00",
       "language": {
+        "label": "ESP",
         "version": null,
         "audio": "es",
-        "subtitles": null,
-        "label": "Versión no publicada · es"
+        "subtitles": null
       },
       "formats": [
-        "Digital"
+        "Digital",
+        "2D"
       ],
       "price": {
         "amount": null,
         "kind": "unknown",
         "currency": "EUR",
         "label": "Precio de sesión no publicado",
-        "url": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196189&language=%s&theatre=%s"
-      },
-      "bookingUrl": "https://moobycinemas-arenas.admit-one.eu/?p=tickets&perfCode=196189&language=%s&theatre=%s",
-      "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
-      "observedAt": "2027-01-02T08:02:07.533577+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
-      "id": "e74980f0d79b4ed0e20b",
-      "movieId": "movie-f761ccb813069b87dbd3",
-      "cinemaId": "mooby-arenas",
-      "startsAt": "2027-01-02T22:00:00+01:00",
-      "language": {
-        "version": null,
-        "audio": null,
-        "subtitles": null,
-        "label": "Idioma no publicado"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.moobycinemas.com/preus"
+        "url": "https://www.moobycinemas.com/perfectos-conocidos"
       },
       "bookingUrl": null,
-      "sourceUrl": "https://www.filmagenda.es/cine/mooby-arenas",
-      "observedAt": "2027-01-02T08:02:09.042482+00:00",
+      "sourceUrl": "https://www.moobycinemas.com/perfectos-conocidos",
+      "observedAt": "2027-01-02T10:48:50.810000+00:00",
       "status": "verified",
-      "room": null
+      "room": "Sala 07",
+      "sources": [
+        "https://www.moobycinemas.com/perfectos-conocidos",
+        "https://www.sensacine.com/cines/cine/E0764/",
+        "https://www.filmagenda.es/cine/mooby-arenas"
+      ]
     },
     {
       "id": "c5e7c4a013e859bf9916",
@@ -34536,31 +34204,6 @@
       "room": "Sala 08"
     },
     {
-      "id": "ae0a04fe6823b2866ada",
-      "movieId": "fa-757838",
-      "cinemaId": "phenomena",
-      "startsAt": "2027-01-03T15:30:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13856/"
-      },
-      "bookingUrl": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13856/",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/phenomena-experience",
-      "observedAt": "2027-01-02T08:02:06.142853+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
       "id": "293870af2b389ab3c3fc",
       "movieId": "movie-678c85133891bf2940ea",
       "cinemaId": "phenomena",
@@ -34586,10 +34229,14 @@
         "status": "verified",
         "providerSessionId": "13856"
       },
-      "bookingUrl": null,
+      "bookingUrl": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13856/",
       "sourceUrl": "https://phenomena-experience.com/index?pag=cartelera",
       "observedAt": "2027-01-02T08:02:03.829152+00:00",
-      "status": "verified"
+      "status": "verified",
+      "sources": [
+        "https://phenomena-experience.com/index?pag=cartelera",
+        "https://www.publicine.net/cartelera-cine/barcelona/phenomena-experience"
+      ]
     },
     {
       "id": "39417f3dc79ad481a47c",
@@ -51344,31 +50991,6 @@
       "room": "Sala 03"
     },
     {
-      "id": "78bee92f01344aab6eb0",
-      "movieId": "fa-757838",
-      "cinemaId": "phenomena",
-      "startsAt": "2027-01-04T21:10:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13860/"
-      },
-      "bookingUrl": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13860/",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/phenomena-experience",
-      "observedAt": "2027-01-02T08:02:06.142853+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
       "id": "8bb0f0b122e1d8281e3e",
       "movieId": "movie-678c85133891bf2940ea",
       "cinemaId": "phenomena",
@@ -51394,10 +51016,14 @@
         "status": "verified",
         "providerSessionId": "13860"
       },
-      "bookingUrl": null,
+      "bookingUrl": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13860/",
       "sourceUrl": "https://phenomena-experience.com/index?pag=cartelera",
       "observedAt": "2027-01-02T08:02:03.829152+00:00",
-      "status": "verified"
+      "status": "verified",
+      "sources": [
+        "https://phenomena-experience.com/index?pag=cartelera",
+        "https://www.publicine.net/cartelera-cine/barcelona/phenomena-experience"
+      ]
     },
     {
       "id": "bc88d51181f30bc3e09d",
@@ -76375,31 +76001,6 @@
       ]
     },
     {
-      "id": "c622ddae6f1416e96232",
-      "movieId": "fa-757838",
-      "cinemaId": "phenomena",
-      "startsAt": "2027-01-07T19:00:00+01:00",
-      "language": {
-        "version": "VO",
-        "audio": null,
-        "subtitles": "es",
-        "label": "VOSE"
-      },
-      "formats": [],
-      "price": {
-        "amount": null,
-        "kind": "unknown",
-        "currency": "EUR",
-        "label": "Precio de sesión no publicado",
-        "url": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13868/"
-      },
-      "bookingUrl": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13868/",
-      "sourceUrl": "https://www.publicine.net/cartelera-cine/barcelona/phenomena-experience",
-      "observedAt": "2027-01-02T08:02:06.142853+00:00",
-      "status": "verified",
-      "room": null
-    },
-    {
       "id": "d36efa0d92515c683828",
       "movieId": "movie-678c85133891bf2940ea",
       "cinemaId": "phenomena",
@@ -76425,10 +76026,14 @@
         "status": "verified",
         "providerSessionId": "13868"
       },
-      "bookingUrl": null,
+      "bookingUrl": "https://www.reservaentradas.com/entrada/barcelona/phenomenaexperience/puedes-verlo-todo-you-can-see-everything-proyeccion-en-4k-y-vose/13868/",
       "sourceUrl": "https://phenomena-experience.com/index?pag=cartelera",
       "observedAt": "2027-01-02T08:02:03.829152+00:00",
-      "status": "verified"
+      "status": "verified",
+      "sources": [
+        "https://phenomena-experience.com/index?pag=cartelera",
+        "https://www.publicine.net/cartelera-cine/barcelona/phenomena-experience"
+      ]
     },
     {
       "id": "8dac0e217ec2bfcdb7ab",
@@ -88411,12 +88016,12 @@
     {
       "cinemaId": "mooby-arenas",
       "status": "partial",
-      "sessions": 291,
+      "sessions": 282,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0764/",
       "programmeStatus": "partial",
-      "verifiedSessions": 291,
+      "verifiedSessions": 282,
       "staleSessions": 0
     },
     {
@@ -88488,12 +88093,12 @@
     {
       "cinemaId": "phenomena",
       "status": "partial",
-      "sessions": 56,
+      "sessions": 52,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://phenomena-experience.com/index?pag=cartelera",
       "programmeStatus": "partial",
-      "verifiedSessions": 56,
+      "verifiedSessions": 52,
       "staleSessions": 0
     },
     {
@@ -88521,12 +88126,12 @@
     {
       "cinemaId": "verdi",
       "status": "partial",
-      "sessions": 236,
+      "sessions": 235,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://www.sensacine.com/cines/cine/E0608/",
       "programmeStatus": "partial",
-      "verifiedSessions": 236,
+      "verifiedSessions": 235,
       "staleSessions": 0
     },
     {
@@ -88565,12 +88170,12 @@
     {
       "cinemaId": "zumzeig",
       "status": "partial",
-      "sessions": 36,
+      "sessions": 34,
       "message": "Importación parcial: algunos detalles no han podido verificarse. Consultar la fuente.",
       "checkedAt": "2027-01-02T09:01:59.799665+01:00",
       "sourceUrl": "https://zumzeigcine.coop/cinema/sessions/",
       "programmeStatus": "partial",
-      "verifiedSessions": 36,
+      "verifiedSessions": 34,
       "staleSessions": 0
     }
   ]
